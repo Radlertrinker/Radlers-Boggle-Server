@@ -1,0 +1,204 @@
+# Entfernte Wörter – Format: wort<TAB>grund<TAB>datum
+Aareal	Eigenname/Vorname	2026-11-29
+Ab	regelwidrig: unter 3 Buchstaben	2026-11-29
+ab	regelwidrig: unter 3 Buchstaben	2026-11-29
+Abänderungsantrag	regelwidrig: über 16 Buchstaben	2026-11-29
+abänderungsbedürftig	regelwidrig: über 16 Buchstaben	2026-11-29
+Abänderungsvorschlag	regelwidrig: über 16 Buchstaben	2026-11-29
+Abba	Eigenname/Vorname	2026-11-29
+Abbado	Eigenname/Vorname	2026-11-29
+Abbas	Eigenname/Vorname	2026-11-29
+Abbaugerechtigkeit	regelwidrig: über 16 Buchstaben	2026-11-29
+Abbe	Eigenname/Vorname	2026-11-29
+Abbey	fremdsprachig (englisch)	2026-11-29
+Abbiegen	Duplikat von abbiegen (Groß-/ß-Schreibung)	2026-11-29
+Abbott	Eigenname/Vorname	2026-11-29
+Abbremsen	Duplikat von abbremsen (Groß-/ß-Schreibung)	2026-11-29
+Abbrennen	Duplikat von abbrennen (Groß-/ß-Schreibung)	2026-11-29
+Abbruchgenehmigung	regelwidrig: über 16 Buchstaben	2026-11-29
+Abbruchunternehmen	regelwidrig: über 16 Buchstaben	2026-11-29
+Abbuchungsauftrag	regelwidrig: über 16 Buchstaben	2026-11-29
+Abbé	fremdsprachig (französisch, Sonderzeichen)	2026-11-29
+Abd	Eigenname/Vorname	2026-11-29
+Abdallah	Eigenname/Vorname	2026-11-29
+Abdampfverwertung	regelwidrig: über 16 Buchstaben	2026-11-29
+Abdankungsurkunde	regelwidrig: über 16 Buchstaben	2026-11-29
+Abdel	Eigenname/Vorname	2026-11-29
+Abdichtungsarbeit	regelwidrig: über 16 Buchstaben	2026-11-29
+Abdul	Eigenname/Vorname	2026-11-29
+Abdullah	Eigenname/Vorname	2026-11-29
+Abe	Eigenname/Vorname	2026-11-29
+Abeba	Eigenname/Vorname	2026-11-29
+Abel	Eigenname/Vorname	2026-11-29
+Abend	Duplikat von abend (Groß-/ß-Schreibung)	2026-11-29
+Abendgeselligkeit	regelwidrig: über 16 Buchstaben	2026-11-29
+Abendgesellschaft	regelwidrig: über 16 Buchstaben	2026-11-29
+Abendgottesdienst	regelwidrig: über 16 Buchstaben	2026-11-29
+Abendmahlgemeinschaft	regelwidrig: über 16 Buchstaben	2026-11-29
+Abendmahlgottesdienst	regelwidrig: über 16 Buchstaben	2026-11-29
+Abendmahlsgottesdienst	regelwidrig: über 16 Buchstaben	2026-11-29
+Abends	Duplikat von abends (Groß-/ß-Schreibung)	2026-11-29
+Abendsonnenschein	regelwidrig: über 16 Buchstaben	2026-11-29
+Abendsprechstunde	regelwidrig: über 16 Buchstaben	2026-11-29
+Abendunterhaltung	regelwidrig: über 16 Buchstaben	2026-11-29
+Abendveranstaltung	regelwidrig: über 16 Buchstaben	2026-11-29
+Abenteuerbedürfnis	regelwidrig: über 16 Buchstaben	2026-11-29
+Abenteuererzählung	regelwidrig: über 16 Buchstaben	2026-11-29
+Abenteuergeschichte	regelwidrig: über 16 Buchstaben	2026-11-29
+Abenteuerlichkeit	regelwidrig: über 16 Buchstaben	2026-11-29
+Abenteuerliteratur	regelwidrig: über 16 Buchstaben	2026-11-29
+Abenteuern	Duplikat von abenteuern (Groß-/ß-Schreibung)	2026-11-29
+Abenteuerromantik	regelwidrig: über 16 Buchstaben	2026-11-29
+Abenteuerspielplatz	regelwidrig: über 16 Buchstaben	2026-11-29
+Aber	Duplikat von aber (Groß-/ß-Schreibung)	2026-11-29
+Abermals	Duplikat von abermals (Groß-/ß-Schreibung)	2026-11-29
+Abertausend	Duplikat von abertausend (Groß-/ß-Schreibung)	2026-11-29
+Abfallbehandlungsanlage	regelwidrig: über 16 Buchstaben	2026-11-29
+Abfallbeseitigung	regelwidrig: über 16 Buchstaben	2026-11-29
+Abfallbewirtschaftung	regelwidrig: über 16 Buchstaben	2026-11-29
+Abfallentsorgungsanlage	regelwidrig: über 16 Buchstaben	2026-11-29
+Abfallsammelstelle	regelwidrig: über 16 Buchstaben	2026-11-29
+Abfallverbrennung	regelwidrig: über 16 Buchstaben	2026-11-29
+Abfallverwertungsgesellschaft	regelwidrig: über 16 Buchstaben	2026-11-29
+abfallwirtschaftlich	regelwidrig: über 16 Buchstaben	2026-11-29
+Abfallwirtschaftsbetrieb	regelwidrig: über 16 Buchstaben	2026-11-29
+Abfallwirtschaftsgesetz	regelwidrig: über 16 Buchstaben	2026-11-29
+Abfallwirtschaftskonzept	regelwidrig: über 16 Buchstaben	2026-11-29
+Abfallwirtschaftsplan	regelwidrig: über 16 Buchstaben	2026-11-29
+Abfallwirtschaftsverband	regelwidrig: über 16 Buchstaben	2026-11-29
+Abfallwirtschaftszentrum	regelwidrig: über 16 Buchstaben	2026-11-29
+Abfallzweckverband	regelwidrig: über 16 Buchstaben	2026-11-29
+Abfertigungsanspruch	regelwidrig: über 16 Buchstaben	2026-11-29
+Abfertigungsdienst	regelwidrig: über 16 Buchstaben	2026-11-29
+Abfertigungsgebäude	regelwidrig: über 16 Buchstaben	2026-11-29
+Abfertigungsgebühr	regelwidrig: über 16 Buchstaben	2026-11-29
+Abfertigungshalle	regelwidrig: über 16 Buchstaben	2026-11-29
+Abfertigungsschalter	regelwidrig: über 16 Buchstaben	2026-11-29
+Abfeuern	Duplikat von abfeuern (Groß-/ß-Schreibung)	2026-11-29
+abfieseln	Dialekt (bair./österr.)	2026-11-29
+Abfindungsangebot	regelwidrig: über 16 Buchstaben	2026-11-29
+Abfindungsregelung	regelwidrig: über 16 Buchstaben	2026-11-29
+Abfindungszahlung	regelwidrig: über 16 Buchstaben	2026-11-29
+abfretten	Dialekt (österr.)	2026-11-29
+Abfuhrunternehmen	regelwidrig: über 16 Buchstaben	2026-11-29
+Abgaben	Duplikat von abgaben (Groß-/ß-Schreibung)	2026-11-29
+Abgabenhinterziehung	regelwidrig: über 16 Buchstaben	2026-11-29
+Abgangsentschädigung	regelwidrig: über 16 Buchstaben	2026-11-29
+Abgasuntersuchung	regelwidrig: über 16 Buchstaben	2026-11-29
+Abgelehnt	Duplikat von abgelehnt (Groß-/ß-Schreibung)	2026-11-29
+Abgeleitet	Duplikat von abgeleitet (Groß-/ß-Schreibung)	2026-11-29
+Abgeordnetendiäten	regelwidrig: über 16 Buchstaben	2026-11-29
+Abgeordnetengesetz	regelwidrig: über 16 Buchstaben	2026-11-29
+Abgeordnetenhauses	regelwidrig: über 16 Buchstaben	2026-11-29
+Abgeordnetenhausfraktion	regelwidrig: über 16 Buchstaben	2026-11-29
+Abgeordnetenhauswahl	regelwidrig: über 16 Buchstaben	2026-11-29
+Abgeordnetenkammer	regelwidrig: über 16 Buchstaben	2026-11-29
+Abgeordnetenmandat	regelwidrig: über 16 Buchstaben	2026-11-29
+Abgeordnetentätigkeit	regelwidrig: über 16 Buchstaben	2026-11-29
+Abgeordnetenversammlung	regelwidrig: über 16 Buchstaben	2026-11-29
+Abgerechnet	Duplikat von abgerechnet (Groß-/ß-Schreibung)	2026-11-29
+Abgerundet	Duplikat von abgerundet (Groß-/ß-Schreibung)	2026-11-29
+Abgeschlossenheit	regelwidrig: über 16 Buchstaben	2026-11-29
+Abgesehen	Duplikat von abgesehen (Groß-/ß-Schreibung)	2026-11-29
+Abgleiten	Duplikat von abgleiten (Groß-/ß-Schreibung)	2026-11-29
+Abgrenzungsproblem	regelwidrig: über 16 Buchstaben	2026-11-29
+Abhängen	Duplikat von abhängen (Groß-/ß-Schreibung)	2026-11-29
+Abhängig	Duplikat von abhängig (Groß-/ß-Schreibung)	2026-11-29
+Abhängige	Duplikat von abhängige (Groß-/ß-Schreibung)	2026-11-29
+Abhängigen	Duplikat von abhängigen (Groß-/ß-Schreibung)	2026-11-29
+Abhängigkeitsgefühl	regelwidrig: über 16 Buchstaben	2026-11-29
+Abhängigkeitsverhältnis	regelwidrig: über 16 Buchstaben	2026-11-29
+Abheben	Duplikat von abheben (Groß-/ß-Schreibung)	2026-11-29
+Abholen	Duplikat von abholen (Groß-/ß-Schreibung)	2026-11-29
+Abhören	Duplikat von abhören (Groß-/ß-Schreibung)	2026-11-29
+Abies	fremdsprachig (lateinisch)	2026-11-29
+Abigail	Eigenname/Vorname	2026-11-29
+Abiturientenexamen	regelwidrig: über 16 Buchstaben	2026-11-29
+Abiturientenklasse	regelwidrig: über 16 Buchstaben	2026-11-29
+Abiturientenprüfung	regelwidrig: über 16 Buchstaben	2026-11-29
+Abkommen	Duplikat von abkommen (Groß-/ß-Schreibung)	2026-11-29
+Abkühlen	Duplikat von abkühlen (Groß-/ß-Schreibung)	2026-11-29
+Abkürzungssprache	regelwidrig: über 16 Buchstaben	2026-11-29
+Abkürzungsverzeichnis	regelwidrig: über 16 Buchstaben	2026-11-29
+Abkürzungszeichen	regelwidrig: über 16 Buchstaben	2026-11-29
+Ablagemöglichkeit	regelwidrig: über 16 Buchstaben	2026-11-29
+Ablaufgeschwindigkeit	regelwidrig: über 16 Buchstaben	2026-11-29
+Ablauforganisation	regelwidrig: über 16 Buchstaben	2026-11-29
+Ableben	Duplikat von ableben (Groß-/ß-Schreibung)	2026-11-29
+Ablegen	Duplikat von ablegen (Groß-/ß-Schreibung)	2026-11-29
+Ablehnungsbescheid	regelwidrig: über 16 Buchstaben	2026-11-29
+Ableitungsmorphem	regelwidrig: über 16 Buchstaben	2026-11-29
+Ablenkungsmanöver	regelwidrig: über 16 Buchstaben	2026-11-29
+Ablenkungsversuch	regelwidrig: über 16 Buchstaben	2026-11-29
+Ablieferungsbescheid	regelwidrig: über 16 Buchstaben	2026-11-29
+Ablieferungsbescheinigung	regelwidrig: über 16 Buchstaben	2026-11-29
+Ablieferungsfrist	regelwidrig: über 16 Buchstaben	2026-11-29
+Ablieferungspflicht	regelwidrig: über 16 Buchstaben	2026-11-29
+Ablieferungsrückstand	regelwidrig: über 16 Buchstaben	2026-11-29
+Ablieferungstermin	regelwidrig: über 16 Buchstaben	2026-11-29
+Ablösungsmannschaft	regelwidrig: über 16 Buchstaben	2026-11-29
+Abminderungsstunde	regelwidrig: über 16 Buchstaben	2026-11-29
+Abnahmekommission	regelwidrig: über 16 Buchstaben	2026-11-29
+Abnehmen	Duplikat von abnehmen (Groß-/ß-Schreibung)	2026-11-29
+Abnutzungserscheinung	regelwidrig: über 16 Buchstaben	2026-11-29
+Abnützungserscheinung	regelwidrig: über 16 Buchstaben	2026-11-29
+Abonnementkonzert	regelwidrig: über 16 Buchstaben	2026-11-29
+Abonnementsgebühr	regelwidrig: über 16 Buchstaben	2026-11-29
+Abonnementskonzert	regelwidrig: über 16 Buchstaben	2026-11-29
+Aboriginal	fremdsprachig (englisch)	2026-11-29
+About	fremdsprachig (englisch)	2026-11-29
+about	fremdsprachig (englisch)	2026-11-29
+Abraham	Eigenname/Vorname	2026-11-29
+Abrahams	Eigenname/Vorname	2026-11-29
+Abramowitsch	Eigenname/Vorname	2026-11-29
+Abrams	Eigenname/Vorname	2026-11-29
+Abraumförderbrücke	regelwidrig: über 16 Buchstaben	2026-11-29
+Abrechnungsbetrug	regelwidrig: über 16 Buchstaben	2026-11-29
+Abrechnungsperiode	regelwidrig: über 16 Buchstaben	2026-11-29
+Abrechnungsstelle	regelwidrig: über 16 Buchstaben	2026-11-29
+Abrechnungssystem	regelwidrig: über 16 Buchstaben	2026-11-29
+Abrechnungstermin	regelwidrig: über 16 Buchstaben	2026-11-29
+Abrechnungsunterlage	regelwidrig: über 16 Buchstaben	2026-11-29
+Abrechnungsverfahren	regelwidrig: über 16 Buchstaben	2026-11-29
+Abrechnungszeitraum	regelwidrig: über 16 Buchstaben	2026-11-29
+Abrissgenehmigung	regelwidrig: über 16 Buchstaben	2026-11-29
+Abriß	Duplikat von abriss (Groß-/ß-Schreibung)	2026-11-29
+Abrundungssatzung	regelwidrig: über 16 Buchstaben	2026-11-29
+Abrutschen	Duplikat von abrutschen (Groß-/ß-Schreibung)	2026-11-29
+Abrüstungsabkommen	regelwidrig: über 16 Buchstaben	2026-11-29
+Abrüstungsausschuss	regelwidrig: über 16 Buchstaben	2026-11-29
+Abrüstungsdebatte	regelwidrig: über 16 Buchstaben	2026-11-29
+Abrüstungsexperte	regelwidrig: über 16 Buchstaben	2026-11-29
+Abrüstungsgedanke	regelwidrig: über 16 Buchstaben	2026-11-29
+Abrüstungsgespräch	regelwidrig: über 16 Buchstaben	2026-11-29
+Abrüstungsinitiative	regelwidrig: über 16 Buchstaben	2026-11-29
+Abrüstungskommission	regelwidrig: über 16 Buchstaben	2026-11-29
+Abrüstungskonferenz	regelwidrig: über 16 Buchstaben	2026-11-29
+Abrüstungsmaßnahme	regelwidrig: über 16 Buchstaben	2026-11-29
+Abrüstungspolitik	regelwidrig: über 16 Buchstaben	2026-11-29
+Abrüstungsprogramm	regelwidrig: über 16 Buchstaben	2026-11-29
+Abrüstungsprozess	regelwidrig: über 16 Buchstaben	2026-11-29
+Abrüstungsschritt	regelwidrig: über 16 Buchstaben	2026-11-29
+Abrüstungsübereinkommen	regelwidrig: über 16 Buchstaben	2026-11-29
+Abrüstungsvereinbarung	regelwidrig: über 16 Buchstaben	2026-11-29
+Abrüstungsverhandlung	regelwidrig: über 16 Buchstaben	2026-11-29
+Abrüstungsvertrag	regelwidrig: über 16 Buchstaben	2026-11-29
+Abrüstungsvorschlag	regelwidrig: über 16 Buchstaben	2026-11-29
+Abs	Abkürzung (ABS)	2026-11-29
+Absagen	Duplikat von absagen (Groß-/ß-Schreibung)	2026-11-29
+Absatzentwicklung	regelwidrig: über 16 Buchstaben	2026-11-29
+Absatzmöglichkeit	regelwidrig: über 16 Buchstaben	2026-11-29
+Absatzschrumpfung	regelwidrig: über 16 Buchstaben	2026-11-29
+Absatzschwierigkeit	regelwidrig: über 16 Buchstaben	2026-11-29
+Abschalten	Duplikat von abschalten (Groß-/ß-Schreibung)	2026-11-29
+Abschiebegefängnis	regelwidrig: über 16 Buchstaben	2026-11-29
+Abschiebegewahrsam	regelwidrig: über 16 Buchstaben	2026-11-29
+Abschiebehäftling	regelwidrig: über 16 Buchstaben	2026-11-29
+Abschiebehindernis	regelwidrig: über 16 Buchstaben	2026-11-29
+Abschiebungshindernis	regelwidrig: über 16 Buchstaben	2026-11-29
+Abschiedsgeschenk	regelwidrig: über 16 Buchstaben	2026-11-29
+Abschiedsgottesdienst	regelwidrig: über 16 Buchstaben	2026-11-29
+Abschiedsstimmung	regelwidrig: über 16 Buchstaben	2026-11-29
+Abschiedsvorlesung	regelwidrig: über 16 Buchstaben	2026-11-29
+Abschiedsvorstellung	regelwidrig: über 16 Buchstaben	2026-11-29
+Abschiedszeremonie	regelwidrig: über 16 Buchstaben	2026-11-29
