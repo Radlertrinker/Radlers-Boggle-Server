@@ -61,3 +61,12 @@ Hinweis: Ein Paket ist größer als 2.000 Wörter. Jeder Lauf prüft maximal 2.0
   - `abnibbeln` – salopp
   - `abmurksen` – salopp
   - `Abi` – Kurzwort (Schülersprache)
+
+### 2026-11-30 – ERGAENZEN – Tag 1 / Paket 1 (A–M: Aachen – Basics)
+- Bearbeiteter Bereich: `Aachen` – `Abschirmdienst` (der bereits bereinigte Teil von Paket 1; der Rest des Pakets ist noch nicht bereinigt und gemischt geschrieben, daher dort noch nichts ergänzt)
+- **Ergänzt bis:** `Abschirmdienst` (der nächste ERGAENZEN-Lauf für Paket 1 A–M setzt danach fort)
+- **Geprüft bis** (BEREINIGEN) bleibt unverändert: `Abschirmdienst`
+- Entfernt: 0 · Hinzugefügt: 131
+- Ergänzt wurden fehlende Beugungsformen: Adjektivendungen (-e/-en/-er/-es/-em, z. B. abartig, abbaubar, abfällig, abergläubisch, aberwitzig, abermalig, abscheulich, abschätzig, abgründig, abgöttisch, abrufbar, ablesbar), Pluralformen auf -ungen (z. B. abänderungen, abbuchungen, abdichtungen, abgrenzungen, ablehnungen, abschaffungen) und weibliche Pluralformen auf -innen (abiturientinnen, abonnentinnen, abenteurerinnen, abfahrerinnen). Alle gegen die Entfernt-Datei abgeglichen.
+- Sortierung: Neue Wörter wurden in den bereinigten, sortierten Bereich einsortiert (ä/ö/ü wie a/o/u, ß wie ss). Der unbereinigte Rest der Datei wurde nicht umsortiert, damit die Paketgrenzen stabil bleiben. Keine Duplikate.
+- Unsichere Fälle: keine neuen. Bewusst nicht ergänzt wurden Beugungsformen zu unsicheren oder seltenen Grundwörtern (z. B. aalig, aasig, abecelich, abdachig, abgünstig, abgablung) und Plurale, die kaum gebräuchlich sind (z. B. abendkleidungen, abfalltrennungen).
