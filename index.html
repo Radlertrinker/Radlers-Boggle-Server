@@ -5,6 +5,8 @@
 <meta name="color-scheme" content="only light">
 <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
 <meta name="darkreader-lock"><title>Radlers Boggle</title>
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22cg%22%20x1%3D%220%22%20x2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%230b5e2f%22%2F%3E%3Cstop%20offset%3D%22.45%22%20stop-color%3D%22%2314a04f%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%230a5229%22%2F%3E%3C%2FlinearGradient%3E%3ClinearGradient%20id%3D%22cr%22%20x1%3D%220%22%20x2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%239aa4ad%22%2F%3E%3Cstop%20offset%3D%22.5%22%20stop-color%3D%22%23eef2f5%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%238d97a0%22%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20x%3D%2217%22%20y%3D%229%22%20width%3D%2230%22%20height%3D%2247%22%20rx%3D%225%22%20fill%3D%22url%28%23cg%29%22%2F%3E%3Crect%20x%3D%2219%22%20y%3D%224%22%20width%3D%2226%22%20height%3D%227%22%20rx%3D%223%22%20fill%3D%22url%28%23cr%29%22%2F%3E%3Crect%20x%3D%2219%22%20y%3D%2254%22%20width%3D%2226%22%20height%3D%226%22%20rx%3D%223%22%20fill%3D%22url%28%23cr%29%22%2F%3E%3Crect%20x%3D%2229%22%20y%3D%225.5%22%20width%3D%228%22%20height%3D%222.4%22%20rx%3D%221.2%22%20fill%3D%22%236b757e%22%2F%3E%3Crect%20x%3D%2217%22%20y%3D%2224%22%20width%3D%2230%22%20height%3D%2213%22%20fill%3D%22%23fff%22%2F%3E%3Ctext%20x%3D%2232%22%20y%3D%2220%22%20text-anchor%3D%22middle%22%20font-family%3D%22Georgia%2Cserif%22%20font-style%3D%22italic%22%20font-weight%3D%22700%22%20font-size%3D%227%22%20fill%3D%22%23fff%22%3EG%C3%B6sser%3C%2Ftext%3E%3Ctext%20x%3D%2232%22%20y%3D%2233.2%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2CHelvetica%2Csans-serif%22%20font-weight%3D%22900%22%20font-size%3D%226.6%22%20letter-spacing%3D%22.2%22%20fill%3D%22%230b7a3b%22%3ERADLER%3C%2Ftext%3E%3Ccircle%20cx%3D%2232%22%20cy%3D%2246%22%20r%3D%226.5%22%20fill%3D%22%23ffd43b%22%20stroke%3D%22%23fff%22%20stroke-width%3D%221.4%22%2F%3E%3Cpath%20d%3D%22M32%2040v12M26%2046h12M27.6%2041.6l8.8%208.8M36.4%2041.6l-8.8%208.8%22%20stroke%3D%22%23fff3b0%22%20stroke-width%3D%22.9%22%2F%3E%3Crect%20x%3D%2220%22%20y%3D%2210%22%20width%3D%223%22%20height%3D%2244%22%20rx%3D%221.5%22%20fill%3D%22%23fff%22%20opacity%3D%22.22%22%2F%3E%3C%2Fsvg%3E">
+<link rel="apple-touch-icon" href="icon-180.png">
 <script>
 /* Wortliste sofort laden (woerter.txt, ein Wort pro Zeile) */
 const D=new Map(),NS=new Map();
@@ -123,6 +125,7 @@ summary::-webkit-details-marker{display:none}
 .pod{display:flex;align-items:flex-end;justify-content:center;gap:8px;margin-top:6px}
 .pod>div{flex:1;max-width:120px;text-align:center}
 .pod .st{border-radius:16px 16px 6px 6px;color:#fff;font-weight:900;font-size:2.2rem;display:grid;place-items:center;box-shadow:0 4px 0 rgba(0,0,0,.12)}
+.pod .bier{margin:0 auto}
 .pod .nm{font-weight:900;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;margin:4px 0 2px}
 .pod .pt{color:var(--b);font-weight:900}
 /* Overlays, Effekte */
@@ -147,7 +150,7 @@ summary::-webkit-details-marker{display:none}
 </style></head>
 <body>
 <header class="top">
- <div class="brand"><svg viewBox="0 0 120 120" aria-hidden="true"><use href="#mascot"/></svg><span>Radlers Boggle</span></div>
+ <div class="brand"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><defs><linearGradient id="cg" x1="0" x2="1"><stop offset="0" stop-color="#0b5e2f"/><stop offset=".45" stop-color="#14a04f"/><stop offset="1" stop-color="#0a5229"/></linearGradient><linearGradient id="cr" x1="0" x2="1"><stop offset="0" stop-color="#9aa4ad"/><stop offset=".5" stop-color="#eef2f5"/><stop offset="1" stop-color="#8d97a0"/></linearGradient></defs><rect x="17" y="9" width="30" height="47" rx="5" fill="url(#cg)"/><rect x="19" y="4" width="26" height="7" rx="3" fill="url(#cr)"/><rect x="19" y="54" width="26" height="6" rx="3" fill="url(#cr)"/><rect x="29" y="5.5" width="8" height="2.4" rx="1.2" fill="#6b757e"/><rect x="17" y="24" width="30" height="13" fill="#fff"/><text x="32" y="20" text-anchor="middle" font-family="Georgia,serif" font-style="italic" font-weight="700" font-size="7" fill="#fff">Gösser</text><text x="32" y="33.2" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-weight="900" font-size="6.6" letter-spacing=".2" fill="#0b7a3b">RADLER</text><circle cx="32" cy="46" r="6.5" fill="#ffd43b" stroke="#fff" stroke-width="1.4"/><path d="M32 40v12M26 46h12M27.6 41.6l8.8 8.8M36.4 41.6l-8.8 8.8" stroke="#fff3b0" stroke-width=".9"/><rect x="20" y="10" width="3" height="44" rx="1.5" fill="#fff" opacity=".22"/></svg><span>Radlers Boggle</span></div>
  <button class="ib" id="hlp" aria-label="Hilfe und Regeln">?</button>
  <button class="ib" id="snd" aria-label="Ton an oder aus" aria-pressed="true">🔊</button>
 </header>
@@ -182,7 +185,8 @@ const $=s=>document.querySelector(s),A=$('#app');
 const H=n=>{let h=0;for(const c of n)h=(h*31+c.charCodeAt(0))%360;return h};
 const col=n=>`hsl(${H(n)},62%,46%)`;
 const esc=s=>s.replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
-const av=n=>`<div class="av" style="background:${col(n)}">${esc(n[0].toUpperCase())}</div>`;
+const av=(n,a)=>a&&bierOk(a)?bierSVG(a,38):`<div class="av" style="background:${col(n)}">${esc(n[0].toUpperCase())}</div>`;
+const AVS={};
 const R=new URLSearchParams(location.search).get('r');
 const LW={e:17,n:10,i:8,s:7,r:7,a:7,t:6,d:5,h:5,u:5,l:4,c:3,g:3,m:3,o:3,b:2,w:2,f:2,k:2,z:1,p:1,v:1,j:1};
 const VER='V9';
@@ -240,26 +244,26 @@ function go(){
  const v=$('#nm').value.trim();
  if(!v){setMsg('Bitte gib einen Namen ein.');return}
  if(SERVER.includes('DEIN-DIENST')){setMsg('Server-Adresse fehlt: oben in der Datei bei SERVER deine Render-Adresse eintragen.');return}
- if(hc&&hc.open){me=v;hc.send({t:'join',n:v});return}
+ if(hc&&hc.open){me=v;hc.send({t:'join',n:v,a:myAv});return}
  me=v;setMsg('Verbinde …');try{navigator.wakeLock.request('screen').catch(()=>{})}catch(e){}
  to=setTimeout(()=>err('Keine Verbindung zum Server. Bitte in einer Minute noch einmal versuchen.'),120000);
  peer=new Peer(R?undefined:'rbog'+Math.random().toString(36).slice(2,8));
  peer.on('status',t=>setMsg(t));
  peer.on('error',e=>{clearTimeout(to);err(e.type=='peer-unavailable'?'Spiel nicht gefunden. Bitte den QR-Code erneut scannen.':e.type=='server-unreachable'?'Der Server antwortet nicht. Bitte in einer Minute noch einmal versuchen.':'Verbindungsfehler ('+e.type+'). Bitte neu laden.')});
  const conn=()=>{const c=peer.connect(R,{reliable:true});hc=c;
-  c.on('open',()=>{if(c!==hc)return;clearTimeout(to);c.send({t:'join',n:me})});
+  c.on('open',()=>{if(c!==hc)return;clearTimeout(to);c.send({t:'join',n:me,a:myAv})});
   c.on('data',m=>{if(c===hc)handle(m)});
   c.on('close',()=>{if(c===hc&&!kicked)err('Der Moderator hat das Spiel verlassen.')});
   c.on('error',()=>{})};
  if(R)peer.on('open',()=>{conn();[8000,16000,24000].forEach(t=>setTimeout(()=>{if(hc&&!hc.open&&peer&&!peer.destroyed){try{hc.close()}catch(e){}conn()}},t))});
  else{isH=true;
-  peer.on('open',id=>{clearTimeout(to);joinUrl=location.origin+location.pathname+'?r='+id;P=[{n:me,id:null,w:0}];bc(lobbyMsg());dictP.then(()=>setTimeout(()=>{S=[...D.keys()].sort()},50))});
+  peer.on('open',id=>{clearTimeout(to);joinUrl=location.origin+location.pathname+'?r='+id;P=[{n:me,id:null,w:0,a:myAv}];bc(lobbyMsg());dictP.then(()=>setTimeout(()=>{S=[...D.keys()].sort()},50))});
   peer.on('connection',c=>{c.on('data',m=>hostRecv(c,m));c.on('close',()=>drop(c))});
   peer.on('disconnected',()=>{try{peer.reconnect()}catch(e){}})}
 }
 
 /* ---------- Host-Logik ---------- */
-const lobbyMsg=()=>({v:VER,t:'lobby',ps:P.map(p=>({n:p.n})),cfg,url:joinUrl});
+const lobbyMsg=()=>({v:VER,t:'lobby',ps:P.map(p=>({n:p.n,a:p.a||''})),cfg,url:joinUrl});
 function bc(m){P.forEach(p=>{try{const c=p.id&&conns[p.id];if(c&&c.open)c.send(m)}catch(e){}});handle(m)}
 function hostRecv(c,m){
  if(m.t=='bye'){drop(c);return}
@@ -268,7 +272,7 @@ function hostRecv(c,m){
   const ex=P.findIndex(p=>p.id&&p.n.toLowerCase()==m.n.toLowerCase()&&!(conns[p.id]&&conns[p.id].open));
   if(ex>0){delete conns[P[ex].id];P.splice(ex,1)}
   if(P.some(p=>p.n.toLowerCase()==m.n.toLowerCase())){c.send({t:'rej',m:'Dieser Name ist schon vergeben.'});return}
-  conns[c.peer]=c;P.push({n:m.n,id:c.peer,w:phase!='lobby'});
+  conns[c.peer]=c;P.push({n:m.n,id:c.peer,w:phase!='lobby',a:bierOk(String(m.a||''))});
   if(phase=='lobby')bc(lobbyMsg());else c.send({t:'wait'});
  }else if(m.t=='w'){
   const p=P.find(p=>p.id==c.peer);if(p&&phase=='play'){got[p.n]=m.l;chk()}
@@ -395,6 +399,35 @@ function handle(m){
  else if(m.t=='kick'){kicked=true;err('Du wurdest vom Moderator entfernt.')}
 }
 const sendH=m=>isH?hostRecv({peer:null},m):hc.send(m);
+/* ---------- Radler-Dose (Seiten-Icon) und Bier-Etiketten (Spieler-Icons) ---------- */
+const CAN_SVG='<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><defs><linearGradient id="cg" x1="0" x2="1"><stop offset="0" stop-color="#0b5e2f"/><stop offset=".45" stop-color="#14a04f"/><stop offset="1" stop-color="#0a5229"/></linearGradient><linearGradient id="cr" x1="0" x2="1"><stop offset="0" stop-color="#9aa4ad"/><stop offset=".5" stop-color="#eef2f5"/><stop offset="1" stop-color="#8d97a0"/></linearGradient></defs><rect x="17" y="9" width="30" height="47" rx="5" fill="url(#cg)"/><rect x="19" y="4" width="26" height="7" rx="3" fill="url(#cr)"/><rect x="19" y="54" width="26" height="6" rx="3" fill="url(#cr)"/><rect x="29" y="5.5" width="8" height="2.4" rx="1.2" fill="#6b757e"/><rect x="17" y="24" width="30" height="13" fill="#fff"/><text x="32" y="20" text-anchor="middle" font-family="Georgia,serif" font-style="italic" font-weight="700" font-size="7" fill="#fff">Gösser</text><text x="32" y="33.2" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-weight="900" font-size="6.6" letter-spacing=".2" fill="#0b7a3b">RADLER</text><circle cx="32" cy="46" r="6.5" fill="#ffd43b" stroke="#fff" stroke-width="1.4"/><path d="M32 40v12M26 46h12M27.6 41.6l8.8 8.8M36.4 41.6l-8.8 8.8" stroke="#fff3b0" stroke-width=".9"/><rect x="20" y="10" width="3" height="44" rx="1.5" fill="#fff" opacity=".22"/></svg>';
+/* [id, Name, Hintergrund, Schrift, Rand] – eigene, vereinfachte Etiketten im Markenstil */
+const BIER=[['becks',"Beck's",'#0b6b3a','#ffffff','#c0c7cf'],['krombacher','Krombacher','#f6f1e1','#0f5132','#c9a646'],['bitburger','Bitburger','#ffffff','#b5121b','#c9a646'],
+ ['warsteiner','Warsteiner','#c8102e','#ffffff','#e8e8e8'],['paulaner','Paulaner','#0b2a5b','#ffffff','#c9a646'],['erdinger','Erdinger','#f5e6b8','#1f3a93','#1f3a93'],
+ ['veltins','Veltins','#ffffff','#00704a','#9fb1a8'],['radeberger','Radeberger','#111111','#d4af37','#d4af37'],['jever','Jever','#1b4332','#f1d36b','#f1d36b'],
+ ['franziskaner','Franziskaner','#f2a900','#5a2d0c','#ffffff'],['augustiner','Augustiner','#efe3c2','#8b1a1a','#8b1a1a'],['hasseroeder','Hasseröder','#004f9e','#ffffff','#c9a646'],
+ ['rothaus','Rothaus','#fafafa','#c8102e','#c8102e'],['flens','Flens','#e9eef0','#0a4d2e','#0a4d2e'],['spaten','Spaten','#c8a24a','#1a1a1a','#1a1a1a'],
+ ['loewenbraeu','Löwenbräu','#0f4c81','#f3d27a','#f3d27a'],['tegernseer','Tegernseer','#cfe5f7','#0b3d91','#0b3d91'],['stoertebeker','Störtebeker','#102a43','#e6b85c','#e6b85c']];
+const bierOk=a=>BIER.some(b=>b[0]===a)?a:'';
+function bierSVG(a,px){const b=BIER.find(x=>x[0]===a);if(!b)return'';const L=b[1],n=L.length,fs=n>9?14.5:n>6?17:21,tl=n>5?' textLength="'+Math.min(64,n*7)+'" lengthAdjust="spacingAndGlyphs"':'';
+ return '<svg class="bier" viewBox="0 0 100 100" width="'+px+'" height="'+px+'" role="img" aria-label="'+L+'"><circle cx="50" cy="50" r="49" fill="'+b[4]+'"/><circle cx="50" cy="50" r="43" fill="'+b[2]+'"/>'+
+  '<circle cx="50" cy="50" r="37" fill="none" stroke="'+b[3]+'" stroke-width="1.6" stroke-dasharray="3 3" opacity=".65"/><path d="M38 31l12-8 12 8" fill="none" stroke="'+b[3]+'" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>'+
+  '<text x="50" y="'+(54+fs*.32)+'" text-anchor="middle" font-family="Georgia,\'Times New Roman\',serif" font-style="italic" font-weight="700" font-size="'+fs+'" fill="'+b[3]+'"'+tl+'>'+L+'</text>'+
+  '<path d="M32 67h36" stroke="'+b[3]+'" stroke-width="2" opacity=".55"/><text x="50" y="79" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="8.5" font-weight="800" letter-spacing="2.2" fill="'+b[3]+'" opacity=".85">BIER</text></svg>'}
+const bierName=a=>{const b=BIER.find(x=>x[0]===a);return b?b[1]:''};
+/* Auswahl-Dialog: ruft cb(id) auf ('' = kein Bier-Icon) */
+function bierPicker(cur,cb,open,close){
+ open('<h2 style="margin-top:0">Wähle dein Bier</h2><p style="margin:0 0 12px;opacity:.7;font-size:.9rem">Dein Icon sehen alle Mitspieler.</p><div class="bpk">'+
+  BIER.map(b=>'<button type="button" class="bpi'+(b[0]===cur?' on':'')+'" data-bier="'+b[0]+'">'+bierSVG(b[0],64)+'<span>'+b[1]+'</span></button>').join('')+
+  '<button type="button" class="bpi'+(cur?'':' on')+'" data-bier=""><span class="bnone">🙂</span><span>Ohne</span></button></div>');
+ document.querySelectorAll('.bpi').forEach(x=>x.onclick=()=>{cb(x.dataset.bier);close()})}
+const BIER_CSS='.bier{display:block;flex:none;border-radius:50%;filter:drop-shadow(0 2px 2px rgba(18,49,90,.18))}.bpk{display:grid;grid-template-columns:repeat(auto-fill,minmax(78px,1fr));gap:8px}'+
+ '.bpi{display:flex;flex-direction:column;align-items:center;gap:4px;min-height:44px;padding:8px 2px;border:3px solid transparent;border-radius:18px;background:#f3f8ff;cursor:pointer;font:inherit;font-size:.75rem;font-weight:800;color:#12315a;transition:transform .15s cubic-bezier(.34,1.56,.64,1)}'+
+ '.bpi:active{transform:scale(.92)}.bpi.on{border-color:#1e6fd9;background:#e3f0ff}.bpi span{line-height:1.1}.bnone{width:64px;height:64px;border-radius:50%;display:grid;place-items:center;background:#fff;font-size:32px;box-shadow:inset 0 0 0 3px #d5e7f8}'+
+ '.bsel{display:flex;align-items:center;gap:12px;width:100%;min-height:56px;margin-top:10px;padding:8px 12px;border:2px dashed #b9d4f0;border-radius:18px;background:#f7fbff;cursor:pointer;font:inherit;font-weight:800;color:#1e6fd9;text-align:left}'+
+ '.bsel .bnone{width:44px;height:44px;font-size:22px}';
+(function(){try{const s=document.createElement('style');s.textContent=BIER_CSS;document.head.appendChild(s)}catch(e){}})();
+
 /* ---------- Oberfläche: Ton, Vibration, Effekte, Speicher ---------- */
 const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
 const ls={g(k,d){try{const v=localStorage.getItem(k);return v==null?d:v}catch(e){return d}},s(k,v){try{localStorage.setItem(k,v)}catch(e){}}};
@@ -435,6 +468,8 @@ function cdlg(){$('#dlg').classList.remove('on')}
 $('#dlg').onclick=e=>{if(e.target.id=='dlg')cdlg()};
 addEventListener('keydown',e=>{if(e.key=='Escape')cdlg()});
 $('#hlp').onclick=()=>dlg(`<h2>So geht's</h2><ul><li>Wische über benachbarte Buchstaben (auch schräg) und bilde Wörter.</li><li>Jedes Wort hat mindestens 3 Buchstaben. Jeder Würfel nur einmal pro Wort.</li><li><b style="color:var(--ok)">Grün</b> = neues Wort, <b style="color:var(--sun2)">Gelb</b> = schon gefunden.</li></ul><h3 style="margin-top:12px">Punkte</h3><ul><li>3–4 Buchstaben: 1 · 5: 2 · 6: 3 · 7: 5 · 8+: 11</li><li>Nur du hast das Wort gefunden? <b>Doppelte Punkte!</b></li></ul><p class="sub" style="font-size:.9rem">Ein Gerät erstellt das Spiel, die anderen scannen den QR-Code.</p>`);
+let myAv=bierOk(ls.g('rb_bier',''));
+function bierBtn(){const b=$('#bierBtn');if(b)b.innerHTML=(myAv?bierSVG(myAv,44):'<span class="bnone">🙂</span>')+'<span>'+(myAv?'Dein Icon: '+bierName(myAv)+' · ändern':'Bier-Icon auswählen 🍺')+'</span>'}
 const ptsOf=w=>w.length<5?1:w.length==5?2:w.length==6?3:w.length==7?5:11;
 
 /* ---------- Startbildschirm ---------- */
@@ -443,12 +478,14 @@ function nameScr(msg){
  const nm=me||ls.g('rb_name','');
  show('name',`<div class="sp"></div>${mascot('pop',140,'m0')}<h1>Radlers Boggle</h1><p class="sub">${R?'Du wurdest eingeladen! 🎉':'Wörter suchen mit Freunden'}</p>
  <div class="cd"><input id="nm" maxlength="16" placeholder="Dein Name" autocomplete="off" autocapitalize="words" enterkeyhint="go" value="${esc(nm)}">
+ <button type="button" class="bsel" id="bierBtn"></button>
  <p id="er" style="color:var(--no2);text-align:center;margin:8px 0 0;min-height:20px">${msg||''}</p>
  ${R?'':`<details><summary>🔗 Einladung per Code oder Link?</summary><input id="ci" placeholder="Code oder Link einfügen" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="go" style="margin-top:6px;font-size:1.05rem"></details>`}</div><div class="sp"></div>`,
  `<button class="bt bl" id="gob">${R?'Mitspielen 🎲':'Spiel erstellen 🎲'}</button>`);
  const n=$('#nm'),ci=$('#ci');n.onkeydown=e=>{if(e.key=='Enter'){e.preventDefault();go0()}};
  if(ci){ci.oninput=()=>{$('#gob').textContent=code(ci.value)?'Mitspielen 🎲':'Spiel erstellen 🎲'};ci.onkeydown=n.onkeydown}
  $('#gob').onclick=go0;
+ bierBtn();$('#bierBtn').onclick=()=>bierPicker(myAv,x=>{myAv=x;ls.s('rb_bier',x);bierBtn()},dlg,cdlg);
  if(msg){n.classList.add('nudge');sfx.bad()}}
 function go0(){const n=$('#nm');n.value=n.value.replace(/\s+/g,' ').trim();if(!n.value){n.classList.remove('nudge');void n.offsetWidth;n.classList.add('nudge');vib(30)}else ls.s('rb_name',n.value);
  const ci=$('#ci'),c=ci&&code(ci.value);
@@ -464,13 +501,13 @@ function lobby(m){
  clearInterval(tm);const h=isH,c=m.cfg;if(c.x)nsLoad();
  show('lobby',`<div class="cd"><div class="inv"><div id="qr"></div><div style="flex:1;min-width:0"><h3 style="margin-bottom:4px">Mitspielen</h3><p class="sub" style="text-align:left;font-size:.9rem;margin-bottom:8px">QR-Code scannen oder Link teilen</p>
   <button class="bt s" id="shr" style="min-height:48px;font-size:1rem">📤 Teilen</button></div></div></div>
- <div class="cd"><h3>Spieler · ${m.ps.length}/50</h3>${m.ps.map((p,i)=>`<div class="pl${seen.has(p.n)?'':' pop'}">${av(p.n)}<b>${esc(p.n)}${p.n==me?' <small class="sub">(du)</small>':''}</b>${i==0?'<span class="tg">👑 Moderator</span>':''}${h&&i?`<button class="x" onclick="kick(${i})" aria-label="${esc(p.n)} entfernen"><span>✕</span></button>`:''}</div>`).join('')}</div>
+ <div class="cd"><h3>Spieler · ${m.ps.length}/50</h3>${m.ps.map((p,i)=>`<div class="pl${seen.has(p.n)?'':' pop'}">${av(p.n,p.a)}<b>${esc(p.n)}${p.n==me?' <small class="sub">(du)</small>':''}</b>${i==0?'<span class="tg">👑 Moderator</span>':''}${h&&i?`<button class="x" onclick="kick(${i})" aria-label="${esc(p.n)} entfernen"><span>✕</span></button>`:''}</div>`).join('')}</div>
  <div class="cd">${h?`<h3>Raster</h3><div class="sg">${[4,5,6].map(v=>`<button class="${c.n==v?'on':''}" onclick="setC('n',${v})">${v}×${v}</button>`).join('')}</div>
  <h3 style="margin-top:14px">Zeit</h3><div class="sg">${[60,90,120].map(v=>`<button class="${c.d==v?'on':''}" onclick="setC('d',${v})">${v} Sek.</button>`).join('')}</div>
  <details${c.x?' open':''}><summary>⚙️ Mehr Optionen</summary><h3 style="margin-top:6px">Wörter</h3><div class="sg"><button class="${c.x?'':'on'}" onclick="setC('x',0)">Standard</button><button class="${c.x?'on':''}" onclick="setC('x',1)">+ NSFW 🔞</button></div></details>`
  :`<div class="c">${mascot('',90)}<h2>Warte auf den Moderator …</h2><p class="sub">${c.n}×${c.n} · ${c.d} Sekunden${c.x?' · 🔞 NSFW':''}</p></div>`}</div>`,
  h?'<button class="bt" id="sb" onclick="startGame()">Spiel starten ▶</button>':'');
- m.ps.forEach(p=>seen.add(p.n));
+ m.ps.forEach(p=>{seen.add(p.n);AVS[p.n]=p.a||''});
  $('#shr').onclick=()=>{const u=m.url;if(navigator.share)navigator.share({title:'Radlers Boggle',text:'Spiel mit mir Boggle!',url:u}).catch(()=>{});else if(navigator.clipboard)navigator.clipboard.writeText(u).then(()=>toast('Link kopiert ✓'),()=>toast(u));else toast(u)};
  try{const q=qrcode(0,'M');q.addData(m.url);q.make();$('#qr').innerHTML=q.createSvgTag({cellSize:4,margin:0,scalable:true})}catch(e){$('#qr').textContent=m.url}
 }
@@ -541,8 +578,8 @@ function skip(){clearInterval(tm);rank()}
 function rank(){
  const rk=rs.rk,top=rk.slice(0,3),mine=rk.findIndex(p=>p.n==me),H=[118,86,66],O=[1,0,2],C=['#ffc93c','#1e6fd9','#14b8c4'];
  show('rank',`${mascot(mine==0?'cheer':'',96,'m2')}<h1>Rangliste</h1>
- ${top.length?`<div class="cd"><div class="pod">${O.filter(k=>top[k]).map(k=>`<div class="pop" style="animation-delay:${[.2,0,.35][k]}s">${av(top[k].n).replace('class="av"','class="av" style="margin:0 auto;background:'+col(top[k].n)+'"')}<div class="nm">${esc(top[k].n)}</div><div class="pt">${top[k].pts} Pkt.</div><div class="st" style="height:${H[k]}px;background:${C[k]}">${['🥇','🥈','🥉'][k]}</div></div>`).join('')}</div></div>`:''}
- <div class="cd">${rk.map((p,i)=>`<div class="pl"${p.n==me?' style="background:#eef6ff;border-radius:14px;padding:6px 8px"':''}><b style="flex:none;width:32px;font-size:1.3rem">${['🥇','🥈','🥉'][i]||i+1}</b>${av(p.n)}<b>${esc(p.n)}</b><span class="tg">${p.c} ${p.c==1?'Wort':'Wörter'}</span><b style="flex:none;color:var(--b)">${p.pts}</b></div>`).join('')}</div>`,
+ ${top.length?`<div class="cd"><div class="pod">${O.filter(k=>top[k]).map(k=>`<div class="pop" style="animation-delay:${[.2,0,.35][k]}s">${av(top[k].n,AVS[top[k].n]).replace('class="av"','class="av" style="margin:0 auto;background:'+col(top[k].n)+'"')}<div class="nm">${esc(top[k].n)}</div><div class="pt">${top[k].pts} Pkt.</div><div class="st" style="height:${H[k]}px;background:${C[k]}">${['🥇','🥈','🥉'][k]}</div></div>`).join('')}</div></div>`:''}
+ <div class="cd">${rk.map((p,i)=>`<div class="pl"${p.n==me?' style="background:#eef6ff;border-radius:14px;padding:6px 8px"':''}><b style="flex:none;width:32px;font-size:1.3rem">${['🥇','🥈','🥉'][i]||i+1}</b>${av(p.n,AVS[p.n])}<b>${esc(p.n)}</b><span class="tg">${p.c} ${p.c==1?'Wort':'Wörter'}</span><b style="flex:none;color:var(--b)">${p.pts}</b></div>`).join('')}</div>`,
  isH?'<button class="bt" onclick="again()">Neue Runde ▶</button>':'<p class="sub" style="margin:4px 0">Warte auf den Moderator …</p>');
  sfx.win();confetti();vib([40,60,80]);
 }
