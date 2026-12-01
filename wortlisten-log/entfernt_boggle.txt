@@ -202,3 +202,380 @@ Abschiedsstimmung	regelwidrig: über 16 Buchstaben	2026-11-29
 Abschiedsvorlesung	regelwidrig: über 16 Buchstaben	2026-11-29
 Abschiedsvorstellung	regelwidrig: über 16 Buchstaben	2026-11-29
 Abschiedszeremonie	regelwidrig: über 16 Buchstaben	2026-11-29
+Basie	Eigenname/Personenname	2026-12-01
+Basierend	Duplikat von basierend (Groß-/Kleinschreibung)	2026-12-01
+Basil	Eigenname/Personenname	2026-12-01
+Basileios	Eigenname/Personenname	2026-12-01
+Basilica	fremdsprachig (nicht eingedeutscht)	2026-12-01
+Basilius	Eigenname/Personenname	2026-12-01
+Basin	fremdsprachig (englisch)	2026-12-01
+Basisdatum	Zweifel: selten/unklar	2026-12-01
+basisdemokratisch	regelwidrig: über 16 Buchstaben	2026-12-01
+Basisorganisation	regelwidrig: über 16 Buchstaben	2026-12-01
+Basisqualifikation	regelwidrig: über 16 Buchstaben	2026-12-01
+Basket	fremdsprachig (englisch)	2026-12-01
+Basketballabteilung	regelwidrig: über 16 Buchstaben	2026-12-01
+Basketballmannschaft	regelwidrig: über 16 Buchstaben	2026-12-01
+Basketballmeister	regelwidrig: über 16 Buchstaben	2026-12-01
+Basketballspieler	regelwidrig: über 16 Buchstaben	2026-12-01
+Basketballtrainer	regelwidrig: über 16 Buchstaben	2026-12-01
+Basketballturnier	regelwidrig: über 16 Buchstaben	2026-12-01
+Basketballverband	regelwidrig: über 16 Buchstaben	2026-12-01
+Baskets	fremdsprachig (englisch)	2026-12-01
+Baskische	Duplikat von baskische (Groß-/Kleinschreibung)	2026-12-01
+Basra	Eigenname (Ort/Gebiet/sonstiger Name)	2026-12-01
+Bass	Duplikat von bass (Groß-/Kleinschreibung)	2026-12-01
+Baß	veraltete Schreibung, Duplikat von bass	2026-12-01
+Bassa	fremdsprachig (nicht eingedeutscht)	2026-12-01
+Bassajew	Eigenname/Personenname	2026-12-01
+Bassbuffo	Zweifel: italienischer Fachbegriff, selten	2026-12-01
+Basso	fremdsprachig (nicht eingedeutscht)	2026-12-01
+Basta	Duplikat von basta (Groß-/Kleinschreibung)	2026-12-01
+Basteln	Duplikat von basteln (Groß-/Kleinschreibung)	2026-12-01
+Bastia	Eigenname (Ort/Gebiet/sonstiger Name)	2026-12-01
+Bastian	Eigenname/Personenname	2026-12-01
+Bastians	Eigenname/Personenname	2026-12-01
+Bastille	Eigenname (Ort/Gebiet/sonstiger Name)	2026-12-01
+Bastürk	Eigenname/Personenname	2026-12-01
+Bat	fremdsprachig (englisch)	2026-12-01
+Bataan	Eigenname (Ort/Gebiet/sonstiger Name)	2026-12-01
+Bataille	Eigenname/Personenname	2026-12-01
+Bataillonsgefechtsstand	regelwidrig: über 16 Buchstaben	2026-12-01
+Bataillonskommandant	regelwidrig: über 16 Buchstaben	2026-12-01
+Bataillonskommandeur	regelwidrig: über 16 Buchstaben	2026-12-01
+Bataillonslazarett	regelwidrig: über 16 Buchstaben	2026-12-01
+Bataillonsschreiber	regelwidrig: über 16 Buchstaben	2026-12-01
+Batasuna	Eigenname (Organisation/Werk/Produkt, keine bekannte Marke im Sinne der Regeln)	2026-12-01
+Batavia	Eigenname (Ort/Gebiet/sonstiger Name)	2026-12-01
+Bates	Eigenname/Personenname	2026-12-01
+Bath	Eigenname (Ort/Gebiet/sonstiger Name)	2026-12-01
+Bathurst	Eigenname (Ort/Gebiet/sonstiger Name)	2026-12-01
+Batista	Eigenname/Personenname	2026-12-01
+Batisttaschentuch	regelwidrig: über 16 Buchstaben	2026-12-01
+Batman	Eigenname/Personenname	2026-12-01
+Batmans	Eigenname/Personenname	2026-12-01
+Battenberg	Eigenname (Ort/Gebiet/sonstiger Name)	2026-12-01
+Batter	fremdsprachig (englisch)	2026-12-01
+batteriebetrieben	regelwidrig: über 16 Buchstaben	2026-12-01
+Batterieempfänger	regelwidrig: über 16 Buchstaben	2026-12-01
+Batteriegefechtsstand	regelwidrig: über 16 Buchstaben	2026-12-01
+Batteriehersteller	regelwidrig: über 16 Buchstaben	2026-12-01
+Batterieschaltung	regelwidrig: über 16 Buchstaben	2026-12-01
+Batteriewiderstand	regelwidrig: über 16 Buchstaben	2026-12-01
+Battery	fremdsprachig (englisch)	2026-12-01
+Battista	Eigenname/Personenname	2026-12-01
+Battlefield	Eigenname (Organisation/Werk/Produkt, keine bekannte Marke im Sinne der Regeln)	2026-12-01
+Batumi	Eigenname (Ort/Gebiet/sonstiger Name)	2026-12-01
+Bauamtsmitarbeiter	regelwidrig: über 16 Buchstaben	2026-12-01
+Bauaufsichtsbehörde	regelwidrig: über 16 Buchstaben	2026-12-01
+Bauausschuß	veraltete Schreibung, Duplikat von bauausschuss	2026-12-01
+Bauausschusssitzung	regelwidrig: über 16 Buchstaben	2026-12-01
+Baubewilligungsverfahren	regelwidrig: über 16 Buchstaben	2026-12-01
+Baubezirksleitung	regelwidrig: über 16 Buchstaben	2026-12-01
+Bauchhöhlenschwangerschaft	regelwidrig: über 16 Buchstaben	2026-12-01
+Bauchmuskelzerrung	regelwidrig: über 16 Buchstaben	2026-12-01
+Bauchspeicheldrüse	regelwidrig: über 16 Buchstaben	2026-12-01
+Bauchspeicheldrüsenkrebs	regelwidrig: über 16 Buchstaben	2026-12-01
+Baudrillard	Eigenname/Personenname	2026-12-01
+Baue	Duplikat von baue (Groß-/Kleinschreibung)	2026-12-01
+Bauen	Duplikat von bauen (Groß-/Kleinschreibung)	2026-12-01
+Bauerei	Zweifel: unklar	2026-12-01
+Bäuerinnenvereinigung	regelwidrig: über 16 Buchstaben	2026-12-01
+Bauermann	Zweifel: unbekannt, evtl. Name	2026-12-01
+Bauermeister	Zweifel: unbekannt, evtl. Name	2026-12-01
+Bauernbevölkerung	regelwidrig: über 16 Buchstaben	2026-12-01
+Bauerngewerkschaft	regelwidrig: über 16 Buchstaben	2026-12-01
+Bauernlackel	Dialekt (bairisch/österreichisch)	2026-12-01
+Bauernorganisation	regelwidrig: über 16 Buchstaben	2026-12-01
+Bauernpfiffigkeit	regelwidrig: über 16 Buchstaben	2026-12-01
+Bauerntrine	Zweifel: regional/selten	2026-12-01
+Bauernverbandspräsident	regelwidrig: über 16 Buchstaben	2026-12-01
+Bauernversammlung	regelwidrig: über 16 Buchstaben	2026-12-01
+Bauersame	Dialekt (schweizerisch)	2026-12-01
+Bauerwartungsland	regelwidrig: über 16 Buchstaben	2026-12-01
+Baugenehmigungsverfahren	regelwidrig: über 16 Buchstaben	2026-12-01
+Baugenossenschaft	regelwidrig: über 16 Buchstaben	2026-12-01
+Baugewerbeverband	regelwidrig: über 16 Buchstaben	2026-12-01
+Bauherrengemeinschaft	regelwidrig: über 16 Buchstaben	2026-12-01
+Bauhexe	Zweifel: unklar	2026-12-01
+Bauhofmitarbeiter	regelwidrig: über 16 Buchstaben	2026-12-01
+Bauindustrieverband	regelwidrig: über 16 Buchstaben	2026-12-01
+Bauingenieurwesen	regelwidrig: über 16 Buchstaben	2026-12-01
+Baukostenanschlag	regelwidrig: über 16 Buchstaben	2026-12-01
+Baukostenzuschuss	regelwidrig: über 16 Buchstaben	2026-12-01
+Baulandausweisung	regelwidrig: über 16 Buchstaben	2026-12-01
+Baulanderschließung	regelwidrig: über 16 Buchstaben	2026-12-01
+Baumann	Eigenname/Personenname	2026-12-01
+Baumaschinenhersteller	regelwidrig: über 16 Buchstaben	2026-12-01
+Baumbach	Eigenname/Personenname	2026-12-01
+Baumberger	Eigenname/Personenname	2026-12-01
+Baumeisterverband	regelwidrig: über 16 Buchstaben	2026-12-01
+Bäumen	Duplikat von bäumen (Groß-/Kleinschreibung)	2026-12-01
+Baumensch	Zweifel: unklar	2026-12-01
+Baumer	Eigenname/Personenname	2026-12-01
+Bäumer	Eigenname/Personenname	2026-12-01
+Baumert	Eigenname/Personenname	2026-12-01
+Baumgart	Eigenname/Personenname	2026-12-01
+Baumgartner	Eigenname/Personenname	2026-12-01
+Baumgärtner	Eigenname/Personenname	2026-12-01
+baumhold	Eigenname (Ort/Gebiet/sonstiger Name)	2026-12-01
+Baumholde	Eigenname (Ort/Gebiet/sonstiger Name)	2026-12-01
+Baumholder	Eigenname (Ort/Gebiet/sonstiger Name)	2026-12-01
+Bäumler	Eigenname/Personenname	2026-12-01
+Baumonat	Zweifel: unklar/selten	2026-12-01
+Baumschutzsatzung	regelwidrig: über 16 Buchstaben	2026-12-01
+Baumschutzverordnung	regelwidrig: über 16 Buchstaben	2026-12-01
+Baumüller	Eigenname/Personenname	2026-12-01
+Baumwall	Eigenname (Ort/Gebiet/sonstiger Name)	2026-12-01
+Baumwollerzeugung	regelwidrig: über 16 Buchstaben	2026-12-01
+Baumwollindustrie	regelwidrig: über 16 Buchstaben	2026-12-01
+Baumwollmonokultur	regelwidrig: über 16 Buchstaben	2026-12-01
+Baumwollpflanzung	regelwidrig: über 16 Buchstaben	2026-12-01
+Baumwollproduktion	regelwidrig: über 16 Buchstaben	2026-12-01
+Baumwollproduzent	regelwidrig: über 16 Buchstaben	2026-12-01
+Baumwollsilastik	Zweifel: unbekanntes Wort	2026-12-01
+Baumwollspinnerei	regelwidrig: über 16 Buchstaben	2026-12-01
+Baumwolltaschentuch	regelwidrig: über 16 Buchstaben	2026-12-01
+Baumwollverarbeitung	regelwidrig: über 16 Buchstaben	2026-12-01
+Baunatal	Eigenname (Ort/Gebiet/sonstiger Name)	2026-12-01
+Baunutzungsverordnung	regelwidrig: über 16 Buchstaben	2026-12-01
+Bauordnungsbehörde	regelwidrig: über 16 Buchstaben	2026-12-01
+Baur	Eigenname/Personenname	2026-12-01
+Baureihenbezeichnung	regelwidrig: über 16 Buchstaben	2026-12-01
+Baurekurskommission	regelwidrig: über 16 Buchstaben	2026-12-01
+Bausachverständige	regelwidrig: über 16 Buchstaben	2026-12-01
+Bauschragen	Zweifel: unklar/selten	2026-12-01
+Bause	Eigenname/Personenname	2026-12-01
+Bausparen	Duplikat von bausparen (Groß-/Kleinschreibung)	2026-12-01
+Baustellenbereich	regelwidrig: über 16 Buchstaben	2026-12-01
+Baustellenbesichtigung	regelwidrig: über 16 Buchstaben	2026-12-01
+Baustelleneinrichtung	regelwidrig: über 16 Buchstaben	2026-12-01
+Baustellenfahrzeug	regelwidrig: über 16 Buchstaben	2026-12-01
+Baustellenverkehr	regelwidrig: über 16 Buchstaben	2026-12-01
+Baustert	Eigenname/Personenname	2026-12-01
+Baustoffhersteller	regelwidrig: über 16 Buchstaben	2026-12-01
+Baustoffindustrie	regelwidrig: über 16 Buchstaben	2026-12-01
+Baute	Duplikat von baute (Groß-/Kleinschreibung)	2026-12-01
+Bauten	Duplikat von bauten (Groß-/Kleinschreibung)	2026-12-01
+Bautista	Eigenname/Personenname	2026-12-01
+Bauträgergeschäft	regelwidrig: über 16 Buchstaben	2026-12-01
+Bauträgergesellschaft	regelwidrig: über 16 Buchstaben	2026-12-01
+Bautzen	Eigenname (Ort/Gebiet/sonstiger Name)	2026-12-01
+Bautzener	Eigenname (Ort/Gebiet/sonstiger Name)	2026-12-01
+Bauverwaltungsamt	regelwidrig: über 16 Buchstaben	2026-12-01
+bauvorlageberechtigt	regelwidrig: über 16 Buchstaben	2026-12-01
+Bavaria	Eigenname (Organisation/Werk/Produkt, keine bekannte Marke im Sinne der Regeln)	2026-12-01
+Baxter	Eigenname/Personenname	2026-12-01
+Bay	fremdsprachig (englisch)	2026-12-01
+BayArena	Eigenname (Organisation/Werk/Produkt, keine bekannte Marke im Sinne der Regeln)	2026-12-01
+Bayerisch	Duplikat von bayerisch (Groß-/Kleinschreibung)	2026-12-01
+Bayerische	Duplikat von bayerische (Groß-/Kleinschreibung)	2026-12-01
+Bayerischen	Duplikat von bayerischen (Groß-/Kleinschreibung)	2026-12-01
+Bayerischer	Duplikat von bayerischer (Groß-/Kleinschreibung)	2026-12-01
+Bayerisches	Duplikat von bayerisches (Groß-/Kleinschreibung)	2026-12-01
+Bayernkurier	Eigenname (Organisation/Werk/Produkt, keine bekannte Marke im Sinne der Regeln)	2026-12-01
+Bayernpartei	Eigenname (Organisation/Werk/Produkt, keine bekannte Marke im Sinne der Regeln)	2026-12-01
+Baylor	Eigenname (Ort/Gebiet/sonstiger Name)	2026-12-01
+Bayreuth	Eigenname (Ort/Gebiet/sonstiger Name)	2026-12-01
+Bayreuther	Eigenname (Ort/Gebiet/sonstiger Name)	2026-12-01
+Bayrischen	Duplikat von bayrischen (Groß-/Kleinschreibung)	2026-12-01
+Bayrischkraut	Zweifel: Zusammenschreibung unüblich	2026-12-01
+Bazi	Dialekt (bairisch/österreichisch)	2026-12-01
+Bazillenausscheider	regelwidrig: über 16 Buchstaben	2026-12-01
+bazillengeschwängert	regelwidrig: über 16 Buchstaben	2026-12-01
+BdB	Abkürzung	2026-12-01
+BdV	Abkürzung	2026-12-01
+be	regelwidrig: unter 3 Buchstaben	2026-12-01
+Be	regelwidrig: unter 3 Buchstaben	2026-12-01
+Bea	Eigenname/Personenname	2026-12-01
+Beach	fremdsprachig (englisch)	2026-12-01
+Beachten	Duplikat von beachten (Groß-/Kleinschreibung)	2026-12-01
+Beachtenswert	Duplikat von beachtenswert (Groß-/Kleinschreibung)	2026-12-01
+Beachvolleyballfeld	regelwidrig: über 16 Buchstaben	2026-12-01
+Beale	Eigenname/Personenname	2026-12-01
+Beamtenbeleidigung	regelwidrig: über 16 Buchstaben	2026-12-01
+Beamtenbestechung	regelwidrig: über 16 Buchstaben	2026-12-01
+Beamtenbürokratie	regelwidrig: über 16 Buchstaben	2026-12-01
+Beamtengewerkschaft	regelwidrig: über 16 Buchstaben	2026-12-01
+Beamtengewerkschafter	regelwidrig: über 16 Buchstaben	2026-12-01
+Beamtenhierarchie	regelwidrig: über 16 Buchstaben	2026-12-01
+Beamtenidealismus	regelwidrig: über 16 Buchstaben	2026-12-01
+Beamtenstaatssekretär	regelwidrig: über 16 Buchstaben	2026-12-01
+Beamtenverhältnis	regelwidrig: über 16 Buchstaben	2026-12-01
+Beamtenversicherung	regelwidrig: über 16 Buchstaben	2026-12-01
+Beamtenversorgung	regelwidrig: über 16 Buchstaben	2026-12-01
+Bean	fremdsprachig (englisch)	2026-12-01
+beangaben	Tippfehler/unbekanntes Wort	2026-12-01
+Beanstandungsquote	regelwidrig: über 16 Buchstaben	2026-12-01
+Beantwortungsfrist	regelwidrig: über 16 Buchstaben	2026-12-01
+Bear	fremdsprachig (englisch)	2026-12-01
+Bearbeiten	Duplikat von bearbeiten (Groß-/Kleinschreibung)	2026-12-01
+Bearbeitungsdauer	regelwidrig: über 16 Buchstaben	2026-12-01
+Bearbeitungsgebühr	regelwidrig: über 16 Buchstaben	2026-12-01
+Bearbeitungskosten	regelwidrig: über 16 Buchstaben	2026-12-01
+Bearbeitungsmerkmal	regelwidrig: über 16 Buchstaben	2026-12-01
+Bearbeitungsmethode	regelwidrig: über 16 Buchstaben	2026-12-01
+Bearbeitungsverfahren	regelwidrig: über 16 Buchstaben	2026-12-01
+Bearbeitungsvorgang	regelwidrig: über 16 Buchstaben	2026-12-01
+Bearbeitungsweise	regelwidrig: über 16 Buchstaben	2026-12-01
+Bearbeitungszentrum	regelwidrig: über 16 Buchstaben	2026-12-01
+Bears	fremdsprachig (englisch)	2026-12-01
+Beast	fremdsprachig (englisch)	2026-12-01
+Beate	Eigenname/Personenname	2026-12-01
+Beatles	Eigenname (Organisation/Werk/Produkt, keine bekannte Marke im Sinne der Regeln)	2026-12-01
+Beatmungsmaschine	regelwidrig: über 16 Buchstaben	2026-12-01
+Beatnik	Zweifel: englisch, selten	2026-12-01
+Beatrice	Eigenname/Personenname	2026-12-01
+Beatrix	Eigenname/Personenname	2026-12-01
+Beau	Zweifel: französisch, selten	2026-12-01
+Beaufort	Eigenname (Ort/Gebiet/sonstiger Name)	2026-12-01
+Beauftragte	Duplikat von beauftragte (Groß-/Kleinschreibung)	2026-12-01
+Beauftragten	Duplikat von beauftragten (Groß-/Kleinschreibung)	2026-12-01
+beaugapfeln	Zweifel: scherzhaft/selten	2026-12-01
+beaugenscheinigen	regelwidrig: über 16 Buchstaben	2026-12-01
+Beaugenscheinigung	regelwidrig: über 16 Buchstaben	2026-12-01
+Beaumont	Eigenname (Ort/Gebiet/sonstiger Name)	2026-12-01
+Beautiful	fremdsprachig (englisch)	2026-12-01
+Beauty	fremdsprachig (englisch)	2026-12-01
+Beauvais	Eigenname (Ort/Gebiet/sonstiger Name)	2026-12-01
+Beaver	fremdsprachig (englisch)	2026-12-01
+beballern	Zweifel: unklar/umgangssprachlich	2026-12-01
+Bebauungsplanänderung	regelwidrig: über 16 Buchstaben	2026-12-01
+Bebauungsplanentwurf	regelwidrig: über 16 Buchstaben	2026-12-01
+Bebauungsplanverfahren	regelwidrig: über 16 Buchstaben	2026-12-01
+Bebauungsvorschlag	regelwidrig: über 16 Buchstaben	2026-12-01
+Bébé	regelwidrig: Sonderzeichen/Akzent	2026-12-01
+Bebel	Eigenname/Personenname	2026-12-01
+Beben	Duplikat von beben (Groß-/Kleinschreibung)	2026-12-01
+Bebenhausen	Eigenname (Ort/Gebiet/sonstiger Name)	2026-12-01
+Bebop	Zweifel: englischer Fachbegriff, selten	2026-12-01
+Bebra	Eigenname (Ort/Gebiet/sonstiger Name)	2026-12-01
+Béchamel	regelwidrig: Sonderzeichen/Akzent	2026-12-01
+Béchamelkartoffel	regelwidrig: Sonderzeichen/Akzent	2026-12-01
+Béchamelsauce	regelwidrig: Sonderzeichen/Akzent	2026-12-01
+Becherbach	Eigenname (Ort/Gebiet/sonstiger Name)	2026-12-01
+Bechstein	Eigenname (Organisation/Werk/Produkt, keine bekannte Marke im Sinne der Regeln)	2026-12-01
+Beck	Eigenname/Personenname	2026-12-01
+Beckenbach	Eigenname/Personenname	2026-12-01
+Beckenbauer	Eigenname/Personenname	2026-12-01
+Beckenbauers	Eigenname/Personenname	2026-12-01
+Beckenbodengymnastik	regelwidrig: über 16 Buchstaben	2026-12-01
+Beckenbodentraining	regelwidrig: über 16 Buchstaben	2026-12-01
+Becker	Eigenname/Personenname	2026-12-01
+Beckerath	Eigenname/Personenname	2026-12-01
+Beckers	Eigenname/Personenname	2026-12-01
+Beckett	Eigenname/Personenname	2026-12-01
+Becketts	Eigenname/Personenname	2026-12-01
+Beckham	Eigenname/Personenname	2026-12-01
+Beckhams	Eigenname/Personenname	2026-12-01
+Beckmann	Eigenname/Personenname	2026-12-01
+Becks	Zweifel: Markenname mit Apostroph (Beck's)	2026-12-01
+Beckstein	Eigenname/Personenname	2026-12-01
+Bed	fremdsprachig (englisch)	2026-12-01
+Beda	Eigenname/Personenname	2026-12-01
+Bedacht	Duplikat von bedacht (Groß-/Kleinschreibung)	2026-12-01
+Bedarf	Duplikat von bedarf (Groß-/Kleinschreibung)	2026-12-01
+Bedarfsbefriedigung	regelwidrig: über 16 Buchstaben	2026-12-01
+Bedarfsermittlung	regelwidrig: über 16 Buchstaben	2026-12-01
+Bedarfsgegenstand	regelwidrig: über 16 Buchstaben	2026-12-01
+Bedarfsgemeinschaft	regelwidrig: über 16 Buchstaben	2026-12-01
+Bedarfsgüterindustrie	regelwidrig: über 16 Buchstaben	2026-12-01
+Bedarfsgüterproduktion	regelwidrig: über 16 Buchstaben	2026-12-01
+Bedarfshaltestelle	regelwidrig: über 16 Buchstaben	2026-12-01
+Bedarfsmanipulation	regelwidrig: über 16 Buchstaben	2026-12-01
+bedarfsorientiert	regelwidrig: über 16 Buchstaben	2026-12-01
+Bedauerlich	Duplikat von bedauerlich (Groß-/Kleinschreibung)	2026-12-01
+bedauerlicherweise	regelwidrig: über 16 Buchstaben	2026-12-01
+Bedauern	Duplikat von bedauern (Groß-/Kleinschreibung)	2026-12-01
+Bedenken	Duplikat von bedenken (Groß-/Kleinschreibung)	2026-12-01
+Bedenkenlosigkeit	regelwidrig: über 16 Buchstaben	2026-12-01
+Bedenklich	Duplikat von bedenklich (Groß-/Kleinschreibung)	2026-12-01
+Bederkesa	Eigenname (Ort/Gebiet/sonstiger Name)	2026-12-01
+Bedeutend	Duplikat von bedeutend (Groß-/Kleinschreibung)	2026-12-01
+Bedeutende	Duplikat von bedeutende (Groß-/Kleinschreibung)	2026-12-01
+Bedeutet	Duplikat von bedeutet (Groß-/Kleinschreibung)	2026-12-01
+Bedeutsam	Duplikat von bedeutsam (Groß-/Kleinschreibung)	2026-12-01
+Bedeutungsentleerung	regelwidrig: über 16 Buchstaben	2026-12-01
+Bedeutungsentwicklung	regelwidrig: über 16 Buchstaben	2026-12-01
+Bedeutungserweiterung	regelwidrig: über 16 Buchstaben	2026-12-01
+bedeutungsgeschichtlich	regelwidrig: über 16 Buchstaben	2026-12-01
+Bedeutungslosigkeit	regelwidrig: über 16 Buchstaben	2026-12-01
+bedeutungsschwanger	regelwidrig: über 16 Buchstaben	2026-12-01
+Bedeutungsunterschied	regelwidrig: über 16 Buchstaben	2026-12-01
+Bedeutungsverengung	regelwidrig: über 16 Buchstaben	2026-12-01
+Bedeutungsverlust	regelwidrig: über 16 Buchstaben	2026-12-01
+Bedeutungswörterbuch	regelwidrig: über 16 Buchstaben	2026-12-01
+Bedford	Eigenname (Ort/Gebiet/sonstiger Name)	2026-12-01
+bedienerfreundlich	regelwidrig: über 16 Buchstaben	2026-12-01
+Bediente	Duplikat von bediente (Groß-/Kleinschreibung)	2026-12-01
+Bedienungsanleitung	regelwidrig: über 16 Buchstaben	2026-12-01
+Bedienungsaufschlag	regelwidrig: über 16 Buchstaben	2026-12-01
+Bedienungselement	regelwidrig: über 16 Buchstaben	2026-12-01
+bedienungsfreundlich	regelwidrig: über 16 Buchstaben	2026-12-01
+Bedienungskomfort	regelwidrig: über 16 Buchstaben	2026-12-01
+Bedienungsmannschaft	regelwidrig: über 16 Buchstaben	2026-12-01
+Bedienungspersonal	regelwidrig: über 16 Buchstaben	2026-12-01
+Bedienungszuschlag	regelwidrig: über 16 Buchstaben	2026-12-01
+Bedingt	Duplikat von bedingt (Groß-/Kleinschreibung)	2026-12-01
+bedripst	Dialekt (norddeutsch)	2026-12-01
+Bedrohungsanalyse	regelwidrig: über 16 Buchstaben	2026-12-01
+Bedrohungspotenzial	regelwidrig: über 16 Buchstaben	2026-12-01
+Bedrohungssituation	regelwidrig: über 16 Buchstaben	2026-12-01
+Bedrohungsszenario	regelwidrig: über 16 Buchstaben	2026-12-01
+Bedrohungsszenarium	regelwidrig: über 16 Buchstaben	2026-12-01
+Bedürfnisbefriedigung	regelwidrig: über 16 Buchstaben	2026-12-01
+Bedürfnislosigkeit	regelwidrig: über 16 Buchstaben	2026-12-01
+Bedürftige	Duplikat von bedürftige (Groß-/Kleinschreibung)	2026-12-01
+Bedürftigen	Duplikat von bedürftigen (Groß-/Kleinschreibung)	2026-12-01
+Bedürftigkeitsprüfung	regelwidrig: über 16 Buchstaben	2026-12-01
+Bee	fremdsprachig (englisch)	2026-12-01
+Beeck	Eigenname/Personenname	2026-12-01
+Beeindruckend	Duplikat von beeindruckend (Groß-/Kleinschreibung)	2026-12-01
+Beeindruckt	Duplikat von beeindruckt (Groß-/Kleinschreibung)	2026-12-01
+Beeinflusst	Duplikat von beeinflusst (Groß-/Kleinschreibung)	2026-12-01
+beeinflußt	veraltete Schreibung, Duplikat von beeinflusst	2026-12-01
+Beeinträchtigungen	regelwidrig: über 16 Buchstaben	2026-12-01
+Beelitz	Eigenname (Ort/Gebiet/sonstiger Name)	2026-12-01
+Beelzebub	Eigenname/Personenname	2026-12-01
+Been	fremdsprachig (englisch)	2026-12-01
+Beenden	Duplikat von beenden (Groß-/Kleinschreibung)	2026-12-01
+Beer	fremdsprachig (englisch)	2026-12-01
+Beerbaum	Eigenname/Personenname	2026-12-01
+Beerdigungsgesellschaft	regelwidrig: über 16 Buchstaben	2026-12-01
+Beerdigungsinstitut	regelwidrig: über 16 Buchstaben	2026-12-01
+Beerdigungskosten	regelwidrig: über 16 Buchstaben	2026-12-01
+Beermann	Eigenname/Personenname	2026-12-01
+Beers	fremdsprachig (englisch)	2026-12-01
+Beethoven	Eigenname/Personenname	2026-12-01
+Beethovenabend	Eigenname (Organisation/Werk/Produkt, keine bekannte Marke im Sinne der Regeln)	2026-12-01
+Beethovenfest	Eigenname (Organisation/Werk/Produkt, keine bekannte Marke im Sinne der Regeln)	2026-12-01
+Beethovenhalle	Eigenname (Organisation/Werk/Produkt, keine bekannte Marke im Sinne der Regeln)	2026-12-01
+Beethovenhaus	Eigenname (Organisation/Werk/Produkt, keine bekannte Marke im Sinne der Regeln)	2026-12-01
+Beethovenkonzert	Eigenname (Organisation/Werk/Produkt, keine bekannte Marke im Sinne der Regeln)	2026-12-01
+Beethovens	Eigenname/Personenname	2026-12-01
+beethovensch	Eigenname (Organisation/Werk/Produkt, keine bekannte Marke im Sinne der Regeln)	2026-12-01
+Beethovenstraße	Eigenname (Organisation/Werk/Produkt, keine bekannte Marke im Sinne der Regeln)	2026-12-01
+Beetle	Eigenname (Organisation/Werk/Produkt, keine bekannte Marke im Sinne der Regeln)	2026-12-01
+Befähigungsnachweis	regelwidrig: über 16 Buchstaben	2026-12-01
+Befahren	Duplikat von befahren (Groß-/Kleinschreibung)	2026-12-01
+Befangenheitsantrag	regelwidrig: über 16 Buchstaben	2026-12-01
+befaßt	veraltete Schreibung, Duplikat von befasst	2026-12-01
+Befehlen	Duplikat von befehlen (Groß-/Kleinschreibung)	2026-12-01
+Befehlsüberbringer	regelwidrig: über 16 Buchstaben	2026-12-01
+Befehlsübermittlung	regelwidrig: über 16 Buchstaben	2026-12-01
+Befehlsverweigerung	regelwidrig: über 16 Buchstaben	2026-12-01
+Befestigungsanlage	regelwidrig: über 16 Buchstaben	2026-12-01
+Befestigungsanlagen	regelwidrig: über 16 Buchstaben	2026-12-01
+Befestigungsarbeit	regelwidrig: über 16 Buchstaben	2026-12-01
+Befestigungsgürtel	regelwidrig: über 16 Buchstaben	2026-12-01
+Befestigungslinie	regelwidrig: über 16 Buchstaben	2026-12-01
+Befestigungsmauer	regelwidrig: über 16 Buchstaben	2026-12-01
+Befestigungsschanze	regelwidrig: über 16 Buchstaben	2026-12-01
+Befestigungstechnik	regelwidrig: über 16 Buchstaben	2026-12-01
+Befinden	Duplikat von befinden (Groß-/Kleinschreibung)	2026-12-01
+Befindet	Duplikat von befindet (Groß-/Kleinschreibung)	2026-12-01
+Befindlichkeitsstörung	regelwidrig: über 16 Buchstaben	2026-12-01
+beflicken	Zweifel: unklar/selten	2026-12-01
+Beflug	Tippfehler/unbekanntes Wort	2026-12-01
+Beflügelt	Duplikat von beflügelt (Groß-/Kleinschreibung)	2026-12-01
+Beeinflußbarkeit	veraltete Schreibung (alte Rechtschreibung)	2026-12-01

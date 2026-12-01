@@ -2,11 +2,8 @@
 
 **Wortlisten-Datei:** `woerter.txt` (geladen von `index.html`)
 
-## Regeln (Kurzfassung)
-- nur deutsche Wörter, Kleinbuchstaben, 3–16 Buchstaben, ß → ss, Umlaute bleiben
-- keine Vornamen, Eigennamen, Abkürzungen; Städte und Länder erlaubt
-- alle Beugungsformen erlaubt; kein Dialekt, keine Umgangssprache
-- `woerter_nsfw.txt` wird NIE angefasst
+## Regeln
+Es gelten die ausführlichen REGELN aus dem Auftrag des geplanten Laufs (Stand 2026-11-30, gültig ab 2026-11-30 abends). Sie ersetzen die frühere Kurzfassung. Wichtigste Änderungen gegenüber früher: ß bleibt erhalten (kein ß → ss mehr), badische Dialektwörter, Umgangssprache aus dem Wörterbuch, Jugendsprache, bekannte Marken und nur größere Länder/Städte sind erlaubt; höchstens ca. 5 % englischstämmige Wörter; im Zweifel streichen. `woerter_nsfw.txt` wird NIE angefasst.
 
 ## Paketgrenzen (festgelegt am 2026-11-29, unverändert verwenden)
 Sortierung: Kleinschreibung, ä/ö/ü wie a/o/u einsortiert (nach dem Grundbuchstaben), ß wie ss.
@@ -70,3 +67,12 @@ Hinweis: Ein Paket ist größer als 2.000 Wörter. Jeder Lauf prüft maximal 2.0
 - Ergänzt wurden fehlende Beugungsformen: Adjektivendungen (-e/-en/-er/-es/-em, z. B. abartig, abbaubar, abfällig, abergläubisch, aberwitzig, abermalig, abscheulich, abschätzig, abgründig, abgöttisch, abrufbar, ablesbar), Pluralformen auf -ungen (z. B. abänderungen, abbuchungen, abdichtungen, abgrenzungen, ablehnungen, abschaffungen) und weibliche Pluralformen auf -innen (abiturientinnen, abonnentinnen, abenteurerinnen, abfahrerinnen). Alle gegen die Entfernt-Datei abgeglichen.
 - Sortierung: Neue Wörter wurden in den bereinigten, sortierten Bereich einsortiert (ä/ö/ü wie a/o/u, ß wie ss). Der unbereinigte Rest der Datei wurde nicht umsortiert, damit die Paketgrenzen stabil bleiben. Keine Duplikate.
 - Unsichere Fälle: keine neuen. Bewusst nicht ergänzt wurden Beugungsformen zu unsicheren oder seltenen Grundwörtern (z. B. aalig, aasig, abecelich, abdachig, abgünstig, abgablung) und Plurale, die kaum gebräuchlich sind (z. B. abendkleidungen, abfalltrennungen).
+
+### 2026-12-01 – BEREINIGEN – Tag 2 / Paket 2 (A–M: Basie – Defekten)
+- Geprüft: `Basie` – `befördern` (2.000 Wörter, jedes Wort einzeln durchgesehen)
+- **Geprüft bis:** `befördern` (nächster BEREINIGEN-Lauf für Paket 2 A–M setzt mit `befördert` fort)
+- Entfernt: 377 · Hinzugefügt: 0 · In Kleinschreibung umgeschrieben: alle übrigen großgeschriebenen Einträge des Bereichs
+  - davon über 16 Buchstaben: 169, Duplikate durch Kleinschreibung: 46, Eigennamen (Personen, Orte, Werke/Organisationen): 101, Englisch/fremdsprachig: 23, Sonderzeichen/Akzente (Bébé, Béchamel …): 4, unter 3 Buchstaben: 2, Abkürzungen: 2, Dialekt (nicht badisch): 4, veraltete ß-Schreibung (Baß, Bauausschuß, beeinflußt, befaßt, Beeinflußbarkeit): 5, Tippfehler: 2, Zweifel: 19
+- Reihenfolge des Bereichs unverändert (nur kleingeschrieben), Paketgrenzen bleiben stabil.
+- Zweifelsfälle (entfernt, in der Entfernt-Datei mit „Zweifel: …“): Basisdatum, Bassbuffo, Bauermann, Bauermeister, Bauerntrine, Bauerei, Bauhexe, Baumensch, Baumonat, Baumwollsilastik, Bauschragen, Bayrischkraut, Beatnik, Beau, beaugapfeln, beballern, Bebop, Becks, beflicken
+- Bewusst behalten (geprüft, im Wörterbuch): battle, beat, beatbox, beats, beamen, beamer, beefsteak, becircen, becquerel, beckmesser (+ Ableitungen), bauz, bauwich, baude, bastei, bazar, bayer/bayern (Bundesland), basler/baslerin, beäugeln, bedräuen, befleißen, befehlerisch
