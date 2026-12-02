@@ -591,4 +591,5 @@ addEventListener('error',e=>showErr(e.message));addEventListener('unhandledrejec
 addEventListener('pagehide',()=>{try{hc&&hc.open&&hc.send({t:'bye'})}catch(e){}});
 document.addEventListener('visibilitychange',()=>{if(!document.hidden&&me)try{navigator.wakeLock.request('screen').catch(()=>{})}catch(e){}});
 nameScr();try{if(R&&sessionStorage.getItem('rb_auto')){sessionStorage.removeItem('rb_auto');if($('#nm').value)go0()}}catch(e){}
-</script></body></html>
+</script><script src="biermuster.js" defer></script>
+</body></html>
