@@ -1075,3 +1075,345 @@ Diepholz	Ortsname (kein bekannter größerer Ort)	2026-12-02
 Dierk	Eigenname (Person/Werk/Organisation)	2026-12-02
 Dieselameise	Zweifel: umgangssprachlich, nicht im Wörterbuch	2026-12-02
 dieserwegen	Zweifel: nicht im Wörterbuch	2026-12-02
+Fandel	Eigenname (Person/Werk/Organisation)	2026-12-03
+Fangen	Duplikat (Kleinschreibung)	2026-12-03
+Fanghand	Zweifel: nicht im Wörterbuch	2026-12-03
+Fangio	Eigenname (Person/Werk/Organisation)	2026-12-03
+Fanionteam	Dialekt (schweizerisch)	2026-12-03
+Fanny	Eigenname (Person/Werk/Organisation)	2026-12-03
+Fantasia	Zweifel: italienisch bzw. Werktitel	2026-12-03
+Fantasiegeschichte	über 16 Buchstaben	2026-12-03
+Fantasielandschaft	über 16 Buchstaben	2026-12-03
+Fantasielosigkeit	über 16 Buchstaben	2026-12-03
+Fantasievorstellung	über 16 Buchstaben	2026-12-03
+Fantastischen	Duplikat (Kleinschreibung)	2026-12-03
+Fanzine	Zweifel: englisch, im Deutschen selten	2026-12-03
+Far	Englisch	2026-12-03
+Faraday	Eigenname (Person/Werk/Organisation)	2026-12-03
+Farah	Eigenname (Person/Werk/Organisation)	2026-12-03
+Färben	Duplikat (Kleinschreibung)	2026-12-03
+Farbfernsehsendung	über 16 Buchstaben	2026-12-03
+Farbige	Duplikat (Kleinschreibung)	2026-12-03
+Farbigen	Duplikat (Kleinschreibung)	2026-12-03
+Farbscherenschnitt	über 16 Buchstaben	2026-12-03
+Farbstiftzeichnung	über 16 Buchstaben	2026-12-03
+Farbzusammenstellung	über 16 Buchstaben	2026-12-03
+Farc	Abkürzung	2026-12-03
+Fargo	Ort (kleiner Ort)	2026-12-03
+Farid	Eigenname (Person/Werk/Organisation)	2026-12-03
+Farin	Eigenname (Person/Werk/Organisation)	2026-12-03
+Farina	Eigenname (Person/Werk/Organisation)	2026-12-03
+Färinger	kleines Land	2026-12-03
+Farkas	Eigenname (Person/Werk/Organisation)	2026-12-03
+Farman	Eigenname (Person/Werk/Organisation)	2026-12-03
+Farmteam	Zweifel: englisch, im Deutschen selten	2026-12-03
+Farnese	Eigenname (Person/Werk/Organisation)	2026-12-03
+Farnsworth	Eigenname (Person/Werk/Organisation)	2026-12-03
+Färöer	kleines Land	2026-12-03
+Färöern	kleines Land	2026-12-03
+färöisch	kleines Land	2026-12-03
+Färöisch	kleines Land	2026-12-03
+färöische	kleines Land	2026-12-03
+färöischen	kleines Land	2026-12-03
+Farre	Dialekt (landschaftlich)	2026-12-03
+Farrell	Eigenname (Person/Werk/Organisation)	2026-12-03
+Faruk	Eigenname (Person/Werk/Organisation)	2026-12-03
+Fasanenstraße	Eigenname (Straße)	2026-12-03
+faschieren	Dialekt (österreichisch)	2026-12-03
+Faschiermaschine	Dialekt (österreichisch)	2026-12-03
+Faschingdienstag	Tippfehler (Faschingsdienstag)	2026-12-03
+Faschingsausklang	über 16 Buchstaben	2026-12-03
+Faschingsdienstag	über 16 Buchstaben	2026-12-03
+Faschingsgesellschaft	über 16 Buchstaben	2026-12-03
+Faschingsnachmittag	über 16 Buchstaben	2026-12-03
+Faschingsschlange	über 16 Buchstaben	2026-12-03
+Faschingsveranstaltung	über 16 Buchstaben	2026-12-03
+Faselfehler	Zweifel: nicht im Wörterbuch	2026-12-03
+Faselliese	Zweifel: nicht im Wörterbuch	2026-12-03
+Fasern	Duplikat (Kleinschreibung)	2026-12-03
+Fashion	Zweifel: englisch, im Deutschen selten	2026-12-03
+Fasnachtsdienstag	über 16 Buchstaben	2026-12-03
+Fasnachtsveranstaltung	über 16 Buchstaben	2026-12-03
+Faso	Silbe/Bruchstück	2026-12-03
+Fassadenbegrünung	über 16 Buchstaben	2026-12-03
+Fassadengestaltung	über 16 Buchstaben	2026-12-03
+Fassadenkletterer	über 16 Buchstaben	2026-12-03
+Fassadenreinigungslift	über 16 Buchstaben	2026-12-03
+Fassadenrenovierung	über 16 Buchstaben	2026-12-03
+Fassadensanierung	über 16 Buchstaben	2026-12-03
+Fassadenverkleidung	über 16 Buchstaben	2026-12-03
+Fassadenwettbewerb	über 16 Buchstaben	2026-12-03
+Faßbender	Eigenname (Person/Werk/Organisation)	2026-12-03
+Faßbinder	veraltete ß-Schreibung	2026-12-03
+Fassenacht	Dialekt (hessisch/mainzerisch)	2026-12-03
+Fassenachter	Dialekt (hessisch/mainzerisch)	2026-12-03
+Fassettenreichtum	über 16 Buchstaben	2026-12-03
+fasslabend	Eigenname (Person/Werk/Organisation)	2026-12-03
+Fässler	Eigenname (Person/Werk/Organisation)	2026-12-03
+Fassmann	Eigenname (Person/Werk/Organisation)	2026-12-03
+Fassnacht	Zweifel: Schreibvariante, nicht im Wörterbuch	2026-12-03
+Fassungslos	Duplikat (Kleinschreibung)	2026-12-03
+Fassungslosigkeit	über 16 Buchstaben	2026-12-03
+Fast	Duplikat (Kleinschreibung)	2026-12-03
+Fasten	Duplikat (Kleinschreibung)	2026-12-03
+Fastnachtbrauch	Zweifel: Fugen-s fehlt, nicht im Wörterbuch	2026-12-03
+Fastnachtdienstag	Zweifel: Fugen-s fehlt, nicht im Wörterbuch	2026-12-03
+Fastnachtkrapfen	Zweifel: Fugen-s fehlt, nicht im Wörterbuch	2026-12-03
+Fastnachtlarve	Zweifel: Fugen-s fehlt, nicht im Wörterbuch	2026-12-03
+Fastnachtpfannkuchen	über 16 Buchstaben	2026-12-03
+Fastnachtsbrunnen	über 16 Buchstaben	2026-12-03
+Fastnachtsdienstag	über 16 Buchstaben	2026-12-03
+Fastnachtskampagne	über 16 Buchstaben	2026-12-03
+Fastnachtssamstag	über 16 Buchstaben	2026-12-03
+Fastnachtssitzung	über 16 Buchstaben	2026-12-03
+Fastnachtssonntag	über 16 Buchstaben	2026-12-03
+Fastnachtstreiben	über 16 Buchstaben	2026-12-03
+Fastnachtsveranstaltung	über 16 Buchstaben	2026-12-03
+Fastnachtswochenende	über 16 Buchstaben	2026-12-03
+Fastnachtumzug	Zweifel: Fugen-s fehlt, nicht im Wörterbuch	2026-12-03
+Fastnachtzeit	Zweifel: Fugen-s fehlt, nicht im Wörterbuch	2026-12-03
+Faszinierend	Duplikat (Kleinschreibung)	2026-12-03
+Fat	Englisch	2026-12-03
+Fata	Silbe/Bruchstück	2026-12-03
+Fatah	Eigenname (Person/Werk/Organisation)	2026-12-03
+Fatal	Duplikat (Kleinschreibung)	2026-12-03
+Fatale	Duplikat (Kleinschreibung)	2026-12-03
+Fate	Englisch	2026-12-03
+Father	Englisch	2026-12-03
+Fathi	Eigenname (Person/Werk/Organisation)	2026-12-03
+Fatih	Eigenname (Person/Werk/Organisation)	2026-12-03
+Fatima	Eigenname (Person/Werk/Organisation)	2026-12-03
+Fatimiden	Eigenname (Dynastie)	2026-12-03
+Faulbank	Zweifel: nicht im Wörterbuch	2026-12-03
+Faulbrand	Zweifel: nicht im Wörterbuch	2026-12-03
+Faulenquartier	Zweifel: nicht im Wörterbuch	2026-12-03
+Faulhaber	Eigenname (Person/Werk/Organisation)	2026-12-03
+Faulkner	Eigenname (Person/Werk/Organisation)	2026-12-03
+Fäulniserscheinung	über 16 Buchstaben	2026-12-03
+Faustausgabe	Zweifel: bezieht sich auf Werktitel	2026-12-03
+Fauster	Zweifel: nicht im Wörterbuch	2026-12-03
+Faustmann	Eigenname (Person/Werk/Organisation)	2026-12-03
+Fausts	Eigenname (Werk, Genitiv)	2026-12-03
+Fauteuil	Zweifel: französisch, nur österr./schweiz. gebräuchlich	2026-12-03
+Favela	Zweifel: portugiesisch, nicht eingedeutscht	2026-12-03
+Favoris	Zweifel: veraltet, kaum bekannt	2026-12-03
+Favorite	Zweifel: veraltet, kaum bekannt	2026-12-03
+Favoritenstellung	über 16 Buchstaben	2026-12-03
+Faxen	Duplikat (Kleinschreibung)	2026-12-03
+Fay	Eigenname (Person/Werk/Organisation)	2026-12-03
+Faye	Eigenname (Person/Werk/Organisation)	2026-12-03
+Fayed	Eigenname (Person/Werk/Organisation)	2026-12-03
+Fayette	Eigenname (Ort)	2026-12-03
+Fe	unter 3 Buchstaben	2026-12-03
+Fear	Englisch	2026-12-03
+feat	Abkürzung	2026-12-03
+Feber	Dialekt (österreichisch)	2026-12-03
+febril	Zweifel: lateinischer Fachbegriff	2026-12-03
+Februarrevolution	über 16 Buchstaben	2026-12-03
+Februarsession	Zweifel: schweizerischer Fachbegriff	2026-12-03
+Fechner	Eigenname (Person/Werk/Organisation)	2026-12-03
+fechsen	Dialekt (österreichisch)	2026-12-03
+Fechsung	Dialekt (österreichisch)	2026-12-03
+Fechten	Duplikat (Kleinschreibung)	2026-12-03
+Fed	Abkürzung	2026-12-03
+Federal	Englisch	2026-12-03
+Federation	Englisch	2026-12-03
+Fédération	Sonderzeichen/Akzent	2026-12-03
+Federballschläger	über 16 Buchstaben	2026-12-03
+Federbrett	Zweifel: nicht im Wörterbuch	2026-12-03
+Federer	Eigenname (Person/Werk/Organisation)	2026-12-03
+Federico	Eigenname (Person/Werk/Organisation)	2026-12-03
+Federkernmatratze	über 16 Buchstaben	2026-12-03
+Federn	Duplikat (Kleinschreibung)	2026-12-03
+Federschale	Zweifel: nicht im Wörterbuch	2026-12-03
+Federstutz	Zweifel: nicht im Wörterbuch	2026-12-03
+Federtier	Zweifel: nicht im Wörterbuch	2026-12-03
+Federweiß	Duplikat (Kleinschreibung)	2026-12-03
+Feed	Zweifel: englisch, im Deutschen selten	2026-12-03
+Feel	Englisch	2026-12-03
+Feet	Englisch	2026-12-03
+Fehboa	Zweifel: nicht im Wörterbuch	2026-12-03
+Fehl	Duplikat (Kleinschreibung)	2026-12-03
+Fehlbelegungsabgabe	über 16 Buchstaben	2026-12-03
+Fehleinschätzungen	über 16 Buchstaben	2026-12-03
+Fehlen	Duplikat (Kleinschreibung)	2026-12-03
+Fehlende	Duplikat (Kleinschreibung)	2026-12-03
+Fehlentscheidungen	über 16 Buchstaben	2026-12-03
+Fehlentwicklungen	über 16 Buchstaben	2026-12-03
+Fehlgang	Zweifel: Fachbegriff, kaum bekannt	2026-12-03
+Fehlheim	Eigenname (Ort)	2026-12-03
+Fehlinterpretation	über 16 Buchstaben	2026-12-03
+fehlinterpretieren	über 16 Buchstaben	2026-12-03
+fehlinterpretiert	über 16 Buchstaben	2026-12-03
+Fehlmann	Eigenname (Person/Werk/Organisation)	2026-12-03
+Fehlt	Duplikat (Kleinschreibung)	2026-12-03
+Fehmarn	Eigenname (Insel)	2026-12-03
+Fehr	Eigenname (Person/Werk/Organisation)	2026-12-03
+Fei	Silbe/Bruchstück	2026-12-03
+Feierabendbeschäftigung	über 16 Buchstaben	2026-12-03
+Feierabendschwatz	über 16 Buchstaben	2026-12-03
+Feierabendverkehr	über 16 Buchstaben	2026-12-03
+Feiern	Duplikat (Kleinschreibung)	2026-12-03
+Feiersinger	Eigenname (Person/Werk/Organisation)	2026-12-03
+Feiertags	Duplikat (Kleinschreibung)	2026-12-03
+Feiertagsstimmung	über 16 Buchstaben	2026-12-03
+Feiertagszuschlag	über 16 Buchstaben	2026-12-03
+Feierwerk	Eigenname (Person/Werk/Organisation)	2026-12-03
+Feige	Duplikat (Kleinschreibung)	2026-12-03
+Feigen	Duplikat (Kleinschreibung)	2026-12-03
+Feilschen	Duplikat (Kleinschreibung)	2026-12-03
+Feilstrich	Zweifel: nicht im Wörterbuch	2026-12-03
+Feime	Dialekt (norddeutsch)	2026-12-03
+Fein	Duplikat (Kleinschreibung)	2026-12-03
+Féin	Sonderzeichen/Akzent	2026-12-03
+Feinansprache	Zweifel: nicht im Wörterbuch	2026-12-03
+Feinbier	Zweifel: nicht im Wörterbuch	2026-12-03
+Feinblechwalzwerk	über 16 Buchstaben	2026-12-03
+Feind	Duplikat (Kleinschreibung)	2026-12-03
+Feine	Duplikat (Kleinschreibung)	2026-12-03
+Feinsämerei	Zweifel: nicht im Wörterbuch	2026-12-03
+Feinschmeckerlokal	über 16 Buchstaben	2026-12-03
+Feinstaubbelastung	über 16 Buchstaben	2026-12-03
+Feinstbearbeitung	über 16 Buchstaben	2026-12-03
+Feinste	Duplikat (Kleinschreibung)	2026-12-03
+Feinsten	Duplikat (Kleinschreibung)	2026-12-03
+Feinwertung	Zweifel: nicht im Wörterbuch	2026-12-03
+Feinzinklegierung	über 16 Buchstaben	2026-12-03
+Feist	Duplikat (Kleinschreibung)	2026-12-03
+Feistritz	Ort (kleiner Ort)	2026-12-03
+Feitel	Dialekt (österreichisch)	2026-12-03
+Feldbach	Ort (kleiner Ort)	2026-12-03
+Feldbaubrigade	Zweifel: DDR-Fachbegriff	2026-12-03
+Feldbaubrigadier	Zweifel: DDR-Fachbegriff	2026-12-03
+Feldberg	Eigenname (Berg)	2026-12-03
+Feldberger	Eigenname (Berg/Ort)	2026-12-03
+Feldbrigade	Zweifel: DDR-Fachbegriff	2026-12-03
+Feldbrigadier	Zweifel: DDR-Fachbegriff	2026-12-03
+Feldbusch	Zweifel: Eigenname oder seltene Bildung	2026-12-03
+Felddienstordnung	über 16 Buchstaben	2026-12-03
+Felddienstvorschrift	über 16 Buchstaben	2026-12-03
+Feldgrill	Zweifel: nicht im Wörterbuch	2026-12-03
+Feldhaus	Eigenname (Person/Werk/Organisation)	2026-12-03
+Feldhoff	Eigenname (Person/Werk/Organisation)	2026-12-03
+Feldkirch	Ort (kleiner Ort)	2026-12-03
+Feldkirchen	Ort (kleiner Ort)	2026-12-03
+Feldkircher	Ort (kleiner Ort)	2026-12-03
+Feldman	Eigenname (Person/Werk/Organisation)	2026-12-03
+Feldmann	Eigenname (Person/Werk/Organisation)	2026-12-03
+Feldmarschalleutnant	über 16 Buchstaben	2026-12-03
+Feldmarschallleutnant	über 16 Buchstaben	2026-12-03
+Feldmeisterschaft	über 16 Buchstaben	2026-12-03
+Feldmoching	Ort (kleiner Ort)	2026-12-03
+Feldmühle	Eigenname (Person/Werk/Organisation)	2026-12-03
+Feldschiessen	Dialekt (schweizerisch, ohne ß)	2026-12-03
+Feldschützengesellschaft	über 16 Buchstaben	2026-12-03
+Feldstraße	Eigenname (Straße)	2026-12-03
+Feldüberlegenheit	über 16 Buchstaben	2026-12-03
+Felgenhauer	Eigenname (Person/Werk/Organisation)	2026-12-03
+Felice	Eigenname (Person/Werk/Organisation)	2026-12-03
+Felicia	Eigenname (Person/Werk/Organisation)	2026-12-03
+Felicitas	Eigenname (Person/Werk/Organisation)	2026-12-03
+Felipe	Eigenname (Person/Werk/Organisation)	2026-12-03
+Felix	Eigenname (Person/Werk/Organisation)	2026-12-03
+Félix	Sonderzeichen/Akzent	2026-12-03
+Fellbach	Ort (kleiner Ort)	2026-12-03
+Feller	Eigenname (Person/Werk/Organisation)	2026-12-03
+Fellhauer	Eigenname (Person/Werk/Organisation)	2026-12-03
+Fellhorn	Eigenname (Berg)	2026-12-03
+Fellini	Eigenname (Person/Werk/Organisation)	2026-12-03
+Fellkrämer	Zweifel: nicht im Wörterbuch	2026-12-03
+Fellner	Eigenname (Person/Werk/Organisation)	2026-12-03
+Fellow	Englisch	2026-12-03
+Fellows	Englisch	2026-12-03
+Fellowship	Englisch	2026-12-03
+Felsabschuss	Zweifel: nicht im Wörterbuch	2026-12-03
+Felsberg	Ort (kleiner Ort)	2026-12-03
+Felsbrust	Zweifel: nicht im Wörterbuch	2026-12-03
+Felsenreitschule	Eigenname (Person/Werk/Organisation)	2026-12-03
+Felski	Eigenname (Person/Werk/Organisation)	2026-12-03
+Female	Englisch	2026-12-03
+Femerling	Zweifel: nicht im Wörterbuch	2026-12-03
+Femme	fremdsprachig (französisch)	2026-12-03
+Femur	Zweifel: lateinischer Fachbegriff	2026-12-03
+Fender	Zweifel: englisch bzw. Markenname, nicht sehr bekannt	2026-12-03
+Fenerbahce	Eigenname (Person/Werk/Organisation)	2026-12-03
+Fenerbahçe	Sonderzeichen/Akzent	2026-12-03
+Feng	Silbe/Bruchstück	2026-12-03
+Fenn	Dialekt (norddeutsch)	2026-12-03
+Fenner	Eigenname (Person/Werk/Organisation)	2026-12-03
+Fensterausschnitt	über 16 Buchstaben	2026-12-03
+Fensterbalken	Dialekt (österreichisch)	2026-12-03
+Fensterbord	Zweifel: nicht im Wörterbuch	2026-12-03
+Fenstereinfassung	über 16 Buchstaben	2026-12-03
+Fensterhersteller	über 16 Buchstaben	2026-12-03
+fensterln	Dialekt (bairisch/österreichisch)	2026-12-03
+Fensterprogramm	Zweifel: nicht im Wörterbuch	2026-12-03
+Fenstertag	Dialekt (österreichisch)	2026-12-03
+Fensterverkleidung	über 16 Buchstaben	2026-12-03
+Fenz	Silbe/Bruchstück	2026-12-03
+fer	Silbe/Bruchstück	2026-12-03
+Ferber	Eigenname (Person/Werk/Organisation)	2026-12-03
+Ferch	Ort (kleiner Ort)	2026-12-03
+Ferdinand	Eigenname (Person/Werk/Organisation)	2026-12-03
+Ferdinands	Eigenname (Person/Werk/Organisation)	2026-12-03
+Ferenc	Eigenname (Person/Werk/Organisation)	2026-12-03
+Ferguson	Eigenname (Person/Werk/Organisation)	2026-12-03
+Feri	Eigenname (Person/Werk/Organisation)	2026-12-03
+Ferialtag	Dialekt (österreichisch)	2026-12-03
+Ferialzeit	Dialekt (österreichisch)	2026-12-03
+Ferienappartement	über 16 Buchstaben	2026-12-03
+Ferienbekanntschaft	über 16 Buchstaben	2026-12-03
+Ferienbeschäftigung	über 16 Buchstaben	2026-12-03
+Ferienfluggesellschaft	über 16 Buchstaben	2026-12-03
+Ferienhausbesitzer	über 16 Buchstaben	2026-12-03
+Ferienspassaktion	Tippfehler (Ferienspaß)	2026-12-03
+Ferienspielkind	Zweifel: nicht im Wörterbuch	2026-12-03
+Ferkelaufzuchtfutter	über 16 Buchstaben	2026-12-03
+Fermat	Eigenname (Person/Werk/Organisation)	2026-12-03
+Fern	Duplikat (Kleinschreibung)	2026-12-03
+Fernand	Eigenname (Person/Werk/Organisation)	2026-12-03
+Fernandes	Eigenname (Person/Werk/Organisation)	2026-12-03
+Fernandez	Eigenname (Person/Werk/Organisation)	2026-12-03
+Fernández	Sonderzeichen/Akzent	2026-12-03
+Fernando	Eigenname (Person/Werk/Organisation)	2026-12-03
+Fernbleibe	Tippfehler	2026-12-03
+Fernbleiben	Duplikat (Kleinschreibung)	2026-12-03
+Ferndispatcher	Englisch	2026-12-03
+Ferne	Duplikat (Kleinschreibung)	2026-12-03
+Fernen	Duplikat (Kleinschreibung)	2026-12-03
+Ferner	Duplikat (Kleinschreibung)	2026-12-03
+Ferngasgesellschaft	über 16 Buchstaben	2026-12-03
+Ferngasversorgung	über 16 Buchstaben	2026-12-03
+Fernmeldebataillon	über 16 Buchstaben	2026-12-03
+Fernmeldegeheimnis	über 16 Buchstaben	2026-12-03
+Fernmelderegiment	über 16 Buchstaben	2026-12-03
+Fernmeldesatellit	über 16 Buchstaben	2026-12-03
+Fernmeldetechniker	über 16 Buchstaben	2026-12-03
+Fernpass	Eigenname (Pass/Berg)	2026-12-03
+Fernschnelltriebwagen	über 16 Buchstaben	2026-12-03
+Fernschreibdienst	über 16 Buchstaben	2026-12-03
+Fernschreiben	Duplikat (Kleinschreibung)	2026-12-03
+Fernschreibmaschine	über 16 Buchstaben	2026-12-03
+Fernschreibverkehr	über 16 Buchstaben	2026-12-03
+Fernsehaufzeichnung	über 16 Buchstaben	2026-12-03
+Fernsehausstrahlung	über 16 Buchstaben	2026-12-03
+Fernsehautomat	Zweifel: nicht im Wörterbuch	2026-12-03
+Fernsehberichterstattung	über 16 Buchstaben	2026-12-03
+Fernsehbildschirm	über 16 Buchstaben	2026-12-03
+Fernsehdiskussion	über 16 Buchstaben	2026-12-03
+Fernsehdokumentation	über 16 Buchstaben	2026-12-03
+Fernsehen	Duplikat (Kleinschreibung)	2026-12-03
+Fernsehgarten	Zweifel: Sendungsname	2026-12-03
+Fernsehgeschichte	über 16 Buchstaben	2026-12-03
+Fernsehgesellschaft	über 16 Buchstaben	2026-12-03
+Fernsehinszenierung	über 16 Buchstaben	2026-12-03
+Fernsehjournalismus	über 16 Buchstaben	2026-12-03
+Fernsehjournalist	über 16 Buchstaben	2026-12-03
+Fernsehjournalistin	über 16 Buchstaben	2026-12-03
+Fernsehkino	Zweifel: nicht im Wörterbuch	2026-12-03
+Fernsehkommentator	über 16 Buchstaben	2026-12-03
+Fernsehlandschaft	über 16 Buchstaben	2026-12-03
+faß	veraltete ß-Schreibung	2026-12-03
+faßt	veraltete ß-Schreibung	2026-12-03
+Faßbarkeit	veraltete ß-Schreibung	2026-12-03
+Faßlichkeit	veraltete ß-Schreibung	2026-12-03
