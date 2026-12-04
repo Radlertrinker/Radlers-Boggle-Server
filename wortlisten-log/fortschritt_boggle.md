@@ -130,7 +130,7 @@ Hinweis: Ein Paket ist größer als 2.000 Wörter. Jeder Lauf prüft maximal 2.0
 
 ### 2026-12-04 – BEREINIGEN – Tag 5 / Paket 5 (A–M: Geweine – Infrastrukturen)
 - Geprüft: `Geweine` – `gnadenlos` (2.000 Wörter, jedes Wort einzeln durchgesehen)
-- **Geprüft bis:** `gnadenlos` (nächster BEREINIGEN-Lauf für Paket 5 A–M setzt mit `Gnadenmittel` bzw. dem nächsten Wort nach `gnadenlos` fort)
+- **Geprüft bis:** `gnadenlos` (nächster BEREINIGEN-Lauf für Paket 5 A–M setzt mit `gnadenlose` fort)
 - Entfernt: 505 · Hinzugefügt: 0 · In Kleinschreibung umgeschrieben: alle übrigen großgeschriebenen Einträge des Bereichs (1.495 Wörter verbleiben)
   - davon über 16 Buchstaben: 210, Duplikate durch Kleinschreibung: 50, Sonderzeichen/Akzente (Géza, Glacéleder, Glâne): 3, Personen-/Vornamen: 60, Eigennamen (Orte, Gebiete, Flüsse, Werke, Organisationen): 15, kleine Orte: 19, kleine Länder/Kantone (Ghana und Ableitungen, Glarus und Ableitungen): 11, Englisch/fremdsprachig: 17, Abkürzungen/Bruchstücke (ggf, GmbH, GmbHs, gGmbH, GfK, Gewi, Glos): 7, Dialekt (österreichisch inkl. Fugenformen ohne s wie Gewichtklasse, Gewichtverlust; schweizerisch: gleichentags, gewissermassen, gleichermassen; norddeutsch: giepern, gieprig): 19, veraltete ß-Schreibung (gewiß, Gewißheit, gewißlich, gewußt): 4, Tippfehler (Glenchek): 1, Zweifel: 89
 - Reihenfolge des Bereichs unverändert (nur kleingeschrieben), Paketgrenzen bleiben stabil.
