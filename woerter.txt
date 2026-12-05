@@ -97196,6 +97196,7 @@ inhaftieren
 inhaftiert
 inhaftierte
 inhaftierten
+inhaftierter
 inhaftierung
 inhalation
 inhalator
@@ -97210,6 +97211,7 @@ inhaltlich
 inhaltliche
 inhaltlichen
 inhaltlicher
+inhaltliches
 inhaltlos
 inhaltreich
 inhalts
@@ -97219,8 +97221,12 @@ inhaltserklärung
 inhaltsgleich
 inhaltskontrolle
 inhaltsleer
+inhaltsleere
 inhaltslos
+inhaltsloser
 inhaltsreich
+inhaltsreiche
+inhaltsreichen
 inhaltsschwer
 inhaltsstoff
 inhaltsstoffe
@@ -97469,6 +97475,9 @@ innerhalb
 innerkirchlich
 innerkoreanisch
 innerlich
+innerliche
+innerlichen
+innerlicher
 innerlichkeit
 innern
 innerörtlich
@@ -97483,6 +97492,8 @@ innerstädtische
 innerstädtischen
 innerste
 innersten
+innerster
+innerstes
 innerverbandlich
 innerviert
 innerweltlich
@@ -97491,8 +97502,10 @@ innewohnen
 innig
 innige
 innigen
+inniger
 innigkeit
 inniglich
+innigste
 innigstgeliebt
 innovation
 innovationen
@@ -97511,6 +97524,7 @@ innovator
 innsbruck
 innsbrucker
 innung
+innungen
 innungsbetrieb
 innungslade
 innungsmeister
@@ -97519,6 +97533,7 @@ inoffiziell
 inoffizielle
 inoffiziellen
 inoffizieller
+inoffizielles
 inoperabel
 inopportun
 input
@@ -97540,6 +97555,7 @@ insekt
 insekten
 insektenart
 insektenarten
+insektenbisse
 insektenblütler
 insektenforscher
 insektenfraß
@@ -97551,9 +97567,11 @@ insektenlarven
 insektennetz
 insektenplage
 insektenpulver
+insektenschutz
 insektenspray
 insektenstaat
 insektenstich
+insektenstiche
 insektenwelt
 insektizid
 insektiziden
@@ -97562,6 +97580,8 @@ inselartig
 inselberg
 inselbevölkerung
 inselbewohner
+inselbewohnerin
+inselchen
 inseldasein
 inselfest
 inselflora
@@ -97584,9 +97604,11 @@ inselregierung
 inselreich
 inselrepublik
 inselstaat
+inselstaaten
 inselstaates
 inselstadt
 inselteil
+inselurlaub
 inselvolk
 inselwelt
 inselzelle
@@ -97622,6 +97644,7 @@ insolenz
 insolvent
 insolvente
 insolventen
+insolventer
 insolvenz
 insolvenzantrag
 insolvenzen
@@ -97647,10 +97670,15 @@ inspektor
 inspektoren
 inspektorenteam
 inspektorin
+inspektors
 inspiration
+inspirationen
 inspirativ
 inspirator
 inspirieren
+inspirierend
+inspirierende
+inspirierenden
 inspiriert
 inspirierte
 inspirierten
@@ -97661,10 +97689,12 @@ inspizierung
 instabil
 instabile
 instabilen
+instabiler
 instabilität
 installateur
 installation
 installationen
+installiere
 installieren
 installiert
 installierte
@@ -97683,9 +97713,11 @@ instanzenzug
 instinkt
 instinktartig
 instinkte
+instinkten
 instinkthaft
 instinkthandlung
 instinktiv
+instinktive
 instinktleben
 instinktlos
 instinktmäßig
@@ -97755,6 +97787,8 @@ inszenierungen
 intakt
 intakte
 intakten
+intakter
+intaktes
 intaktheit
 intarsia
 intarsie
@@ -97799,8 +97833,10 @@ intelligente
 intelligenten
 intelligenter
 intelligentes
+intelligenteste
 intelligenz
 intelligenzblatt
+intelligenzen
 intelligenzfrage
 intelligenzgrad
 intelligenzler
@@ -97831,6 +97867,7 @@ intensivhaltung
 intensivieren
 intensiviert
 intensivierte
+intensivierten
 intensivierung
 intensivkultur
 intensivkurs
@@ -97842,6 +97879,7 @@ intensivpflege
 intensivseminar
 intensivstall
 intensivstation
+intensivste
 intensivsten
 intensivtäter
 intensivtraining
@@ -97853,6 +97891,7 @@ interaktionen
 interaktiv
 interaktive
 interaktiven
+interaktiver
 interaktives
 interaktivität
 interbrigadist
@@ -97865,6 +97904,7 @@ interessant
 interessante
 interessanten
 interessanter
+interessantere
 interessantes
 interessanteste
 interessantesten
@@ -97888,6 +97928,7 @@ interessiert
 interessierte
 interessierten
 interessierter
+interessiertes
 interessiertheit
 interface
 interferenz
@@ -97948,6 +97989,7 @@ internetangebot
 internetauftritt
 internetausgabe
 internetbenutzer
+internetbetrug
 internetdienst
 internetfähig
 internetfirma
@@ -97990,6 +98032,7 @@ interpretationen
 interpreten
 interpreter
 interpretierbar
+interpretiere
 interpretieren
 interpretiert
 interpretierte
@@ -98015,12 +98058,15 @@ intervenierte
 intervention
 interventionen
 interview
+interviewe
 interviewen
 interviewer
 interviewerin
 interviewpartner
 interviews
 interviewt
+interviewte
+interviewten
 interviewtermin
 interviewwunsch
 interzonal
@@ -98037,6 +98083,7 @@ intimbereich
 intime
 intimen
 intimer
+intimes
 intimfeind
 intimität
 intimleben
@@ -98069,10 +98116,14 @@ introspektion
 introvertiert
 intuition
 intuitiv
+intuitive
+intuitiven
+intuitiver
 intus
 inuit
 invalid
 invalide
+invaliden
 invalidenrente
 invalidenrentner
 invalidisieren
@@ -98092,6 +98143,7 @@ invasoren
 invektive
 inventar
 inventaraufnahme
+inventare
 inventarisation
 inventarisieren
 inventarisierung
@@ -98217,6 +98269,7 @@ irgendwelch
 irgendwelche
 irgendwelchen
 irgendwelcher
+irgendwelches
 irgendwer
 irgendwie
 irgendwo
@@ -98230,6 +98283,7 @@ irisch
 irische
 irischen
 irischer
+irisches
 irisieren
 irland
 irländer
@@ -98239,12 +98293,14 @@ irokesen
 irokesenschnitt
 ironie
 ironiefrei
+ironien
 ironiker
 ironisch
 ironische
 ironischen
 ironischer
 ironischerweise
+ironisches
 ironisieren
 ironisiert
 ironisierung
@@ -98280,6 +98336,7 @@ irrenhäusler
 irrenpfleger
 irrenwärter
 irreparabel
+irrer
 irrereden
 irreversibel
 irreversiblen
@@ -98296,8 +98353,10 @@ irritationen
 irritieren
 irritierend
 irritierende
+irritierender
 irritiert
 irritierte
+irritierten
 irrläufer
 irrlehre
 irrlicht
@@ -98312,9 +98371,13 @@ irrtum
 irrtümer
 irrtümern
 irrtümlich
+irrtümliche
+irrtümlicher
+irrtums
 irrung
 irrungen
 irrweg
+irrwege
 irrwisch
 irrwitz
 irrwitzig
@@ -98369,6 +98432,7 @@ isolatoren
 isolierband
 isolierbaracke
 isolierdraht
+isoliere
 isolieren
 isolierende
 isolierer
@@ -98386,6 +98450,7 @@ isolierten
 isolierter
 isoliertheit
 isolierung
+isolierungen
 isolierzelle
 isolierzimmer
 isomorph
