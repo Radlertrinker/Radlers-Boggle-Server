@@ -166,3 +166,11 @@ Hinweis: Ein Paket ist größer als 2.000 Wörter. Jeder Lauf prüft maximal 2.0
 - Abgleich mit der Entfernt-Datei: keines der Wörter stand dort; wegen Länge > 16 verworfen: innenministerinnen, intensivstationen.
 - Sortierung: in den bereinigten Bereich einsortiert (ä/ö/ü wie a/o/u, ß wie ss), Rest der Datei unverändert, keine Duplikate.
 - Unsichere Fälle: keine. Selten/bewusst nicht ergänzt: du-Formen (installierst, interpretierst, isolierst), irrem, intimeren.
+
+### 2026-12-06 – BEREINIGEN – Tag 7 / Paket 7 (A–M: Küstenvolk – Música)
+- Geprüft: `Küstenvolk` – `lapidare` (2.000 Wörter, jedes Wort einzeln durchgesehen; Paket 7 war bisher unberührt)
+- **Geprüft bis:** `lapidare` (nächster BEREINIGEN-Lauf für Paket 7 A–M setzt mit dem Wort nach `lapidare` fort, d. h. `lapidarer`/`lapidarsten` …)
+- Entfernt: 1.267 · Hinzugefügt: 0 · In Kleinschreibung umgeschrieben: 534 (übrige 199 waren schon klein)
+  - davon über 16 Buchstaben: 352, Eigennamen (Personen, Orte, Marken, Kleinstaaten wie Kuwait/Laos): 132, Duplikate durch Kleinschreibung: 30, Englisch: 22, fremdsprachig: 8, unter 3 Buchstaben: 5, veraltete ß-Schreibung: 5, Zweifel (seltene, fachsprachliche oder unübliche Zusammensetzungen/Formen, z. B. Landesjugend…-, Länder…-, Lagerzins, Lackiererinnung): 713
+- Reihenfolge des Bereichs unverändert, Paketgrenzen bleiben stabil. `woerter_nsfw.txt` unberührt.
+- Bewusst behalten (geprüft): Label(s), Lady, Lampion, Lamborghini, Lada, Lancia, Labrador, Lambda, Laktose, lala, Lakai, Ladenhüter, Landjäger, Landpomeranze, lackmeiern
