@@ -182,3 +182,13 @@ Hinweis: Ein Paket ist größer als 2.000 Wörter. Jeder Lauf prüft maximal 2.0
   - davon über 16 Buchstaben/unter 3/Sonderzeichen: 272, Eigennamen (Personen, Orte, Marken, Akronym NASA): 85, Duplikate durch Kleinschreibung: 57, veraltete ß-Schreibung: 6, englisch/fremdsprachig: 4, Tippfehler: 1, Zweifel (seltene/fachsprachliche Zusammensetzungen wie Nachbar-/Nachfolge-/Nachwuchs-/Nacht-/Nahrungs-Komposita, Namens-/Narren-/Nasen-Komposita, zu-Infinitive wie nachzuholen): 902
 - Reihenfolge des Bereichs unverändert, Paketgrenzen bleiben stabil. `woerter_nsfw.txt` unberührt.
 - Bewusst behalten (geprüft): Nachtigall, Nachhaltigkeit, Nackedei, Narrenzunft, Narrensitzung, Nairobi, Namibia, Napalm, nanu, naja, Nashorn, Nationalpark, Nationalhymne
+
+### 2026-12-07 – ERGAENZEN – Tag 8 / Paket 1 (N–Z: na – Platzgeld)
+- Bearbeiteter Bereich: `nabe` – `nationalrat` (der heute früh bereinigte Teil von Paket 1 N–Z; der Rest ist noch unbereinigt, dort nichts ergänzt)
+- **Ergänzt bis:** `nationalrat` (nächster ERGAENZEN-Lauf für Paket 1 N–Z setzt danach fort)
+- **Geprüft bis** (BEREINIGEN) bleibt unverändert: `Nationalratskandidat`
+- Entfernt: 0 · Hinzugefügt: 150 (alle deutsch, keine englischstämmigen Wörter)
+- Ergänzt: Verb-Präteritum- und Partizipformen (nachdachte, nachhalf, nachkam, nachwies …), Adjektivendungen und Steigerungen (nachlässige, nahrhafte, nahtlose, naivere, närrische …), einzelne Plurale/Komposita (nabelschnüre, nadelöhre, nacktschnecken, namenstage …).
+- Abgleich mit der Entfernt-Datei: keines der Wörter stand dort; Wörter über 16 Buchstaben verworfen.
+- Sortierung: in den bereinigten Bereich einsortiert (ä/ö/ü wie a/o/u, ß wie ss), Rest der Datei unverändert, keine Duplikate.
+- Unsichere Fälle: keine. Bewusst nicht ergänzt (selten/150er-Grenze): z. B. du-Formen, nachtigallen, narzisstin, nationalismen.
