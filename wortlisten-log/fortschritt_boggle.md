@@ -174,3 +174,11 @@ Hinweis: Ein Paket ist größer als 2.000 Wörter. Jeder Lauf prüft maximal 2.0
   - davon über 16 Buchstaben: 352, Eigennamen (Personen, Orte, Marken, Kleinstaaten wie Kuwait/Laos): 132, Duplikate durch Kleinschreibung: 30, Englisch: 22, fremdsprachig: 8, unter 3 Buchstaben: 5, veraltete ß-Schreibung: 5, Zweifel (seltene, fachsprachliche oder unübliche Zusammensetzungen/Formen, z. B. Landesjugend…-, Länder…-, Lagerzins, Lackiererinnung): 713
 - Reihenfolge des Bereichs unverändert, Paketgrenzen bleiben stabil. `woerter_nsfw.txt` unberührt.
 - Bewusst behalten (geprüft): Label(s), Lady, Lampion, Lamborghini, Lada, Lancia, Labrador, Lambda, Laktose, lala, Lakai, Ladenhüter, Landjäger, Landpomeranze, lackmeiern
+
+### 2026-12-07 – BEREINIGEN – Tag 8 / Paket 1 (N–Z: na – Platzgeld)
+- Geprüft: `na` – `Nationalratskandidat` (2.000 Wörter, jedes Wort einzeln durchgesehen; Paket 1 N–Z war bisher unberührt)
+- **Geprüft bis:** `Nationalratskandidat` (nächster BEREINIGEN-Lauf für Paket 1 N–Z setzt mit dem Wort nach `Nationalratskandidat` fort)
+- Entfernt: 1.327 · Hinzugefügt: 0 · In Kleinschreibung umgeschrieben: 399 (Rest war schon klein bzw. entfernt)
+  - davon über 16 Buchstaben/unter 3/Sonderzeichen: 272, Eigennamen (Personen, Orte, Marken, Akronym NASA): 85, Duplikate durch Kleinschreibung: 57, veraltete ß-Schreibung: 6, englisch/fremdsprachig: 4, Tippfehler: 1, Zweifel (seltene/fachsprachliche Zusammensetzungen wie Nachbar-/Nachfolge-/Nachwuchs-/Nacht-/Nahrungs-Komposita, Namens-/Narren-/Nasen-Komposita, zu-Infinitive wie nachzuholen): 902
+- Reihenfolge des Bereichs unverändert, Paketgrenzen bleiben stabil. `woerter_nsfw.txt` unberührt.
+- Bewusst behalten (geprüft): Nachtigall, Nachhaltigkeit, Nackedei, Narrenzunft, Narrensitzung, Nairobi, Namibia, Napalm, nanu, naja, Nashorn, Nationalpark, Nationalhymne
