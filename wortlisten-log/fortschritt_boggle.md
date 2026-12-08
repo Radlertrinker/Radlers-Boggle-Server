@@ -192,3 +192,11 @@ Hinweis: Ein Paket ist größer als 2.000 Wörter. Jeder Lauf prüft maximal 2.0
 - Abgleich mit der Entfernt-Datei: keines der Wörter stand dort; Wörter über 16 Buchstaben verworfen.
 - Sortierung: in den bereinigten Bereich einsortiert (ä/ö/ü wie a/o/u, ß wie ss), Rest der Datei unverändert, keine Duplikate.
 - Unsichere Fälle: keine. Bewusst nicht ergänzt (selten/150er-Grenze): z. B. du-Formen, nachtigallen, narzisstin, nationalismen.
+
+### 2026-12-08 – BEREINIGEN – Tag 9 / Paket 2 (N–Z: Platzgestaltung – Rpf)
+- Geprüft: `Platzgestaltung` – `Prätor` (2.000 Wörter, jedes Wort einzeln durchgesehen; Paket 2 N–Z war bisher unberührt)
+- **Geprüft bis:** `Prätor` (nächster BEREINIGEN-Lauf für Paket 2 N–Z setzt mit `Pratt` fort)
+- Entfernt: 1.097 · Hinzugefügt: 0 · In Kleinschreibung umgeschrieben: alle übrigen Einträge des Bereichs (903 Wörter verbleiben)
+  - davon über 16 Buchstaben: 157, Eigennamen (Personen, Orte, Regionen, Firmen): 117, Duplikate durch Kleinschreibung: 42, Englisch/nicht eingedeutscht: 41, fremdsprachig/Fachwort: 24, Dialekt (nicht badisch): 17, veraltete Schreibweise: 6, unter 3 Buchstaben: 3, Sonderzeichen: 2, Zweifel (seltene/fachsprachliche Zusammensetzungen, v. a. Platz-/Polizei-/Politik-/Post-/Porzellan-/Pracht-/Prämien-/Präsidenten-Komposita): 688
+- Reihenfolge des Bereichs unverändert, Paketgrenzen bleiben stabil. `woerter_nsfw.txt` unberührt.
+- Bewusst behalten (geprüft): playback, playboy, playoff(s), playstation, podcast(s), poker, pool/poolen, pop-Komposita (gängige), powerpoint, porsche, prada, potsdam, prag, pompeji, polen/portugal + Ableitungen, plugin(s), plotter, poster, pomp, pope, poppen, pornografie/porno (Wörterbuchwörter)
