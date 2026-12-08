@@ -210,3 +210,7 @@ Hinweis: Ein Paket ist größer als 2.000 Wörter. Jeder Lauf prüft maximal 2.0
 - Abgleich mit der Entfernt-Datei: Wörter, die dort standen (pogromen, pokern, politbüros, populär/populismus-Gruppe), wurden nicht aufgenommen; Wörter über 16 Buchstaben verworfen.
 - Sortierung: in den bereinigten Bereich einsortiert (ä/ö/ü wie a/o/u), Rest der Datei unverändert, keine Duplikate.
 - Unsichere Fälle: keine. Bewusst nicht ergänzt (selten/150er-Grenze): z. B. du-Formen, seltene Steigerungen, plumpste, polterten.
+
+### 2026-12-08 – Wiederherstellung (manuell, auf Wunsch des Nutzers)
+- 2288 Wörter wiederhergestellt, die am 06.–08.12. nur wegen „Zweifel“ entfernt worden waren (zu strenge Auslegung). Ihre Zeilen wurden aus der Entfernt-Datei gestrichen.
+- Diese Wörter nicht erneut aus diesem Grund entfernen. Regel seit heute: seltene, korrekt gebildete deutsche Wörter bleiben drin.
