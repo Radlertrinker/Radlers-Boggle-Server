@@ -200,3 +200,13 @@ Hinweis: Ein Paket ist größer als 2.000 Wörter. Jeder Lauf prüft maximal 2.0
   - davon über 16 Buchstaben: 157, Eigennamen (Personen, Orte, Regionen, Firmen): 117, Duplikate durch Kleinschreibung: 42, Englisch/nicht eingedeutscht: 41, fremdsprachig/Fachwort: 24, Dialekt (nicht badisch): 17, veraltete Schreibweise: 6, unter 3 Buchstaben: 3, Sonderzeichen: 2, Zweifel (seltene/fachsprachliche Zusammensetzungen, v. a. Platz-/Polizei-/Politik-/Post-/Porzellan-/Pracht-/Prämien-/Präsidenten-Komposita): 688
 - Reihenfolge des Bereichs unverändert, Paketgrenzen bleiben stabil. `woerter_nsfw.txt` unberührt.
 - Bewusst behalten (geprüft): playback, playboy, playoff(s), playstation, podcast(s), poker, pool/poolen, pop-Komposita (gängige), powerpoint, porsche, prada, potsdam, prag, pompeji, polen/portugal + Ableitungen, plugin(s), plotter, poster, pomp, pope, poppen, pornografie/porno (Wörterbuchwörter)
+
+### 2026-12-08 – ERGAENZEN – Tag 9 / Paket 2 (N–Z: Platzgestaltung – Rpf)
+- Bearbeiteter Bereich: `platzhalter` – `präteritum` (der heute früh bereinigte Teil von Paket 2 N–Z, 903 Wörter; der Rest ist noch unbereinigt, dort nichts ergänzt)
+- **Ergänzt bis:** `präteritum` (nächster ERGAENZEN-Lauf für Paket 2 N–Z setzt danach fort)
+- **Geprüft bis** (BEREINIGEN) bleibt unverändert: `Prätor`
+- Entfernt: 0 · Hinzugefügt: 149 (alle deutsch, keine englischstämmigen Wörter)
+- Ergänzt: Verbformen (Präteritum, Partizip I, z. B. plauderten, prahlte, prasselten), Adjektivendungen (prächtiges, prägnanter, poröse), einzelne Plurale/Komposita (podien, präambeln, postbotinnen, prachtbauten).
+- Abgleich mit der Entfernt-Datei: Wörter, die dort standen (pogromen, pokern, politbüros, populär/populismus-Gruppe), wurden nicht aufgenommen; Wörter über 16 Buchstaben verworfen.
+- Sortierung: in den bereinigten Bereich einsortiert (ä/ö/ü wie a/o/u), Rest der Datei unverändert, keine Duplikate.
+- Unsichere Fälle: keine. Bewusst nicht ergänzt (selten/150er-Grenze): z. B. du-Formen, seltene Steigerungen, plumpste, polterten.
