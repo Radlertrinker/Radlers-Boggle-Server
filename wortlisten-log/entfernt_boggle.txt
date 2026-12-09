@@ -4016,3 +4016,406 @@ Prätention	fremdsprachig/Fachwort	2026-12-08
 Prater	fremdsprachig/Fachwort	2026-12-08
 präterital	fremdsprachig/Fachwort	2026-12-08
 Prätor	fremdsprachig/Fachwort	2026-12-08
+rtr	Eigenname	2026-12-09
+ruanda	Eigenname	2026-12-09
+ruandas	Eigenname	2026-12-09
+ruander	Eigenname	2026-12-09
+ruandisch	Eigenname	2026-12-09
+ruandischen	Eigenname	2026-12-09
+rubber	Englisch/nicht eingedeutscht	2026-12-09
+ruben	Eigenname	2026-12-09
+rubens	Eigenname	2026-12-09
+rübertragen	Zweifel: vermutlich Tippfehler von „rübertragen“ (kein belegtes Verb)	2026-12-09
+rübezahl	Eigenname	2026-12-09
+rubinstein	Eigenname	2026-12-09
+rübsamen	Eigenname	2026-12-09
+ruby	Eigenname	2026-12-09
+ruchheim	Eigenname	2026-12-09
+ruck	Duplikat (Kleinschreibung)	2026-12-09
+rück	Wortbruchstück	2026-12-09
+rückbildungsgymnastik	regelwidrig: über 16 Buchstaben	2026-12-09
+rückblenden	Duplikat (Kleinschreibung)	2026-12-09
+rückblickend	Duplikat (Kleinschreibung)	2026-12-09
+rücken	Duplikat (Kleinschreibung)	2026-12-09
+rückenbeschwerden	regelwidrig: über 16 Buchstaben	2026-12-09
+rückenmarkschwindsucht	regelwidrig: über 16 Buchstaben	2026-12-09
+rückenmarksegment	regelwidrig: über 16 Buchstaben	2026-12-09
+rückenschwimmen	Duplikat (Kleinschreibung)	2026-12-09
+rucker	Eigenname	2026-12-09
+rücker	Eigenname	2026-12-09
+rückert	Eigenname	2026-12-09
+rückfahrmöglichkeit	regelwidrig: über 16 Buchstaben	2026-12-09
+rückfallgefährdet	regelwidrig: über 16 Buchstaben	2026-12-09
+rückfallkriminalität	regelwidrig: über 16 Buchstaben	2026-12-09
+rückforderungsanspruch	regelwidrig: über 16 Buchstaben	2026-12-09
+rückfragen	Duplikat (Kleinschreibung)	2026-12-09
+rückführungsabkommen	regelwidrig: über 16 Buchstaben	2026-12-09
+rückgabeforderung	regelwidrig: über 16 Buchstaben	2026-12-09
+rückgratverkrümmung	regelwidrig: über 16 Buchstaben	2026-12-09
+rückhaltlosigkeit	regelwidrig: über 16 Buchstaben	2026-12-09
+rückkehrmöglichkeit	regelwidrig: über 16 Buchstaben	2026-12-09
+rücklagenentnahme	regelwidrig: über 16 Buchstaben	2026-12-09
+rückraumspielerin	regelwidrig: über 16 Buchstaben	2026-12-09
+rückrundenauftakt	regelwidrig: über 16 Buchstaben	2026-12-09
+rückrundenbesprechung	regelwidrig: über 16 Buchstaben	2026-12-09
+rückrundenspieltag	regelwidrig: über 16 Buchstaben	2026-12-09
+rucksackverpflegung	regelwidrig: über 16 Buchstaben	2026-12-09
+rückschluß	veraltete Schreibweise	2026-12-09
+rücksichtslosigkeit	regelwidrig: über 16 Buchstaben	2026-12-09
+rückspielen	Duplikat (Kleinschreibung)	2026-12-09
+ruckstuhl	Eigenname	2026-12-09
+rücktrittsabsicht	regelwidrig: über 16 Buchstaben	2026-12-09
+rücktrittsangebot	regelwidrig: über 16 Buchstaben	2026-12-09
+rücktrittsankündigung	regelwidrig: über 16 Buchstaben	2026-12-09
+rücktrittsaufforderung	regelwidrig: über 16 Buchstaben	2026-12-09
+rücktrittsdrohung	regelwidrig: über 16 Buchstaben	2026-12-09
+rücktrittserklärung	regelwidrig: über 16 Buchstaben	2026-12-09
+rücktrittsforderung	regelwidrig: über 16 Buchstaben	2026-12-09
+rücktrittsforderungen	regelwidrig: über 16 Buchstaben	2026-12-09
+rücktrittsgedanke	regelwidrig: über 16 Buchstaben	2026-12-09
+rücktrittsgerücht	regelwidrig: über 16 Buchstaben	2026-12-09
+rücktrittsschreiben	regelwidrig: über 16 Buchstaben	2026-12-09
+rückübernahmeabkommen	regelwidrig: über 16 Buchstaben	2026-12-09
+rückübertragungsanspruch	regelwidrig: über 16 Buchstaben	2026-12-09
+rückversicherungsgeschäft	regelwidrig: über 16 Buchstaben	2026-12-09
+rückversicherungsgesellschaft	regelwidrig: über 16 Buchstaben	2026-12-09
+rückversicherungsvertrag	regelwidrig: über 16 Buchstaben	2026-12-09
+rückwärtsbewegung	regelwidrig: über 16 Buchstaben	2026-12-09
+rückwärtsfahren	Duplikat (Kleinschreibung)	2026-12-09
+rückwärtskrümmung	regelwidrig: über 16 Buchstaben	2026-12-09
+rückweisungsantrag	regelwidrig: über 16 Buchstaben	2026-12-09
+rückwirkungsverbot	regelwidrig: über 16 Buchstaben	2026-12-09
+rückzahlungsanspruch	regelwidrig: über 16 Buchstaben	2026-12-09
+rückzahlungsforderung	regelwidrig: über 16 Buchstaben	2026-12-09
+rückzahlungsverpflichtung	regelwidrig: über 16 Buchstaben	2026-12-09
+rückzugsmöglichkeit	regelwidrig: über 16 Buchstaben	2026-12-09
+rüd	Eigenname	2026-12-09
+ruda	Eigenname	2026-12-09
+rudd	Eigenname	2026-12-09
+rüde	Duplikat (Kleinschreibung)	2026-12-09
+rüden	Duplikat (Kleinschreibung)	2026-12-09
+rudergesellschaft	regelwidrig: über 16 Buchstaben	2026-12-09
+rudern	Duplikat (Kleinschreibung)	2026-12-09
+rudersdorf	Eigenname	2026-12-09
+rüdesheim	Eigenname	2026-12-09
+rüdesheimer	Eigenname	2026-12-09
+rudi	Eigenname	2026-12-09
+rüdiger	Eigenname	2026-12-09
+rudolf	Eigenname	2026-12-09
+rudolfs	Eigenname	2026-12-09
+rudolph	Eigenname	2026-12-09
+rudolstadt	Eigenname	2026-12-09
+rudow	Eigenname	2026-12-09
+rudrer	Eigenname	2026-12-09
+rudy	Eigenname	2026-12-09
+rue	Eigenname	2026-12-09
+rue	Eigenname	2026-12-09
+rufe	Duplikat (Kleinschreibung)	2026-12-09
+rufen	Duplikat (Kleinschreibung)	2026-12-09
+ruff	Eigenname	2026-12-09
+rufus	Eigenname	2026-12-09
+ruge	Eigenname	2026-12-09
+rügen	Eigenname	2026-12-09
+rügen	Eigenname	2026-12-09
+rügener	Eigenname	2026-12-09
+rüger	Eigenname	2026-12-09
+rühe	Eigenname	2026-12-09
+ruhestandsbeamter	regelwidrig: über 16 Buchstaben	2026-12-09
+ruhig	Duplikat (Kleinschreibung)	2026-12-09
+rühl	Eigenname	2026-12-09
+ruhla	Eigenname	2026-12-09
+ruhland	Eigenname	2026-12-09
+rühle	Eigenname	2026-12-09
+ruhleben	Eigenname	2026-12-09
+rühmann	Eigenname	2026-12-09
+ruhpolding	Eigenname	2026-12-09
+ruhrfestspiel	Eigenname	2026-12-09
+ruhrgas	Eigenname	2026-12-09
+ruhrkohle	Eigenname	2026-12-09
+ruhrort	Eigenname	2026-12-09
+ruhrstadion	Eigenname	2026-12-09
+ruhrtriennale	Eigenname	2026-12-09
+rui	Eigenname	2026-12-09
+ruisseau	Eigenname	2026-12-09
+ruiz	Eigenname	2026-12-09
+ruland	Eigenname	2026-12-09
+rule	Englisch/nicht eingedeutscht	2026-12-09
+rules	Englisch/nicht eingedeutscht	2026-12-09
+rum	Duplikat (Kleinschreibung)	2026-12-09
+rumänisch	Duplikat (Kleinschreibung)	2026-12-09
+rumänische	Duplikat (Kleinschreibung)	2026-12-09
+rumantsch	Eigenname	2026-12-09
+rumble	Englisch/nicht eingedeutscht	2026-12-09
+rumkabbeln	Dialekt (nicht badisch)	2026-12-09
+rumkohlen	Dialekt (nicht badisch)	2026-12-09
+rummelsberg	Eigenname	2026-12-09
+rummelsburg	Eigenname	2026-12-09
+rummenigge	Eigenname	2026-12-09
+rumpesen	Dialekt (nicht badisch)	2026-12-09
+rumpfgeschäftsjahr	regelwidrig: über 16 Buchstaben	2026-12-09
+rumpler	Eigenname	2026-12-09
+rumrich	Eigenname	2026-12-09
+rums	Duplikat (Kleinschreibung)	2026-12-09
+rumsfeld	Eigenname	2026-12-09
+run	Englisch/nicht eingedeutscht	2026-12-09
+rund	Duplikat (Kleinschreibung)	2026-12-09
+runde	Duplikat (Kleinschreibung)	2026-12-09
+runden	Duplikat (Kleinschreibung)	2026-12-09
+rundfunkänderungsstaatsvertrag	regelwidrig: über 16 Buchstaben	2026-12-09
+rundfunkansprache	regelwidrig: über 16 Buchstaben	2026-12-09
+rundfunkanstalten	regelwidrig: über 16 Buchstaben	2026-12-09
+rundfunkempfänger	regelwidrig: über 16 Buchstaben	2026-12-09
+rundfunkgenehmigung	regelwidrig: über 16 Buchstaben	2026-12-09
+rundfunkgesellschaft	regelwidrig: über 16 Buchstaben	2026-12-09
+rundfunkinterview	regelwidrig: über 16 Buchstaben	2026-12-09
+rundfunkjournalist	regelwidrig: über 16 Buchstaben	2026-12-09
+rundfunkkommentar	regelwidrig: über 16 Buchstaben	2026-12-09
+rundfunkkommentator	regelwidrig: über 16 Buchstaben	2026-12-09
+rundfunkkommission	regelwidrig: über 16 Buchstaben	2026-12-09
+rundfunklandschaft	regelwidrig: über 16 Buchstaben	2026-12-09
+rundfunklautsprecher	regelwidrig: über 16 Buchstaben	2026-12-09
+rundfunkmechaniker	regelwidrig: über 16 Buchstaben	2026-12-09
+rundfunkorchester	regelwidrig: über 16 Buchstaben	2026-12-09
+rundfunkreportage	regelwidrig: über 16 Buchstaben	2026-12-09
+rundfunksprecherin	regelwidrig: über 16 Buchstaben	2026-12-09
+rundfunkstaatsvertrag	regelwidrig: über 16 Buchstaben	2026-12-09
+rundfunkteilnehmer	regelwidrig: über 16 Buchstaben	2026-12-09
+rundfunkübertragung	regelwidrig: über 16 Buchstaben	2026-12-09
+rundfunkveranstalter	regelwidrig: über 16 Buchstaben	2026-12-09
+rundholzeinschlag	regelwidrig: über 16 Buchstaben	2026-12-09
+rundstreckenrennen	regelwidrig: über 16 Buchstaben	2026-12-09
+rundstrickmaschine	regelwidrig: über 16 Buchstaben	2026-12-09
+rundweg	Duplikat (Kleinschreibung)	2026-12-09
+runge	Eigenname	2026-12-09
+runks	Wortbruchstück	2026-12-09
+runksen	Dialekt (nicht badisch)	2026-12-09
+runner	Englisch/nicht eingedeutscht	2026-12-09
+running	Englisch/nicht eingedeutscht	2026-12-09
+runs	Englisch/nicht eingedeutscht	2026-12-09
+rupert	Eigenname	2026-12-09
+rupertsberg	Eigenname	2026-12-09
+rupfen	Duplikat (Kleinschreibung)	2026-12-09
+rupp	Eigenname	2026-12-09
+ruppert	Eigenname	2026-12-09
+rupprecht	Eigenname	2026-12-09
+ruppsack	Dialekt (nicht badisch)	2026-12-09
+ruprecht	Eigenname	2026-12-09
+rur	Eigenname	2026-12-09
+rural	Duplikat (Kleinschreibung)	2026-12-09
+rürup	Eigenname	2026-12-09
+rus	Eigenname	2026-12-09
+rusch	Eigenname	2026-12-09
+rüschenverzierung	regelwidrig: über 16 Buchstaben	2026-12-09
+rush	Eigenname	2026-12-09
+rushdie	Eigenname	2026-12-09
+ruslan	Eigenname	2026-12-09
+russ	Eigenname	2026-12-09
+russel	Eigenname	2026-12-09
+russell	Eigenname	2026-12-09
+russells	Eigenname	2026-12-09
+rüsselsheim	Eigenname	2026-12-09
+rüsselsheimer	Eigenname	2026-12-09
+russia	Englisch/nicht eingedeutscht	2026-12-09
+russisch	Duplikat (Kleinschreibung)	2026-12-09
+russische	Duplikat (Kleinschreibung)	2026-12-09
+russischen	Duplikat (Kleinschreibung)	2026-12-09
+rußland	veraltete Schreibweise	2026-12-09
+rußlands	veraltete Schreibweise	2026-12-09
+rüssmann	Eigenname	2026-12-09
+russo	Eigenname	2026-12-09
+russpartikelfilter	regelwidrig: über 16 Buchstaben	2026-12-09
+rust	Eigenname	2026-12-09
+rustica	fremdsprachig (lateinisch)	2026-12-09
+rüstungsbeschränkung	regelwidrig: über 16 Buchstaben	2026-12-09
+rüstungseinschränkung	regelwidrig: über 16 Buchstaben	2026-12-09
+rüstungselektronik	regelwidrig: über 16 Buchstaben	2026-12-09
+rüstungsindustrie	regelwidrig: über 16 Buchstaben	2026-12-09
+rüstungskontrolle	regelwidrig: über 16 Buchstaben	2026-12-09
+rüstungskonversion	regelwidrig: über 16 Buchstaben	2026-12-09
+rüstungslieferung	regelwidrig: über 16 Buchstaben	2026-12-09
+rüstungspotenzial	regelwidrig: über 16 Buchstaben	2026-12-09
+rüstungsproduktion	regelwidrig: über 16 Buchstaben	2026-12-09
+rüstungsproduzent	regelwidrig: über 16 Buchstaben	2026-12-09
+rüstungsstaatssekretär	regelwidrig: über 16 Buchstaben	2026-12-09
+rüstungsunternehmen	regelwidrig: über 16 Buchstaben	2026-12-09
+rusty	Eigenname	2026-12-09
+rut	Eigenname	2026-12-09
+ruta	Eigenname	2026-12-09
+rutemöller	Eigenname	2026-12-09
+rutgers	Eigenname	2026-12-09
+ruth	Eigenname	2026-12-09
+rüthen	Eigenname	2026-12-09
+rutherford	Eigenname	2026-12-09
+rüti	Eigenname	2026-12-09
+rutschen	Duplikat (Kleinschreibung)	2026-12-09
+rutschmann	Eigenname	2026-12-09
+rutte	Eigenname	2026-12-09
+rüttgers	Eigenname	2026-12-09
+ruud	Eigenname	2026-12-09
+ruz	Eigenname	2026-12-09
+ruzicka	Eigenname	2026-12-09
+ry	regelwidrig: unter 3 Buchstaben	2026-12-09
+ryan	Eigenname	2026-12-09
+ryder	Eigenname	2026-12-09
+rydlewicz	Eigenname	2026-12-09
+rye	Eigenname	2026-12-09
+ryu	Eigenname	2026-12-09
+sa	regelwidrig: unter 3 Buchstaben	2026-12-09
+sa	regelwidrig: unter 3 Buchstaben	2026-12-09
+saad	Eigenname	2026-12-09
+saakaschwili	Eigenname	2026-12-09
+saalbach	Eigenname	2026-12-09
+saalburg	Eigenname	2026-12-09
+saale	Eigenname	2026-12-09
+saales	Eigenname	2026-12-09
+saaletal	Eigenname	2026-12-09
+saalfeld	Eigenname	2026-12-09
+saalfelden	Eigenname	2026-12-09
+saalfrank	Eigenname	2026-12-09
+saane	Eigenname	2026-12-09
+saar	Eigenname	2026-12-09
+saarbergwerk	Eigenname	2026-12-09
+saarburg	Eigenname	2026-12-09
+saargebiet	Eigenname	2026-12-09
+saarländischen	Duplikat (Kleinschreibung)	2026-12-09
+saarlandliga	Eigenname	2026-12-09
+saarlandstraße	Eigenname	2026-12-09
+saarlouis	Eigenname	2026-12-09
+saarow	Eigenname	2026-12-09
+saarpfalz	Eigenname	2026-12-09
+saarschleife	Eigenname	2026-12-09
+saarstahl	Eigenname	2026-12-09
+saarstraße	Eigenname	2026-12-09
+saatguthersteller	regelwidrig: über 16 Buchstaben	2026-12-09
+saatkamp	Eigenname	2026-12-09
+saba	Eigenname	2026-12-09
+sabah	Eigenname	2026-12-09
+sabbath	Englisch/nicht eingedeutscht	2026-12-09
+säbener	Eigenname	2026-12-09
+sabina	Eigenname	2026-12-09
+sabine	Eigenname	2026-12-09
+sabinerin	Eigenname	2026-12-09
+sabinus	Eigenname	2026-12-09
+sabotagetätigkeit	regelwidrig: über 16 Buchstaben	2026-12-09
+sabre	Eigenname	2026-12-09
+sabres	Eigenname	2026-12-09
+sabrina	Eigenname	2026-12-09
+sacco	Eigenname	2026-12-09
+sachalin	Eigenname	2026-12-09
+sachbeschädigungen	regelwidrig: über 16 Buchstaben	2026-12-09
+sachenbacher	Eigenname	2026-12-09
+sachgebietsleiter	regelwidrig: über 16 Buchstaben	2026-12-09
+sachgebietsleiterin	regelwidrig: über 16 Buchstaben	2026-12-09
+sachkostenzuschuss	regelwidrig: über 16 Buchstaben	2026-12-09
+sachkundenachweis	regelwidrig: über 16 Buchstaben	2026-12-09
+sachkundeunterricht	regelwidrig: über 16 Buchstaben	2026-12-09
+sachleistungsprinzip	regelwidrig: über 16 Buchstaben	2026-12-09
+sachs	Eigenname	2026-12-09
+sachsenburg	Eigenname	2026-12-09
+sachsenflur	Eigenname	2026-12-09
+sachsenhaus	Eigenname	2026-12-09
+sachsenhausen	Eigenname	2026-12-09
+sachsenring	Eigenname	2026-12-09
+sachsenwald	Eigenname	2026-12-09
+sächsische	Duplikat (Kleinschreibung)	2026-12-09
+sächsischen	Duplikat (Kleinschreibung)	2026-12-09
+sachstandsbericht	regelwidrig: über 16 Buchstaben	2026-12-09
+sachverhaltsdarstellung	regelwidrig: über 16 Buchstaben	2026-12-09
+sachverständigenausschuss	regelwidrig: über 16 Buchstaben	2026-12-09
+sachverständigengutachten	regelwidrig: über 16 Buchstaben	2026-12-09
+sachverständigenkommission	regelwidrig: über 16 Buchstaben	2026-12-09
+sachverständigenorganisation	regelwidrig: über 16 Buchstaben	2026-12-09
+sachverständigenrat	regelwidrig: über 16 Buchstaben	2026-12-09
+sachverständigenrates	regelwidrig: über 16 Buchstaben	2026-12-09
+sachverständigenrats	regelwidrig: über 16 Buchstaben	2026-12-09
+säckingen	Eigenname	2026-12-09
+sacra	Eigenname	2026-12-09
+sacramento	Eigenname	2026-12-09
+sacred	Englisch/nicht eingedeutscht	2026-12-09
+sad	Englisch/nicht eingedeutscht	2026-12-09
+saddam	Eigenname	2026-12-09
+saddams	Eigenname	2026-12-09
+sade	Eigenname	2026-12-09
+sadomasochistisch	regelwidrig: über 16 Buchstaben	2026-12-09
+sadr	Eigenname	2026-12-09
+safer	Englisch/nicht eingedeutscht	2026-12-09
+safety	Englisch/nicht eingedeutscht	2026-12-09
+safin	Eigenname	2026-12-09
+sag	Duplikat (Kleinschreibung)	2026-12-09
+saga	Duplikat (Kleinschreibung)	2026-12-09
+sagan	Eigenname	2026-12-09
+sage	Duplikat (Kleinschreibung)	2026-12-09
+sägebrecht	Eigenname	2026-12-09
+sagen	Duplikat (Kleinschreibung)	2026-12-09
+sägen	Duplikat (Kleinschreibung)	2026-12-09
+sägewerksbesitzer	regelwidrig: über 16 Buchstaben	2026-12-09
+sagmeister	Eigenname	2026-12-09
+sagnol	Eigenname	2026-12-09
+sagt	Duplikat (Kleinschreibung)	2026-12-09
+sahara	Eigenname	2026-12-09
+sahel	Eigenname	2026-12-09
+sahelzone	Eigenname	2026-12-09
+sahin	Eigenname	2026-12-09
+sahra	Eigenname	2026-12-09
+said	Eigenname	2026-12-09
+saigon	Eigenname	2026-12-09
+sail	Englisch/nicht eingedeutscht	2026-12-09
+sailer	Englisch/nicht eingedeutscht	2026-12-09
+sailor	Englisch/nicht eingedeutscht	2026-12-09
+saint	Englisch/nicht eingedeutscht	2026-12-09
+saints	Englisch/nicht eingedeutscht	2026-12-09
+saisonabschlussfeier	regelwidrig: über 16 Buchstaben	2026-12-09
+saisonarbeitskraft	regelwidrig: über 16 Buchstaben	2026-12-09
+saisonbestleistung	regelwidrig: über 16 Buchstaben	2026-12-09
+saisonkennzeichen	regelwidrig: über 16 Buchstaben	2026-12-09
+saisonschlussverkauf	regelwidrig: über 16 Buchstaben	2026-12-09
+saisonverlängerung	regelwidrig: über 16 Buchstaben	2026-12-09
+saisonvorbereitung	regelwidrig: über 16 Buchstaben	2026-12-09
+sakra	Dialekt (nicht badisch)	2026-12-09
+sakrisch	Dialekt (nicht badisch)	2026-12-09
+sal	Eigenname	2026-12-09
+sala	Eigenname	2026-12-09
+saladin	Eigenname	2026-12-09
+salam	Eigenname	2026-12-09
+salamanca	Eigenname	2026-12-09
+salathäuptel	Dialekt (nicht badisch)	2026-12-09
+salazar	Eigenname	2026-12-09
+saldo	Duplikat (Kleinschreibung)	2026-12-09
+sale	Englisch/nicht eingedeutscht	2026-12-09
+saleh	Eigenname	2026-12-09
+salem	Eigenname	2026-12-09
+salemer	Eigenname	2026-12-09
+salerno	Eigenname	2026-12-09
+sales	Englisch/nicht eingedeutscht	2026-12-09
+salieri	Eigenname	2026-12-09
+salih	Eigenname	2026-12-09
+salihamidzic	Eigenname	2026-12-09
+salim	Eigenname	2026-12-09
+salinas	Eigenname	2026-12-09
+salinental	Eigenname	2026-12-09
+salisbury	Eigenname	2026-12-09
+saljut	Eigenname	2026-12-09
+salle	Eigenname	2026-12-09
+salleiste	Eigenname	2026-12-09
+sally	Eigenname	2026-12-09
+salm	Eigenname	2026-12-09
+salman	Eigenname	2026-12-09
+salmon	Englisch/nicht eingedeutscht	2026-12-09
+salmonelleninfektion	regelwidrig: über 16 Buchstaben	2026-12-09
+salmonellenvergiftung	regelwidrig: über 16 Buchstaben	2026-12-09
+salmrohr	Eigenname	2026-12-09
+salome	Eigenname	2026-12-09
+salomo	Eigenname	2026-12-09
+salomon	Eigenname	2026-12-09
+salomos	Eigenname	2026-12-09
+saloniki	Eigenname	2026-12-09
+salou	Eigenname	2026-12-09
+salt	Englisch/nicht eingedeutscht	2026-12-09
+salta	Eigenname	2026-12-09
+salvador	Eigenname	2026-12-09
+salvadorianer	Eigenname	2026-12-09
+salvadorianisch	Eigenname	2026-12-09
+salvator	Eigenname	2026-12-09
+salvatore	Eigenname	2026-12-09
+salzach	Eigenname	2026-12-09
+salzburgring	Eigenname	2026-12-09

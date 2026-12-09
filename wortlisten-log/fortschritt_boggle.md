@@ -211,6 +211,14 @@ Hinweis: Ein Paket ist größer als 2.000 Wörter. Jeder Lauf prüft maximal 2.0
 - Sortierung: in den bereinigten Bereich einsortiert (ä/ö/ü wie a/o/u), Rest der Datei unverändert, keine Duplikate.
 - Unsichere Fälle: keine. Bewusst nicht ergänzt (selten/150er-Grenze): z. B. du-Formen, seltene Steigerungen, plumpste, polterten.
 
+### 2026-12-09 – BEREINIGEN – Tag 10 / Paket 3 (N–Z: rtr – Siederei)
+- Geprüft: `rtr` – `Salzburgring` (2.000 Wörter, jedes Wort einzeln durchgesehen; Paket 3 N–Z war bisher unberührt)
+- **Geprüft bis:** `Salzburgring` (nächster BEREINIGEN-Lauf für Paket 3 N–Z setzt mit dem Wort nach `Salzburgring` fort, d. h. dem nächsten Eintrag in der Datei)
+- Entfernt: 403 · Hinzugefügt: 0 · In Kleinschreibung umgeschrieben: alle übrigen Einträge des Bereichs (1.597 Wörter verbleiben)
+  - davon Eigennamen (Personen, Orte, Flüsse, Firmen, Ruanda-Gruppe): 210, über 16 Buchstaben/Sonderzeichen/unter 3: 117, Duplikate durch Kleinschreibung: 38, Englisch/nicht eingedeutscht: 23, Dialekt (nicht badisch): 8, veraltete Schreibweise: 3, Wortbruchstück: 2, lateinisch: 1, Zweifel: 1 (rübertragen, vermutlich Tippfehler)
+- Reihenfolge des Bereichs unverändert, Paketgrenzen bleiben stabil. `woerter_nsfw.txt` unberührt.
+- Bewusst behalten: Komposita aller Art (Rück-, Rund-, Rüstungs-, Saison-, Sach-Gruppen), rumänien/russland/saarland/sachsen/salzburg + Ableitungen, saab, ryanair, rumpelstilzchen, sachsenspiegel, ruhrgebiet/ruhrpott, ruhr (Krankheit).
+
 ### 2026-12-08 – Wiederherstellung (manuell, auf Wunsch des Nutzers)
 - 2288 Wörter wiederhergestellt, die am 06.–08.12. nur wegen „Zweifel“ entfernt worden waren (zu strenge Auslegung). Ihre Zeilen wurden aus der Entfernt-Datei gestrichen.
 - Diese Wörter nicht erneut aus diesem Grund entfernen. Regel seit heute: seltene, korrekt gebildete deutsche Wörter bleiben drin.
