@@ -226,7 +226,7 @@ Hinweis: Ein Paket ist größer als 2.000 Wörter. Jeder Lauf prüft maximal 2.0
 - Bearbeiteter Bereich: `rubbellos` – `salzburgisch` (der heute früh bereinigte Teil von Paket 3 N–Z; der Rest ist noch unbereinigt, dort nichts ergänzt)
 - **Ergänzt bis:** `salzburgisch` (nächster ERGAENZEN-Lauf für Paket 3 N–Z setzt danach fort)
 - **Geprüft bis** (BEREINIGEN) bleibt unverändert: `Salzburgring`
-- Entfernt: 0 · Hinzugefügt: 149 (alle deutsch, keine englischstämmigen Verbformen; davon Zweifel: 0)
+- Entfernt: 0 · Hinzugefügt: 150 (alle deutsch, keine englischstämmigen Verbformen; davon Zweifel: 0)
 - Ergänzt: Adjektivendungen/Steigerungen, Verbformen (Präteritum, Partizipien, rüber-/runter-Formen), Plurale und Kasusformen.
 - Abgleich mit der Entfernt-Datei: keines der Wörter stand dort. Wörter über 16 Buchstaben verworfen.
 - Sortierung: in den bereinigten Bereich einsortiert (ä/ö/ü wie a/o/u, ß wie ss), Rest der Datei unverändert, keine Duplikate.
