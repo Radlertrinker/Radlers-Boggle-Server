@@ -4419,3 +4419,388 @@ salvator	Eigenname	2026-12-09
 salvatore	Eigenname	2026-12-09
 salzach	Eigenname	2026-12-09
 salzburgring	Eigenname	2026-12-09
+siedewasserreaktor	Länge außerhalb 3–16	2026-12-10
+siedlergemeinschaft	Länge außerhalb 3–16	2026-12-10
+siedlergemeinschaftshaus	Länge außerhalb 3–16	2026-12-10
+siedlergesangverein	Länge außerhalb 3–16	2026-12-10
+siedlungsaktivität	Länge außerhalb 3–16	2026-12-10
+siedlungsentwicklung	Länge außerhalb 3–16	2026-12-10
+siedlungsgebieten	Länge außerhalb 3–16	2026-12-10
+siedlungsgebietes	Länge außerhalb 3–16	2026-12-10
+siedlungsgenossenschaft	Länge außerhalb 3–16	2026-12-10
+siedlungsgeografie	Länge außerhalb 3–16	2026-12-10
+siedlungsgeschichte	Länge außerhalb 3–16	2026-12-10
+siedlungsgesellschaft	Länge außerhalb 3–16	2026-12-10
+siedlungsstruktur	Länge außerhalb 3–16	2026-12-10
+siedlungstätigkeit	Länge außerhalb 3–16	2026-12-10
+siegburg	Eigenname (Person/Ort/Firma)	2026-12-10
+siegburger	Eigenname (Person/Ort/Firma)	2026-12-10
+siegelbach	Eigenname (Person/Ort/Firma)	2026-12-10
+siegeln	Duplikat	2026-12-10
+siegemund	Eigenname (Person/Ort/Firma)	2026-12-10
+siegen	Duplikat	2026-12-10
+siegendorf	Eigenname (Person/Ort/Firma)	2026-12-10
+siegenthaler	Eigenname (Person/Ort/Firma)	2026-12-10
+siegert	Eigenname (Person/Ort/Firma)	2026-12-10
+siegfried	Eigenname (Person/Ort/Firma)	2026-12-10
+siegfrieds	Eigenname (Person/Ort/Firma)	2026-12-10
+sieglinde	Eigenname (Person/Ort/Firma)	2026-12-10
+siegmann	Eigenname (Person/Ort/Firma)	2026-12-10
+siegmar	Eigenname (Person/Ort/Firma)	2026-12-10
+siegmund	Eigenname (Person/Ort/Firma)	2026-12-10
+siegried	Eigenname (Person/Ort/Firma)	2026-12-10
+siegrist	Eigenname (Person/Ort/Firma)	2026-12-10
+siegstadt	Eigenname (Person/Ort/Firma)	2026-12-10
+siegwart	Eigenname (Person/Ort/Firma)	2026-12-10
+siehe	Duplikat	2026-12-10
+sieht	Duplikat	2026-12-10
+sielwall	Eigenname (Person/Ort/Firma)	2026-12-10
+sielwallkreuzung	Eigenname (Person/Ort/Firma)	2026-12-10
+siem	Eigenname (Person/Ort/Firma)	2026-12-10
+siena	Duplikat	2026-12-10
+sierra	Italienisch/Französisch/Lateinisch/nicht eingedeutscht	2026-12-10
+sievers	Eigenname (Person/Ort/Firma)	2026-12-10
+siggi	Eigenname (Person/Ort/Firma)	2026-12-10
+sigi	Eigenname (Person/Ort/Firma)	2026-12-10
+sigismund	Eigenname (Person/Ort/Firma)	2026-12-10
+sigismunds	Eigenname (Person/Ort/Firma)	2026-12-10
+sigmar	Eigenname (Person/Ort/Firma)	2026-12-10
+sigmaringen	Eigenname (Person/Ort/Firma)	2026-12-10
+sigmund	Eigenname (Person/Ort/Firma)	2026-12-10
+signaleinrichtung	Länge außerhalb 3–16	2026-12-10
+signalübertragung	Länge außerhalb 3–16	2026-12-10
+signalverarbeitung	Länge außerhalb 3–16	2026-12-10
+signalvorrichtung	Länge außerhalb 3–16	2026-12-10
+signature	Englisch/nicht eingedeutscht	2026-12-10
+signor	Italienisch/Französisch/Lateinisch/nicht eingedeutscht	2026-12-10
+signora	Italienisch/Französisch/Lateinisch/nicht eingedeutscht	2026-12-10
+signore	Italienisch/Französisch/Lateinisch/nicht eingedeutscht	2026-12-10
+sigrid	Eigenname (Person/Ort/Firma)	2026-12-10
+sigrist	Eigenname (Person/Ort/Firma)	2026-12-10
+sigurd	Eigenname (Person/Ort/Firma)	2026-12-10
+sigurdsson	Eigenname (Person/Ort/Firma)	2026-12-10
+sikorski	Eigenname (Person/Ort/Firma)	2026-12-10
+sikorsky	Eigenname (Person/Ort/Firma)	2026-12-10
+silas	Eigenname (Person/Ort/Firma)	2026-12-10
+silastikstrumpfhose	Länge außerhalb 3–16	2026-12-10
+silber	Duplikat	2026-12-10
+silberbach	Eigenname (Person/Ort/Firma)	2026-12-10
+silberbauer	Eigenname (Person/Ort/Firma)	2026-12-10
+silberberg	Eigenname (Person/Ort/Firma)	2026-12-10
+silberberger	Eigenname (Person/Ort/Firma)	2026-12-10
+silbereisen	Eigenname (Person/Ort/Firma)	2026-12-10
+silberlamé	Sonderzeichen/Fremdzeichen	2026-12-10
+silbermann	Eigenname (Person/Ort/Firma)	2026-12-10
+silbermedaillengewinner	Länge außerhalb 3–16	2026-12-10
+silbermedaillengewinnerin	Länge außerhalb 3–16	2026-12-10
+silbernagel	Eigenname (Person/Ort/Firma)	2026-12-10
+silberne	Duplikat	2026-12-10
+silbernen	Duplikat	2026-12-10
+silberstein	Eigenname (Person/Ort/Firma)	2026-12-10
+silence	Englisch/nicht eingedeutscht	2026-12-10
+silent	Englisch/nicht eingedeutscht	2026-12-10
+silicon	Englisch/nicht eingedeutscht	2026-12-10
+silk	Englisch/nicht eingedeutscht	2026-12-10
+silke	Eigenname (Person/Ort/Firma)	2026-12-10
+sill	Eigenname (Person/Ort/Firma)	2026-12-10
+silla	Eigenname (Person/Ort/Firma)	2026-12-10
+silva	Eigenname (Person/Ort/Firma)	2026-12-10
+silvana	Eigenname (Person/Ort/Firma)	2026-12-10
+silver	Englisch/nicht eingedeutscht	2026-12-10
+silverstone	Englisch/nicht eingedeutscht	2026-12-10
+silvesterfeuerwerk	Länge außerhalb 3–16	2026-12-10
+silvesterknallerei	Länge außerhalb 3–16	2026-12-10
+silvesterpfannkuchen	Länge außerhalb 3–16	2026-12-10
+silvia	Eigenname (Person/Ort/Firma)	2026-12-10
+silvio	Eigenname (Person/Ort/Firma)	2026-12-10
+sim	Eigenname (Person/Ort/Firma)	2026-12-10
+sima	Eigenname (Person/Ort/Firma)	2026-12-10
+simak	Eigenname (Person/Ort/Firma)	2026-12-10
+simeon	Eigenname (Person/Ort/Firma)	2026-12-10
+simitis	Eigenname (Person/Ort/Firma)	2026-12-10
+simmel	Eigenname (Person/Ort/Firma)	2026-12-10
+simmer	Eigenname (Person/Ort/Firma)	2026-12-10
+simmering	Eigenname (Person/Ort/Firma)	2026-12-10
+simmern	Eigenname (Person/Ort/Firma)	2026-12-10
+simmons	Eigenname (Person/Ort/Firma)	2026-12-10
+simon	Eigenname (Person/Ort/Firma)	2026-12-10
+simone	Eigenname (Person/Ort/Firma)	2026-12-10
+simonis	Eigenname (Person/Ort/Firma)	2026-12-10
+simons	Eigenname (Person/Ort/Firma)	2026-12-10
+simpel	Duplikat	2026-12-10
+simple	Duplikat	2026-12-10
+simpson	Eigenname (Person/Ort/Firma)	2026-12-10
+simpsons	Eigenname (Person/Ort/Firma)	2026-12-10
+simrock	Eigenname (Person/Ort/Firma)	2026-12-10
+sims	Eigenname (Person/Ort/Firma)	2026-12-10
+simulationsmodell	Länge außerhalb 3–16	2026-12-10
+simulationsprogramm	Länge außerhalb 3–16	2026-12-10
+simulationstechnik	Länge außerhalb 3–16	2026-12-10
+simultandolmetscher	Länge außerhalb 3–16	2026-12-10
+simultanübersetzung	Länge außerhalb 3–16	2026-12-10
+simunic	Eigenname (Person/Ort/Firma)	2026-12-10
+sin	Italienisch/Französisch/Lateinisch/nicht eingedeutscht	2026-12-10
+sin	Italienisch/Französisch/Lateinisch/nicht eingedeutscht	2026-12-10
+sina	Eigenname (Person/Ort/Firma)	2026-12-10
+sinan	Eigenname (Person/Ort/Firma)	2026-12-10
+sinatra	Eigenname (Person/Ort/Firma)	2026-12-10
+sinclair	Eigenname (Person/Ort/Firma)	2026-12-10
+sind	Duplikat	2026-12-10
+sindbad	Eigenname (Person/Ort/Firma)	2026-12-10
+sindh	Eigenname (Person/Ort/Firma)	2026-12-10
+sine	Italienisch/Französisch/Lateinisch/nicht eingedeutscht	2026-12-10
+sinfonieorchester	Länge außerhalb 3–16	2026-12-10
+singapore	Englisch/nicht eingedeutscht	2026-12-10
+singen	Duplikat	2026-12-10
+singer	Englisch/nicht eingedeutscht	2026-12-10
+singers	Englisch/nicht eingedeutscht	2026-12-10
+singh	Eigenname (Person/Ort/Firma)	2026-12-10
+singhammer	Eigenname (Person/Ort/Firma)	2026-12-10
+singleauskopplung	Länge außerhalb 3–16	2026-12-10
+singleauskopplungen	Länge außerhalb 3–16	2026-12-10
+singstundenbesuch	Länge außerhalb 3–16	2026-12-10
+singulus	Wortbruchstück/bedeutungslos	2026-12-10
+sinken	Duplikat	2026-12-10
+sinkende	Duplikat	2026-12-10
+sinkt	Duplikat	2026-12-10
+sinnen	Duplikat	2026-12-10
+sinner	Eigenname (Person/Ort/Firma)	2026-12-10
+sinneswahrnehmung	Länge außerhalb 3–16	2026-12-10
+sinnverwandtschaft	Länge außerhalb 3–16	2026-12-10
+sinnvoll	Duplikat	2026-12-10
+sinnvolle	Duplikat	2026-12-10
+sinsheim	Eigenname (Person/Ort/Firma)	2026-12-10
+sint	Eigenname (Person/Ort/Firma)	2026-12-10
+sion	Eigenname (Person/Ort/Firma)	2026-12-10
+sioux	Eigenname (Person/Ort/Firma)	2026-12-10
+sippel	Eigenname (Person/Ort/Firma)	2026-12-10
+sissi	Eigenname (Person/Ort/Firma)	2026-12-10
+sister	Englisch/nicht eingedeutscht	2026-12-10
+sisters	Englisch/nicht eingedeutscht	2026-12-10
+site	Englisch/nicht eingedeutscht	2026-12-10
+sites	Englisch/nicht eingedeutscht	2026-12-10
+sittendarstellung	Länge außerhalb 3–16	2026-12-10
+sittenschilderung	Länge außerhalb 3–16	2026-12-10
+sittenverwilderung	Länge außerhalb 3–16	2026-12-10
+sittlichkeitsdelikt	Länge außerhalb 3–16	2026-12-10
+sittlichkeitsverbrechen	Länge außerhalb 3–16	2026-12-10
+sittlichkeitsverbrecher	Länge außerhalb 3–16	2026-12-10
+sittlichkeitsvergehen	Länge außerhalb 3–16	2026-12-10
+situ	Italienisch/Französisch/Lateinisch/nicht eingedeutscht	2026-12-10
+situationsanalyse	Länge außerhalb 3–16	2026-12-10
+situationsbedingt	Länge außerhalb 3–16	2026-12-10
+situationsbericht	Länge außerhalb 3–16	2026-12-10
+situationsbeschreibung	Länge außerhalb 3–16	2026-12-10
+situationsdarstellung	Länge außerhalb 3–16	2026-12-10
+situationsgerecht	Länge außerhalb 3–16	2026-12-10
+sitze	Duplikat	2026-12-10
+sitzen	Duplikat	2026-12-10
+sitzgelegenheiten	Länge außerhalb 3–16	2026-12-10
+sitzmann	Eigenname (Person/Ort/Firma)	2026-12-10
+sitzplatzkapazität	Länge außerhalb 3–16	2026-12-10
+sitzplatzreservierung	Länge außerhalb 3–16	2026-12-10
+sitzt	Duplikat	2026-12-10
+sitzungsaal	Zweifel: vermutlich Tippfehler von Sitzungssaal	2026-12-10
+sitzungsbeschluss	Länge außerhalb 3–16	2026-12-10
+sitzungspräsident	Länge außerhalb 3–16	2026-12-10
+sitzungspräsidentin	Länge außerhalb 3–16	2026-12-10
+sitzungsprotokoll	Länge außerhalb 3–16	2026-12-10
+sitzungsteilnehmer	Länge außerhalb 3–16	2026-12-10
+sitzungsunterbrechung	Länge außerhalb 3–16	2026-12-10
+sitzungsunterlage	Länge außerhalb 3–16	2026-12-10
+sivas	Eigenname (Person/Ort/Firma)	2026-12-10
+sixt	Eigenname (Person/Ort/Firma)	2026-12-10
+sixth	Englisch/nicht eingedeutscht	2026-12-10
+sixties	Englisch/nicht eingedeutscht	2026-12-10
+sixtus	Eigenname (Person/Ort/Firma)	2026-12-10
+skagerrakschlacht	Länge außerhalb 3–16	2026-12-10
+skandalgeschichte	Länge außerhalb 3–16	2026-12-10
+skandalgeschüttelt	Länge außerhalb 3–16	2026-12-10
+skatmeisterschaft	Länge außerhalb 3–16	2026-12-10
+skela	Eigenname (Person/Ort/Firma)	2026-12-10
+skelettkonstruktion	Länge außerhalb 3–16	2026-12-10
+skeptisch	Duplikat	2026-12-10
+skiausleihstation	Länge außerhalb 3–16	2026-12-10
+skibbe	Eigenname (Person/Ort/Firma)	2026-12-10
+skin	Englisch/nicht eingedeutscht	2026-12-10
+skination	Englisch/nicht eingedeutscht	2026-12-10
+skinner	Englisch/nicht eingedeutscht	2026-12-10
+skins	Englisch/nicht eingedeutscht	2026-12-10
+skip	Englisch/nicht eingedeutscht	2026-12-10
+skiweltmeisterschaft	Länge außerhalb 3–16	2026-12-10
+skiweltmeisterschaften	Länge außerhalb 3–16	2026-12-10
+skizzenhaftigkeit	Länge außerhalb 3–16	2026-12-10
+sklavenhaltergesellschaft	Länge außerhalb 3–16	2026-12-10
+sklavenhalterklasse	Länge außerhalb 3–16	2026-12-10
+sklavenhalterordnung	Länge außerhalb 3–16	2026-12-10
+sklavenhalterrepublik	Länge außerhalb 3–16	2026-12-10
+sklavenhalterstaat	Länge außerhalb 3–16	2026-12-10
+skull	Englisch/nicht eingedeutscht	2026-12-10
+skulpturenausstellung	Länge außerhalb 3–16	2026-12-10
+skulpturensammlung	Länge außerhalb 3–16	2026-12-10
+sky	Englisch/nicht eingedeutscht	2026-12-10
+skye	Englisch/nicht eingedeutscht	2026-12-10
+skylab	Englisch/nicht eingedeutscht	2026-12-10
+skyliners	Englisch/nicht eingedeutscht	2026-12-10
+skype	Englisch/nicht eingedeutscht	2026-12-10
+skywalker	Englisch/nicht eingedeutscht	2026-12-10
+slade	Eigenname (Person/Ort/Firma)	2026-12-10
+slater	Eigenname (Person/Ort/Firma)	2026-12-10
+slaughter	Englisch/nicht eingedeutscht	2026-12-10
+slave	Englisch/nicht eingedeutscht	2026-12-10
+slavia	Englisch/nicht eingedeutscht	2026-12-10
+slawische	Duplikat	2026-12-10
+slawischen	Duplikat	2026-12-10
+slayer	Englisch/nicht eingedeutscht	2026-12-10
+sleep	Englisch/nicht eingedeutscht	2026-12-10
+slim	Englisch/nicht eingedeutscht	2026-12-10
+slingpumps	Englisch/nicht eingedeutscht	2026-12-10
+sloan	Eigenname (Person/Ort/Firma)	2026-12-10
+slobodan	Eigenname (Person/Ort/Firma)	2026-12-10
+slomka	Eigenname (Person/Ort/Firma)	2026-12-10
+sloterdijk	Eigenname (Person/Ort/Firma)	2026-12-10
+slots	Englisch/nicht eingedeutscht	2026-12-10
+slovan	Eigenname (Person/Ort/Firma)	2026-12-10
+slow	Englisch/nicht eingedeutscht	2026-12-10
+slowakische	Duplikat	2026-12-10
+slowakischen	Duplikat	2026-12-10
+slowenische	Duplikat	2026-12-10
+slubice	Eigenname (Person/Ort/Firma)	2026-12-10
+sm	Wortbruchstück/bedeutungslos	2026-12-10
+smackdown	Englisch/nicht eingedeutscht	2026-12-10
+small	Englisch/nicht eingedeutscht	2026-12-10
+smart	Duplikat	2026-12-10
+smartphon	Englisch/nicht eingedeutscht	2026-12-10
+smile	Englisch/nicht eingedeutscht	2026-12-10
+smith	Eigenname (Person/Ort/Firma)	2026-12-10
+smiths	Eigenname (Person/Ort/Firma)	2026-12-10
+smithsonian	Eigenname (Person/Ort/Firma)	2026-12-10
+smoke	Englisch/nicht eingedeutscht	2026-12-10
+smoken	Englisch/nicht eingedeutscht	2026-12-10
+smoker	Englisch/nicht eingedeutscht	2026-12-10
+smolensk	Eigenname (Person/Ort/Firma)	2026-12-10
+smyrna	Eigenname (Person/Ort/Firma)	2026-12-10
+smyth	Eigenname (Person/Ort/Firma)	2026-12-10
+smythe	Eigenname (Person/Ort/Firma)	2026-12-10
+snake	Englisch/nicht eingedeutscht	2026-12-10
+snoop	Englisch/nicht eingedeutscht	2026-12-10
+snow	Englisch/nicht eingedeutscht	2026-12-10
+so	Länge außerhalb 3–16	2026-12-10
+so	Länge außerhalb 3–16	2026-12-10
+soap	Englisch/nicht eingedeutscht	2026-12-10
+soares	Eigenname (Person/Ort/Firma)	2026-12-10
+sobald	Duplikat	2026-12-10
+sobernheim	Eigenname (Person/Ort/Firma)	2026-12-10
+sobernheimer	Eigenname (Person/Ort/Firma)	2026-12-10
+sobieski	Eigenname (Person/Ort/Firma)	2026-12-10
+soccer	Englisch/nicht eingedeutscht	2026-12-10
+social	Englisch/nicht eingedeutscht	2026-12-10
+socialist	Englisch/nicht eingedeutscht	2026-12-10
+socialista	Englisch/nicht eingedeutscht	2026-12-10
+sociedad	Englisch/nicht eingedeutscht	2026-12-10
+societe	Englisch/nicht eingedeutscht	2026-12-10
+société	Italienisch/Französisch/Lateinisch/nicht eingedeutscht	2026-12-10
+society	Englisch/nicht eingedeutscht	2026-12-10
+sockelarbeitslosigkeit	Länge außerhalb 3–16	2026-12-10
+socken	Duplikat	2026-12-10
+sodann	Duplikat	2026-12-10
+soden	Eigenname (Person/Ort/Firma)	2026-12-10
+söder	Eigenname (Person/Ort/Firma)	2026-12-10
+soeben	Duplikat	2026-12-10
+soest	Eigenname (Person/Ort/Firma)	2026-12-10
+soester	Eigenname (Person/Ort/Firma)	2026-12-10
+sofern	Duplikat	2026-12-10
+sofie	Eigenname (Person/Ort/Firma)	2026-12-10
+sofort	Duplikat	2026-12-10
+soforthilfeprogramm	Länge außerhalb 3–16	2026-12-10
+soft	Duplikat	2026-12-10
+softwareentwickler	Länge außerhalb 3–16	2026-12-10
+softwareentwicklung	Länge außerhalb 3–16	2026-12-10
+softwarehersteller	Länge außerhalb 3–16	2026-12-10
+softwareindustrie	Länge außerhalb 3–16	2026-12-10
+softwareproduzent	Länge außerhalb 3–16	2026-12-10
+softwarespezialist	Länge außerhalb 3–16	2026-12-10
+softwareunternehmen	Länge außerhalb 3–16	2026-12-10
+sog	Duplikat	2026-12-10
+sogar	Duplikat	2026-12-10
+sogenannte	Duplikat	2026-12-10
+sohler	Eigenname (Person/Ort/Firma)	2026-12-10
+soho	Eigenname (Person/Ort/Firma)	2026-12-10
+soissons	Eigenname (Person/Ort/Firma)	2026-12-10
+sokol	Eigenname (Person/Ort/Firma)	2026-12-10
+sokolov	Eigenname (Person/Ort/Firma)	2026-12-10
+sokrates	Eigenname (Person/Ort/Firma)	2026-12-10
+solana	Eigenname (Person/Ort/Firma)	2026-12-10
+solange	Duplikat	2026-12-10
+solanum	Wortbruchstück/bedeutungslos	2026-12-10
+solar	Duplikat	2026-12-10
+solaris	Eigenname (Person/Ort/Firma)	2026-12-10
+solarworld	Eigenname (Person/Ort/Firma)	2026-12-10
+solch	Duplikat	2026-12-10
+solche	Duplikat	2026-12-10
+solchen	Duplikat	2026-12-10
+solches	Duplikat	2026-12-10
+soldatenfreizeitheim	Länge außerhalb 3–16	2026-12-10
+soldatentumorhilfe	Wortbruchstück/bedeutungslos	2026-12-10
+sölden	Eigenname (Person/Ort/Firma)	2026-12-10
+soldier	Englisch/nicht eingedeutscht	2026-12-10
+soleil	Italienisch/Französisch/Lateinisch/nicht eingedeutscht	2026-12-10
+solid	Englisch/nicht eingedeutscht	2026-12-10
+solid	Englisch/nicht eingedeutscht	2026-12-10
+solidargemeinschaft	Länge außerhalb 3–16	2026-12-10
+solidarisierungseffekt	Länge außerhalb 3–16	2026-12-10
+solidaritätsabgabe	Länge außerhalb 3–16	2026-12-10
+solidaritätsadresse	Länge außerhalb 3–16	2026-12-10
+solidaritätsaktion	Länge außerhalb 3–16	2026-12-10
+solidaritätsbeitrag	Länge außerhalb 3–16	2026-12-10
+solidaritätsbekundung	Länge außerhalb 3–16	2026-12-10
+solidaritätsbewegung	Länge außerhalb 3–16	2026-12-10
+solidaritätsbeweis	Länge außerhalb 3–16	2026-12-10
+solidaritätserklärung	Länge außerhalb 3–16	2026-12-10
+solidaritätsfonds	Länge außerhalb 3–16	2026-12-10
+solidaritätsgedanke	Länge außerhalb 3–16	2026-12-10
+solidaritätsgefühl	Länge außerhalb 3–16	2026-12-10
+solidaritätsgruppe	Länge außerhalb 3–16	2026-12-10
+solidaritätskomitee	Länge außerhalb 3–16	2026-12-10
+solidaritätskonto	Länge außerhalb 3–16	2026-12-10
+solidaritätskonzert	Länge außerhalb 3–16	2026-12-10
+solidaritätskundgebung	Länge außerhalb 3–16	2026-12-10
+solidaritätsmarke	Länge außerhalb 3–16	2026-12-10
+solidaritätsmarsch	Länge außerhalb 3–16	2026-12-10
+solidaritätsprinzip	Länge außerhalb 3–16	2026-12-10
+solidaritätsspende	Länge außerhalb 3–16	2026-12-10
+solidaritätsstiftung	Länge außerhalb 3–16	2026-12-10
+solidaritätsstreik	Länge außerhalb 3–16	2026-12-10
+solidaritätsveranstaltung	Länge außerhalb 3–16	2026-12-10
+solidaritätszuschlag	Länge außerhalb 3–16	2026-12-10
+solidarnosc	Italienisch/Französisch/Lateinisch/nicht eingedeutscht	2026-12-10
+solidarność	Sonderzeichen/Fremdzeichen	2026-12-10
+solide	Duplikat	2026-12-10
+solistenvereinigung	Länge außerhalb 3–16	2026-12-10
+solitär	Duplikat	2026-12-10
+solitude	Italienisch/Französisch/Lateinisch/nicht eingedeutscht	2026-12-10
+soll	Duplikat	2026-12-10
+sollen	Duplikat	2026-12-10
+solling	Eigenname (Person/Ort/Firma)	2026-12-10
+söllner	Eigenname (Person/Ort/Firma)	2026-12-10
+sollte	Duplikat	2026-12-10
+sollten	Duplikat	2026-12-10
+solms	Eigenname (Person/Ort/Firma)	2026-12-10
+solo	Duplikat	2026-12-10
+solomon	Eigenname (Person/Ort/Firma)	2026-12-10
+solon	Eigenname (Person/Ort/Firma)	2026-12-10
+solothurn	Eigenname (Person/Ort/Firma)	2026-12-10
+solothurner	Eigenname (Person/Ort/Firma)	2026-12-10
+solschenizyn	Eigenname (Person/Ort/Firma)	2026-12-10
+soltau	Eigenname (Person/Ort/Firma)	2026-12-10
+solution	Englisch/nicht eingedeutscht	2026-12-10
+solutions	Englisch/nicht eingedeutscht	2026-12-10
+some	Englisch/nicht eingedeutscht	2026-12-10
+somerset	Eigenname (Person/Ort/Firma)	2026-12-10
+somerville	Eigenname (Person/Ort/Firma)	2026-12-10
+something	Englisch/nicht eingedeutscht	2026-12-10
+something	Englisch/nicht eingedeutscht	2026-12-10
+somit	Duplikat	2026-12-10
+somme	Eigenname (Person/Ort/Firma)	2026-12-10
+sommerausstellung	Länge außerhalb 3–16	2026-12-10
+sömmerda	Eigenname (Person/Ort/Firma)	2026-12-10
