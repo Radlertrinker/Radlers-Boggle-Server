@@ -239,3 +239,12 @@ Hinweis: Ein Paket ist größer als 2.000 Wörter. Jeder Lauf prüft maximal 2.0
   - davon Eigennamen: 137, über 16 Buchstaben/Sonderzeichen/unter 3: 116, Duplikate durch Kleinschreibung: 52, Englisch/nicht eingedeutscht: 63, Italienisch/Französisch/Latein: 12, Wortbruchstück: 4, Zweifel: 1 (sitzungsaal, vermutlich Tippfehler von Sitzungssaal)
 - Reihenfolge des Bereichs unverändert, Paketgrenzen bleiben stabil. `woerter_nsfw.txt` unberührt.
 - Bewusst behalten: Komposita aller Art (Sieger-, Sieges-, Silber-, Silvester-, Sommer-, Sonder-, Sozial-, Spar-Gruppen), siemens, sixt, sindelfingen, siena, sparta, spandau, sony, Lehnwörter (sightseeing, sitcom, skeleton, skyline, smalltalk, snooker, sorry, soul, sound).
+
+### 2026-12-10 – ERGAENZEN – Tag 11 / Paket 4 (N–Z: Siedesalz – Switch)
+- Bearbeiteter Bereich: `siedesalz` – `sommerdinkel` (der heute bereinigte Teil von Paket 4 N–Z; der Rest ist noch unbereinigt, dort nichts ergänzt)
+- **Ergänzt bis:** `sommerdinkel` (nächster ERGAENZEN-Lauf für Paket 4 N–Z setzt danach fort)
+- **Geprüft bis** (BEREINIGEN) bleibt unverändert: `Sommerdinkel`
+- Entfernt: 0 · Hinzugefügt: 144 (davon englischstämmig: 1 – smartphone, nur Grundform; Zweifel: 0)
+- Ergänzt: Adjektivendungen/Steigerungen, Verbformen, Plurale/Kasusformen, einzelne Komposita (sinuskurve, sitzungsberichte u. a.).
+- Abgleich mit der Entfernt-Datei: keines der Wörter stand dort. Alle 3–16 Buchstaben, nur a–z/ä/ö/ü/ß.
+- Sortierung: in den bereinigten Bereich einsortiert (ä/ö/ü wie a/o/u, ß wie ss), Rest unverändert, keine Duplikate.
