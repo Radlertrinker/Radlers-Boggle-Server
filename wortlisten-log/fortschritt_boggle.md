@@ -256,3 +256,12 @@ Hinweis: Ein Paket ist größer als 2.000 Wörter. Jeder Lauf prüft maximal 2.0
   - davon über 16 Buchstaben: 108, Eigennamen (Personen, Orte, Firmen, Tauern-Gruppe): 90, Duplikate durch Kleinschreibung: 35, Englisch/nicht eingedeutscht: 22, Wortbruchstück/fremdsprachig/Dialekt/Tippfehler: 19, Sonderzeichen (Tábor …): 2, unter 3 Buchstaben: 1, veraltete ß-Schreibung: 1, Zweifel: 0
 - Reihenfolge des Bereichs unverändert, Paketgrenzen bleiben stabil. `woerter_nsfw.txt` unberührt.
 - Bewusst behalten: Komposita aller Art (Tabellen-, Tages-, Tanz-, Tarif-, Taschen-, Tauch-, Tat-Gruppen), sylt, sydney, syrien, taiwan, tansania, tallinn, talk/talkshow, tamagotchi, tattoo, taxi, tarot, tango.
+
+### 2026-12-11 – ERGAENZEN – Tag 12 / Paket 5 (N–Z: switchen – Ursulinen)
+- Bearbeiteter Bereich: `switchen` – `taxieren` (der heute früh bereinigte Teil von Paket 5 N–Z; der Rest ist noch unbereinigt, dort nichts ergänzt)
+- **Ergänzt bis:** `taxieren` (nächster ERGAENZEN-Lauf für Paket 5 N–Z setzt danach fort)
+- **Geprüft bis** (BEREINIGEN) bleibt unverändert: `taxieren`
+- Entfernt: 0 · Hinzugefügt: 150 (davon englischstämmig: 0; Zweifel: 0)
+- Ergänzt: Adjektivendungen/Steigerungen, Verbformen, Plurale/Kasusformen, einzelne Komposita (tauchgeräte, taschenrechners u. a.).
+- Abgleich mit der Entfernt-Datei: keines der Wörter stand dort. Alle 3–16 Buchstaben, nur a–z/ä/ö/ü/ß.
+- Sortierung: in den bereinigten Bereich einsortiert (ä/ö/ü wie a/o/u, ß wie ss), Rest unverändert, keine Duplikate.
