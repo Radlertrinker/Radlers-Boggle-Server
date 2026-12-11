@@ -144,6 +144,7 @@ summary::-webkit-details-marker{display:none}
 .gof{position:fixed;inset:0;display:grid;place-items:center;pointer-events:none;z-index:45;font-size:min(30vw,8rem);font-weight:900;color:var(--sun);text-shadow:0 8px 0 var(--sun2),0 14px 30px rgba(18,49,90,.25);animation:gof .6s var(--sp) forwards}
 @keyframes gof{0%{transform:scale(.3);opacity:0}40%{transform:scale(1.15);opacity:1}100%{transform:scale(1.4);opacity:0}}
 #cf{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:60}
+  .hostbar{position:fixed;left:12px;right:12px;top:calc(62px + env(safe-area-inset-top));z-index:36;max-width:496px;margin:0 auto;background:#fff3d6;color:#7a4b00;border-radius:16px;padding:10px 14px;font-weight:800;font-size:.92rem;text-align:center;box-shadow:0 6px 18px rgba(18,49,90,.18);animation:popIn .35s var(--sp)}
 #eb{position:fixed;left:12px;right:12px;bottom:calc(var(--barh) + 12px);background:#fff1f3;color:var(--no2);padding:10px 14px;border-radius:16px;font-size:.85rem;z-index:30;box-shadow:0 4px 14px rgba(18,49,90,.15)}
 .toast{position:fixed;left:50%;top:calc(70px + env(safe-area-inset-top));z-index:70;transform:translateX(-50%);background:var(--tx);color:#fff;padding:10px 16px;border-radius:14px;font-weight:800;animation:popIn .35s var(--sp)}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
@@ -204,7 +205,7 @@ class Conn{
  close(){this.open=false;this.p._tx({to:this.peer,cid:this.cid,k:'close'})}
 }
 class Peer{
- constructor(id){this.id=id||'c'+Math.random().toString(36).slice(2,10);this.h={};this.conns={};this.open=false;this.destroyed=false;this.t0=Date.now();this._connect()}
+ constructor(id){this.id=id||'c'+Math.random().toString(36).slice(2,10);this.tok=Math.random().toString(36).slice(2,14);this.h={};this.conns={};this.open=false;this.destroyed=false;this.t0=Date.now();this._connect()}
  on(k,f){(this.h[k]=this.h[k]||[]).push(f);return this}
  emit(k,...a){(this.h[k]||[]).slice().forEach(f=>{try{f(...a)}catch(e){console.error(e)}})}
  _tx(m){if(this.ws&&this.ws.readyState==1)this.ws.send(JSON.stringify(m))}
@@ -212,7 +213,7 @@ class Peer{
   if(this.destroyed)return;
   let ws;try{ws=new WebSocket(SERVER)}catch(e){this.destroyed=true;this.emit('error',{type:'network'});return}
   this.ws=ws;let up=false;
-  ws.onopen=()=>ws.send(JSON.stringify({k:'reg',id:this.id}));
+  ws.onopen=()=>ws.send(JSON.stringify({k:'reg',id:this.id,tok:this.tok}));
   ws.onmessage=e=>{let m;try{m=JSON.parse(e.data)}catch(x){return}
    if(m.k=='reg'){
     if(m.ok){up=true;const first=!this.t1;this.t1=1;this.open=true;clearInterval(this.hb);this.hb=setInterval(()=>this._tx({k:'ping'}),15000);if(first)this.emit('open',this.id)}
@@ -224,7 +225,7 @@ class Peer{
    if(was)this.emit('disconnected');
    if(!up&&!this.t1&&Date.now()-this.t0>100000){this.destroyed=true;this.emit('error',{type:'server-unreachable'});return}
    this.emit('status',this.t1?'Verbindung wird wiederhergestellt …':'Server wird gestartet … das kann bis zu einer Minute dauern');
-   setTimeout(()=>this._connect(),this.t1?1500:3000)};
+   this.rt=setTimeout(()=>this._connect(),this.t1?1500:3000)};
  }
  _rx(m){
   if(m.k=='open'){const c=new Conn(this,m.from,m.cid);this.conns[m.cid]=c;c.open=true;this._tx({to:m.from,cid:m.cid,k:'ack'});this.emit('connection',c);return}
@@ -233,12 +234,18 @@ class Peer{
   else if(m.k=='ack'){c.open=true;c.emit('open')}
   else if(m.k=='data')c.emit('data',m.d);
   else if(m.k=='close'){c.open=false;c.emit('close')}
+  else if(m.k=='away'||m.k=='back')c.emit(m.k);
  }
  connect(id){const c=new Conn(this,id,Math.random().toString(36).slice(2,12));this.conns[c.cid]=c;this._tx({to:id,cid:c.cid,k:'open'});return c}
  reconnect(){}
+ wake(){if(!this.destroyed&&(!this.ws||this.ws.readyState>1)){clearTimeout(this.rt);this._connect()}}
+ bye(){this._tx({k:'bye'})}
  destroy(){this.destroyed=true;try{this.ws.close()}catch(e){}}
 }
 let to;
+const HOST_WAIT=window.RB_HOST_WAIT||180000; /* so lange warten Mitspieler auf einen abwesenden Moderator, dann übernimmt der Dienstälteste */
+const CKEY=(()=>{try{let k=localStorage.getItem('rb_key');if(!k){k=Math.random().toString(36).slice(2,12);localStorage.setItem('rb_key',k)}return k}catch(e){return Math.random().toString(36).slice(2,12)}})();
+let HID=R,ORD=[],lastCfg=null,awayT=null,migrating=false,nextCand=null,playTok=0;
 let kicked=false,me='',isH=false,peer,hc,conns={},P=[],cfg={n:4,d:60,x:0},phase='lobby',joinUrl='',got={},part=[],S=null,G='',rs=null,tm,rid=0;
 
 
@@ -247,41 +254,76 @@ function go(){
  const v=$('#nm').value.trim();
  if(!v){setMsg('Bitte gib einen Namen ein.');return}
  if(SERVER.includes('DEIN-DIENST')){setMsg('Server-Adresse fehlt: oben in der Datei bei SERVER deine Render-Adresse eintragen.');return}
- if(hc&&hc.open){me=v;hc.send({t:'join',n:v,a:myAv});return}
+ if(hc&&hc.open){me=v;hc.send({t:'join',n:v,a:myAv,k:CKEY});return}
  me=v;setMsg('Verbinde …');try{navigator.wakeLock.request('screen').catch(()=>{})}catch(e){}
  to=setTimeout(()=>err('Keine Verbindung zum Server. Bitte in einer Minute noch einmal versuchen.'),120000);
  peer=new Peer(R?undefined:'rbog'+Math.random().toString(36).slice(2,8));
  peer.on('status',t=>setMsg(t));
- peer.on('error',e=>{clearTimeout(to);err(e.type=='peer-unavailable'?'Spiel nicht gefunden. Bitte den QR-Code erneut scannen.':e.type=='server-unreachable'?'Der Server antwortet nicht. Bitte in einer Minute noch einmal versuchen.':'Verbindungsfehler ('+e.type+'). Bitte neu laden.')});
- const conn=()=>{const c=peer.connect(R,{reliable:true});hc=c;
-  c.on('open',()=>{if(c!==hc)return;clearTimeout(to);c.send({t:'join',n:me,a:myAv})});
-  c.on('data',m=>{if(c===hc)handle(m)});
-  c.on('close',()=>{if(c===hc&&!kicked)err('Der Moderator hat das Spiel verlassen.')});
-  c.on('error',()=>{})};
- if(R)peer.on('open',()=>{conn();[8000,16000,24000].forEach(t=>setTimeout(()=>{if(hc&&!hc.open&&peer&&!peer.destroyed){try{hc.close()}catch(e){}conn()}},t))});
+ peer.on('error',e=>{if(e.type=='peer-unavailable'&&(isH||migrating)){if(migrating&&nextCand)nextCand();return}clearTimeout(to);err(e.type=='peer-unavailable'?'Spiel nicht gefunden. Bitte den QR-Code erneut scannen.':e.type=='server-unreachable'?'Der Server antwortet nicht. Bitte in einer Minute noch einmal versuchen.':'Verbindungsfehler ('+e.type+'). Bitte neu laden.')});
+ if(R)peer.on('open',()=>{connectHost(HID);[8000,16000,24000].forEach(t=>setTimeout(()=>{if(hc&&!hc.open&&!migrating&&peer&&!peer.destroyed){try{hc.close()}catch(e){}connectHost(HID)}},t))});
  else{isH=true;
-  peer.on('open',id=>{clearTimeout(to);joinUrl=location.origin+location.pathname+'?r='+id;P=[{n:me,id:null,w:0,a:myAv}];bc(lobbyMsg());dictP.then(()=>setTimeout(()=>{S=[...D.keys()].sort()},50))});
-  peer.on('connection',c=>{c.on('data',m=>hostRecv(c,m));c.on('close',()=>drop(c))});
-  peer.on('disconnected',()=>{try{peer.reconnect()}catch(e){}})}
+  peer.on('open',id=>{clearTimeout(to);joinUrl=location.origin+location.pathname+'?r='+id;P=[{n:me,id:null,w:0,a:myAv,k:CKEY}];bc(lobbyMsg());dictP.then(()=>setTimeout(()=>{S=[...D.keys()].sort()},50))});
+  hostSetup()}
 }
+/* ---------- Verbindung zum Moderator, Abwesenheit und Übergabe ---------- */
+function connectHost(id,onFail){const c=peer.connect(id,{reliable:true});hc=c;
+ c.on('open',()=>{if(c!==hc)return;clearTimeout(to);clearTimeout(c.ft);migrating=false;hostBanner(0);c.send({t:'join',n:me,a:myAv,k:CKEY})});
+ c.on('data',m=>{if(c===hc)handle(m)});
+ c.on('away',()=>{if(c===hc)hostAway()});
+ c.on('back',()=>{if(c===hc)hostBack()});
+ c.on('close',()=>{if(c===hc&&!kicked)hostGone()});
+ c.on('error',()=>{});
+ if(onFail)c.ft=setTimeout(()=>{if(c===hc&&!c.open)onFail()},8000);
+ return c}
+function hostSetup(){
+ peer.on('connection',c=>{c.on('data',m=>hostRecv(c,m));c.on('close',()=>drop(c));
+  c.on('away',()=>{const p=P.find(x=>x.id==c.peer);if(p){p.aw=1;if(phase=='lobby')bc(lobbyMsg())}});
+  c.on('back',()=>{const p=P.find(x=>x.id==c.peer);if(p){p.aw=0;if(phase=='lobby')bc(lobbyMsg())}})});
+ peer.on('disconnected',()=>{try{peer.reconnect()}catch(e){}})}
+function hostBanner(t){let b=$('#hbar');if(!t){if(b)b.remove();return}if(!b){b=document.createElement('div');b.id='hbar';b.className='hostbar';b.setAttribute('role','status');document.body.appendChild(b)}b.textContent=t}
+function hostAway(){if(isH||kicked)return;clearTimeout(awayT);hostBanner('⏳ Der Moderator ist kurz weg (z. B. Link teilen). Wir warten auf ihn …');awayT=setTimeout(migrate,HOST_WAIT)}
+function hostBack(){clearTimeout(awayT);if(!migrating)hostBanner(0)}
+function hostGone(){clearTimeout(awayT);migrate()}
+function migrate(){if(isH||kicked||migrating)return;migrating=true;clearTimeout(awayT);
+ const old=HID,cands=ORD.filter(i=>i&&i!==old);let k=0,tries=0;
+ try{hc&&hc.close()}catch(e){}hc=null;
+ hostBanner('🔄 Der Moderator ist weg – das Spiel geht an den Spieler, der am längsten dabei ist …');
+ const next=()=>{if(isH||!migrating)return;
+  if(k>=cands.length){migrating=false;hostBanner(0);err('Der Moderator hat das Spiel verlassen. Starte einfach ein neues Spiel.');return}
+  const id=cands[k];if(++tries>=3){k++;tries=0}   /* jeden Kandidaten bis zu 3-mal versuchen */
+  if(id===peer.id){becomeHost(old);return}
+  setTimeout(()=>{if(!migrating)return;HID=id;try{history.replaceState(null,'','?r='+id)}catch(e){}connectHost(id,next)},1500)};
+ nextCand=next;next()}
+function becomeHost(old){isH=true;migrating=false;hc=null;phase='lobby';got={};part=[];conns={};rid++;
+ if(lastCfg)cfg=Object.assign({},lastCfg);
+ P=[{n:me,id:null,w:0,a:myAv,k:CKEY}];joinUrl=location.origin+location.pathname+'?r='+peer.id;
+ try{history.replaceState(null,'','?r='+peer.id)}catch(e){}
+ hostSetup();hostBanner(0);bc(lobbyMsg());toast('👑 Du bist jetzt Moderator');
+ dictP.then(()=>setTimeout(()=>{if(!S)S=[...D.keys()].sort()},50));
+ if(old){try{const c=peer.connect(old);c.send({t:'moved',to:peer.id})}catch(e){}}}
+function demote(to){try{sessionStorage.setItem('rb_auto','1')}catch(e){}ls.s('rb_name',me);location.href=location.pathname+'?r='+encodeURIComponent(to)}
 
 /* ---------- Host-Logik ---------- */
-const lobbyMsg=()=>({v:VER,t:'lobby',ps:P.map(p=>({n:p.n,a:p.a||''})),cfg,url:joinUrl});
+const lobbyMsg=()=>({v:VER,t:'lobby',ps:P.map(p=>({n:p.n,a:p.a||'',i:p.id||peer.id,aw:p.aw?1:0})),cfg,url:joinUrl});
 function bc(m){P.forEach(p=>{try{const c=p.id&&conns[p.id];if(c&&c.open)c.send(m)}catch(e){}});handle(m)}
 function hostRecv(c,m){
  if(m.t=='bye'){drop(c);return}
+ if(m.t=='moved'){if(P.length<=1&&typeof m.to=='string'&&/^[a-z0-9]{4,24}$/i.test(m.to))demote(m.to);return}
  if(m.t=='join'){
   if(P.length>=50){c.send({t:'full'});setTimeout(()=>c.close(),300);return}
+  const back=m.k?P.findIndex((p,i)=>i>0&&p.k===m.k&&p.n.toLowerCase()==String(m.n).toLowerCase()):-1;
+  if(back>0){const p=P[back];if(p.id&&p.id!==c.peer)delete conns[p.id];p.id=c.peer;p.aw=0;p.a=bierOk(String(m.a||''));conns[c.peer]=c;   /* derselbe Spieler kommt zurück (Neuladen, App-Wechsel) */
+   if(phase=='lobby')bc(lobbyMsg());else c.send({t:'wait',ps:lobbyMsg().ps});return}
   const ex=P.findIndex(p=>p.id&&p.n.toLowerCase()==m.n.toLowerCase()&&!(conns[p.id]&&conns[p.id].open));
   if(ex>0){delete conns[P[ex].id];P.splice(ex,1)}
   if(P.some(p=>p.n.toLowerCase()==m.n.toLowerCase())){c.send({t:'rej',m:'Dieser Name ist schon vergeben.'});return}
-  conns[c.peer]=c;P.push({n:m.n,id:c.peer,w:phase!='lobby',a:bierOk(String(m.a||''))});
-  if(phase=='lobby')bc(lobbyMsg());else c.send({t:'wait'});
+  conns[c.peer]=c;P.push({n:m.n,id:c.peer,w:phase!='lobby',a:bierOk(String(m.a||'')),k:typeof m.k=='string'?m.k.slice(0,20):''});
+  if(phase=='lobby')bc(lobbyMsg());else c.send({t:'wait',ps:lobbyMsg().ps});
  }else if(m.t=='w'){
   const p=P.find(p=>p.id==c.peer);if(p&&phase=='play'){got[p.n]=m.l;chk()}
  }
 }
-function drop(c){const i=P.findIndex(p=>p.id==c.peer);if(i<1)return;P.splice(i,1);delete conns[c.peer];phase=='lobby'?bc(lobbyMsg()):chk()}
+function drop(c){if(conns[c.peer]&&conns[c.peer]!==c)return;const i=P.findIndex(p=>p.id==c.peer);if(i<1)return;P.splice(i,1);delete conns[c.peer];phase=='lobby'?bc(lobbyMsg()):chk()}
 function kick(i){const p=P[i];if(!p||!p.id)return;const id=p.id;P.splice(i,1);try{conns[id].send({t:'kick'})}catch(e){}setTimeout(()=>{try{conns[id].close()}catch(e){}delete conns[id]},300);bc(lobbyMsg())}
 function setC(k,v){cfg[k]=v;if(k=='x'&&v)nsLoad();bc(lobbyMsg())}
 const chk=()=>{if(phase=='play'&&part.every(n=>got[n]||!P.some(p=>p.n==n)))fin()};
@@ -393,6 +435,8 @@ function again(){phase='lobby';P.forEach(p=>p.w=0);bc(lobbyMsg())}
 function stale(){const u=new URL(location.href);if(!u.searchParams.has('_')){u.searchParams.set('_',Date.now());location.replace(u.href)}else err('Deine Seite ist veraltet. Bitte Browser-Verlauf/Cache leeren und neu laden.')}
 function handle(m){
  if(!isH&&m.v&&m.v!==VER&&(m.t=='lobby'||m.t=='go'))return stale();
+ if(!isH&&m.ps&&m.ps.length&&m.ps[0].i){ORD=m.ps.map(p=>p.i);HID=ORD[0]}
+ if(!isH&&m.cfg)lastCfg=m.cfg;
  if(m.t=='lobby')lobby(m);
  else if(m.t=='go')startCd(m);
  else if(m.t=='res')reveal(m);
@@ -501,10 +545,10 @@ function wait(){show('wait',`<div class="sp"></div>${mascot('',120)}<h2>Das Spie
 /* ---------- Warteraum ---------- */
 let seen=new Set();
 function lobby(m){
- clearInterval(tm);const h=isH,c=m.cfg;if(c.x)nsLoad();
+ clearInterval(tm);playTok++;const h=isH,c=m.cfg;if(c.x)nsLoad();
  show('lobby',`<div class="cd"><div class="inv"><div id="qr"></div><div style="flex:1;min-width:0"><h3 style="margin-bottom:4px">Mitspielen</h3><p class="sub" style="text-align:left;font-size:.9rem;margin-bottom:8px">QR-Code scannen oder Link teilen</p>
   <button class="bt s" id="shr" style="min-height:48px;font-size:1rem">📤 Teilen</button></div></div></div>
- <div class="cd"><h3>Spieler · ${m.ps.length}/50</h3>${m.ps.map((p,i)=>`<div class="pl${seen.has(p.n)?'':' pop'}">${av(p.n,p.a)}<b>${esc(p.n)}${p.n==me?' <small class="sub">(du)</small>':''}</b>${i==0?'<span class="tg">👑 Moderator</span>':''}${h&&i?`<button class="x" onclick="kick(${i})" aria-label="${esc(p.n)} entfernen"><span>✕</span></button>`:''}</div>`).join('')}</div>
+ <div class="cd"><h3>Spieler · ${m.ps.length}/50</h3>${m.ps.map((p,i)=>`<div class="pl${seen.has(p.n)?'':' pop'}">${av(p.n,p.a)}<b>${esc(p.n)}${p.n==me?' <small class="sub">(du)</small>':''}</b>${p.aw?'<span class="tg" style="background:#fff3d6;color:#8a5a00">⏳ kurz weg</span>':''}${i==0?'<span class="tg">👑 Moderator</span>':''}${h&&i?`<button class="x" onclick="kick(${i})" aria-label="${esc(p.n)} entfernen"><span>✕</span></button>`:''}</div>`).join('')}</div>
  <div class="cd">${h?`<h3>Raster</h3><div class="sg">${[4,5,6].map(v=>`<button class="${c.n==v?'on':''}" onclick="setC('n',${v})">${v}×${v}</button>`).join('')}</div>
  <h3 style="margin-top:14px">Zeit</h3><div class="sg">${[60,90,120].map(v=>`<button class="${c.d==v?'on':''}" onclick="setC('d',${v})">${v} Sek.</button>`).join('')}</div>
  <details${c.x?' open':''}><summary>⚙️ Mehr Optionen</summary><h3 style="margin-top:6px">Wörter</h3><div class="sg"><button class="${c.x?'':'on'}" onclick="setC('x',0)">Standard</button><button class="${c.x?'on':''}" onclick="setC('x',1)">+ NSFW 🔞</button></div></details>`
@@ -517,14 +561,14 @@ function lobby(m){
 
 /* ---------- Countdown ---------- */
 function startCd(m){
- let c=3;const f=()=>{show('cd',`<div class="sp"></div><h2>Mach dich bereit!</h2><div class="big">${c}</div><p class="sub">${m.n}×${m.n} · ${m.d} Sekunden</p><div class="sp"></div>`);sfx.tick();vib(15)};
+ const tk=++playTok;let c=3;const f=()=>{show('cd',`<div class="sp"></div><h2>Mach dich bereit!</h2><div class="big">${c}</div><p class="sub">${m.n}×${m.n} · ${m.d} Sekunden</p><div class="sp"></div>`);sfx.tick();vib(15)};
  f();try{navigator.wakeLock.request('screen').catch(()=>{})}catch(e){}
- const iv=setInterval(()=>{if(--c<1){clearInterval(iv);play(m);sfx.go();if(!RM){const g=document.createElement('div');g.className='gof';g.textContent='Los!';document.body.appendChild(g);setTimeout(()=>g.remove(),650)}}else f()},1000);
+ const iv=setInterval(()=>{if(tk!==playTok){clearInterval(iv);return}if(--c<1){clearInterval(iv);play(m,tk);sfx.go();if(!RM){const g=document.createElement('div');g.className='gof';g.textContent='Los!';document.body.appendChild(g);setTimeout(()=>g.remove(),650)}}else f()},1000);
 }
 
 /* ---------- Spielen ---------- */
-function play(m){
- const n=m.n,g=m.g,mp=[...Array(n*n).keys()];
+function play(m,tk){
+ tk=tk||playTok;const n=m.n,g=m.g,mp=[...Array(n*n).keys()];
  let path=[],found=[],fs=new Set,down=false,over=false,pts=0,hot=0;const end=Date.now()+m.d*1000;
  show('play',`<div class="hud"><span class="pill" id="tp">⏱ <span id="tt">${m.d}</span></span><div class="pb"><div id="pb"></div></div><span class="pill" id="ct">0 Wörter</span></div>
  <div class="cwr">${mascot('',58,'m1')}<div id="cw"><span class="hn0">Wische über die Buchstaben</span></div></div>
@@ -553,6 +597,7 @@ function play(m){
  gr.onpointermove=e=>{if(down)mv(e)};
  gr.onpointerup=gr.onpointercancel=()=>{if(down){down=false;sub()}};
  const iv=setInterval(()=>{
+  if(tk!==playTok){clearInterval(iv);return}
   const s=Math.max(0,(end-Date.now())/1000),sc=Math.ceil(s);$('#tt').textContent=sc;$('#pb').style.width=s/m.d*100+'%';
   if(sc<=10&&sc>0&&sc!=hot){hot=sc;const tp=$('#tp');tp.classList.remove('hot');void tp.offsetWidth;tp.classList.add('hot');$('#pb').classList.add('hot');sfx.tick()}
   if(s<=0){clearInterval(iv);over=true;down=false;sfx.end();vib([60,40,60]);
@@ -589,8 +634,9 @@ function rank(){
 const showErr=m=>{let e=$('#eb');if(!e){e=document.createElement('div');e.id='eb';document.body.appendChild(e)}e.textContent='Fehler: '+m};
 
 addEventListener('error',e=>showErr(e.message));addEventListener('unhandledrejection',e=>showErr(e.reason&&e.reason.message||e.reason));
-addEventListener('pagehide',()=>{try{hc&&hc.open&&hc.send({t:'bye'})}catch(e){}});
-document.addEventListener('visibilitychange',()=>{if(!document.hidden&&me)try{navigator.wakeLock.request('screen').catch(()=>{})}catch(e){}});
+addEventListener('pagehide',e=>{try{hc&&hc.open&&hc.send({t:'bye'})}catch(x){}try{if(!e.persisted&&peer)peer.bye()}catch(x){}});
+document.addEventListener('visibilitychange',()=>{if(document.hidden)return;try{peer&&peer.wake()}catch(e){}if(me)try{navigator.wakeLock.request('screen').catch(()=>{})}catch(e){}});
+addEventListener('online',()=>{try{peer&&peer.wake()}catch(e){}});
 nameScr();try{if(R&&sessionStorage.getItem('rb_auto')){sessionStorage.removeItem('rb_auto');if($('#nm').value)go0()}}catch(e){}
 </script><script src="biermuster.js" defer></script>
 </body></html>
