@@ -4804,3 +4804,281 @@ somit	Duplikat	2026-12-10
 somme	Eigenname (Person/Ort/Firma)	2026-12-10
 sommerausstellung	Länge außerhalb 3–16	2026-12-10
 sömmerda	Eigenname (Person/Ort/Firma)	2026-12-10
+Switzerland	Englisch/nicht eingedeutscht	2026-12-11
+Swoboda	Eigenname	2026-12-11
+Sword	Englisch/nicht eingedeutscht	2026-12-11
+Sybille	Eigenname	2026-12-11
+Sydow	Eigenname	2026-12-11
+Syke	Eigenname	2026-12-11
+Sykes	Eigenname	2026-12-11
+Sylke	Eigenname	2026-12-11
+Sylvain	Eigenname	2026-12-11
+Sylvester	Eigenname	2026-12-11
+Sylvia	Eigenname	2026-12-11
+Sylvie	Eigenname	2026-12-11
+Symantec	Eigenname	2026-12-11
+Sympathiebekundung	regelwidrig: über 16 Buchstaben	2026-12-11
+Sympathiebezeigung	regelwidrig: über 16 Buchstaben	2026-12-11
+Sympathiebezeugung	regelwidrig: über 16 Buchstaben	2026-12-11
+Sympathieerklärung	regelwidrig: über 16 Buchstaben	2026-12-11
+Sympathiekundgebung	regelwidrig: über 16 Buchstaben	2026-12-11
+Sympathieträgerin	regelwidrig: über 16 Buchstaben	2026-12-11
+Symphonic	Englisch/nicht eingedeutscht	2026-12-11
+Symphonieorchester	regelwidrig: über 16 Buchstaben	2026-12-11
+Symphony	Englisch/nicht eingedeutscht	2026-12-11
+Symptombekämpfung	regelwidrig: über 16 Buchstaben	2026-12-11
+Synagogengemeinde	regelwidrig: über 16 Buchstaben	2026-12-11
+Synchronschwimmen	regelwidrig: über 16 Buchstaben	2026-12-11
+Synchronschwimmerin	regelwidrig: über 16 Buchstaben	2026-12-11
+Synchronsprecherin	regelwidrig: über 16 Buchstaben	2026-12-11
+Syndicate	Englisch/nicht eingedeutscht	2026-12-11
+Synergiepotenzial	regelwidrig: über 16 Buchstaben	2026-12-11
+Syngenta	Eigenname	2026-12-11
+Synodalverfassung	regelwidrig: über 16 Buchstaben	2026-12-11
+Synonym	Duplikat durch Kleinschreibung	2026-12-11
+Synonymwörterbuch	regelwidrig: über 16 Buchstaben	2026-12-11
+Synthesis	Englisch/nicht eingedeutscht	2026-12-11
+Synthetics	Englisch/nicht eingedeutscht	2026-12-11
+Syracuse	Eigenname	2026-12-11
+Syringe	Englisch/nicht eingedeutscht	2026-12-11
+Syrische	Duplikat durch Kleinschreibung	2026-12-11
+System	Duplikat durch Kleinschreibung	2026-12-11
+Systema	Wortbruchstück/fremdsprachig/Dialekt/Tippfehler	2026-12-11
+Systemadministrator	regelwidrig: über 16 Buchstaben	2026-12-11
+Systemanforderung	regelwidrig: über 16 Buchstaben	2026-12-11
+Systematische	Duplikat durch Kleinschreibung	2026-12-11
+Systembedingtheit	regelwidrig: über 16 Buchstaben	2026-12-11
+Systementwicklung	regelwidrig: über 16 Buchstaben	2026-12-11
+Systemgastronomie	regelwidrig: über 16 Buchstaben	2026-12-11
+Systemintegration	regelwidrig: über 16 Buchstaben	2026-12-11
+Systems	Wortbruchstück/fremdsprachig/Dialekt/Tippfehler	2026-12-11
+systemtheoretisch	regelwidrig: über 16 Buchstaben	2026-12-11
+Systemveränderung	regelwidrig: über 16 Buchstaben	2026-12-11
+Systemvoraussetzung	regelwidrig: über 16 Buchstaben	2026-12-11
+Szabo	Eigenname	2026-12-11
+Szenar	Wortbruchstück/fremdsprachig/Dialekt/Tippfehler	2026-12-11
+Szymanski	Eigenname	2026-12-11
+Ta	regelwidrig: unter 3 Buchstaben	2026-12-11
+Tabaksteuererhöhung	regelwidrig: über 16 Buchstaben	2026-12-11
+Tabellenfünft	Wortbruchstück/fremdsprachig/Dialekt/Tippfehler	2026-12-11
+Tabellenkalkulation	regelwidrig: über 16 Buchstaben	2026-12-11
+Tabellenkonstellation	regelwidrig: über 16 Buchstaben	2026-12-11
+Tabellenleader	Englisch/nicht eingedeutscht	2026-12-11
+Tabellenmittelfeld	regelwidrig: über 16 Buchstaben	2026-12-11
+Tabellennachzügler	regelwidrig: über 16 Buchstaben	2026-12-11
+Tabellenschlusslicht	regelwidrig: über 16 Buchstaben	2026-12-11
+Tabellensechst	Wortbruchstück/fremdsprachig/Dialekt/Tippfehler	2026-12-11
+Tabellensituation	regelwidrig: über 16 Buchstaben	2026-12-11
+Tabellenviert	Wortbruchstück/fremdsprachig/Dialekt/Tippfehler	2026-12-11
+Tabellenvorletzte	regelwidrig: über 16 Buchstaben	2026-12-11
+Tabellenvorletzten	regelwidrig: über 16 Buchstaben	2026-12-11
+Tabellenzweit	Wortbruchstück/fremdsprachig/Dialekt/Tippfehler	2026-12-11
+Tabellenzweite	Duplikat durch Kleinschreibung	2026-12-11
+Tabelliermaschine	regelwidrig: über 16 Buchstaben	2026-12-11
+Table	Englisch/nicht eingedeutscht	2026-12-11
+Tablettenmissbrauch	regelwidrig: über 16 Buchstaben	2026-12-11
+Tablettenröhrchen	regelwidrig: über 16 Buchstaben	2026-12-11
+Tabor	Eigenname	2026-12-11
+Tábor	Eigenname	2026-12-11
+Tabori	Eigenname	2026-12-11
+Tabu	Duplikat durch Kleinschreibung	2026-12-11
+Tabula	Wortbruchstück/fremdsprachig/Dialekt/Tippfehler	2026-12-11
+Tachau	Eigenname	2026-12-11
+Tacitus	Eigenname	2026-12-11
+Tackling	Englisch/nicht eingedeutscht	2026-12-11
+Tacoma	Eigenname	2026-12-11
+Tactical	Englisch/nicht eingedeutscht	2026-12-11
+Tadeusz	Eigenname	2026-12-11
+Tadic	Eigenname	2026-12-11
+Tadschikistan	Eigenname	2026-12-11
+Tafeln	Duplikat durch Kleinschreibung	2026-12-11
+Tagalog	Eigenname	2026-12-11
+Tagebuchaufzeichnung	regelwidrig: über 16 Buchstaben	2026-12-11
+Tagebuchaufzeichnungen	regelwidrig: über 16 Buchstaben	2026-12-11
+Tagebucheintragung	regelwidrig: über 16 Buchstaben	2026-12-11
+Tagebuchschreiber	regelwidrig: über 16 Buchstaben	2026-12-11
+Tagelang	Duplikat durch Kleinschreibung	2026-12-11
+Tagen	Duplikat durch Kleinschreibung	2026-12-11
+Tagesbestleistung	regelwidrig: über 16 Buchstaben	2026-12-11
+Tagescafé	Sonderzeichen/Fremdsprache (é, á)	2026-12-11
+Tagesdurchschnitt	regelwidrig: über 16 Buchstaben	2026-12-11
+Tagesförderstätte	regelwidrig: über 16 Buchstaben	2026-12-11
+Tageshöchsttemperatur	regelwidrig: über 16 Buchstaben	2026-12-11
+Tagesintervention	regelwidrig: über 16 Buchstaben	2026-12-11
+Tagesordnungspunkt	regelwidrig: über 16 Buchstaben	2026-12-11
+Tagespflegeperson	regelwidrig: über 16 Buchstaben	2026-12-11
+Tagesschriftsteller	regelwidrig: über 16 Buchstaben	2026-12-11
+Tagesveranstaltung	regelwidrig: über 16 Buchstaben	2026-12-11
+Tageswohnungseinbruch	regelwidrig: über 16 Buchstaben	2026-12-11
+Tageszeitung	Duplikat durch Kleinschreibung	2026-12-11
+Tagger	Englisch/nicht eingedeutscht	2026-12-11
+Täglich	Duplikat durch Kleinschreibung	2026-12-11
+Tags	Duplikat durch Kleinschreibung	2026-12-11
+Tagsüber	Duplikat durch Kleinschreibung	2026-12-11
+Tagungsteilnehmer	regelwidrig: über 16 Buchstaben	2026-12-11
+Tahiti	Eigenname	2026-12-11
+Tai	Eigenname	2026-12-11
+Tail	Englisch/nicht eingedeutscht	2026-12-11
+Tak	Eigenname	2026-12-11
+Takahashi	Eigenname	2026-12-11
+Take	Englisch/nicht eingedeutscht	2026-12-11
+Takes	Englisch/nicht eingedeutscht	2026-12-11
+Täks	Wortbruchstück/fremdsprachig/Dialekt/Tippfehler	2026-12-11
+Takten	Duplikat durch Kleinschreibung	2026-12-11
+Taktieren	Duplikat durch Kleinschreibung	2026-12-11
+Talabani	Eigenname	2026-12-11
+Talabanus	Eigenname	2026-12-11
+Talbot	Eigenname	2026-12-11
+Tale	Eigenname	2026-12-11
+Tales	Eigenname	2026-12-11
+Talheim	Eigenname	2026-12-11
+Taliban	Eigenname	2026-12-11
+Talker	Englisch/nicht eingedeutscht	2026-12-11
+Talking	Englisch/nicht eingedeutscht	2026-12-11
+Talkline	Englisch/nicht eingedeutscht	2026-12-11
+Tall	Eigenname	2026-12-11
+Tallage	Eigenname	2026-12-11
+Tallehne	Eigenname	2026-12-11
+Tama	Eigenname	2026-12-11
+Tamara	Eigenname	2026-12-11
+Tambon	Eigenname	2026-12-11
+Tamm	Eigenname	2026-12-11
+Tampa	Eigenname	2026-12-11
+Tampere	Eigenname	2026-12-11
+Tamsweg	Eigenname	2026-12-11
+Tan	Eigenname	2026-12-11
+Tanach	Eigenname	2026-12-11
+Tanaka	Eigenname	2026-12-11
+Tandler	Wortbruchstück/fremdsprachig/Dialekt/Tippfehler	2026-12-11
+Tang	Duplikat durch Kleinschreibung	2026-12-11
+Tanger	Eigenname	2026-12-11
+Tangermünde	Eigenname	2026-12-11
+Tanja	Eigenname	2026-12-11
+Tanken	Duplikat durch Kleinschreibung	2026-12-11
+Tanklöschfahrzeug	regelwidrig: über 16 Buchstaben	2026-12-11
+Tankred	Eigenname	2026-12-11
+Tankstellenbesitzer	regelwidrig: über 16 Buchstaben	2026-12-11
+Tankstellenbetreiber	regelwidrig: über 16 Buchstaben	2026-12-11
+Tankstellengelände	regelwidrig: über 16 Buchstaben	2026-12-11
+Tankstellengeschäft	regelwidrig: über 16 Buchstaben	2026-12-11
+Tankstellenpächter	regelwidrig: über 16 Buchstaben	2026-12-11
+Tankstellenräuber	regelwidrig: über 16 Buchstaben	2026-12-11
+Tankstellenüberfall	regelwidrig: über 16 Buchstaben	2026-12-11
+Tann	Eigenname	2026-12-11
+Tannen	Duplikat durch Kleinschreibung	2026-12-11
+Tannenanpflanzung	regelwidrig: über 16 Buchstaben	2026-12-11
+Tannenberg	Eigenname	2026-12-11
+Tannenbusch	Eigenname	2026-12-11
+Tannenhof	Eigenname	2026-12-11
+Tanner	Eigenname	2026-12-11
+Tannhaus	Eigenname	2026-12-11
+Tannhäuser	Eigenname	2026-12-11
+Tantalus	Eigenname	2026-12-11
+Tanzbar	Duplikat durch Kleinschreibung	2026-12-11
+Tanzcafé	Sonderzeichen/Fremdsprache (é, á)	2026-12-11
+Tanzen	Duplikat durch Kleinschreibung	2026-12-11
+Tanzer	Wortbruchstück/fremdsprachig/Dialekt/Tippfehler	2026-12-11
+Tanzetablissement	regelwidrig: über 16 Buchstaben	2026-12-11
+Tanzsportabteilung	regelwidrig: über 16 Buchstaben	2026-12-11
+Tanzveranstaltung	regelwidrig: über 16 Buchstaben	2026-12-11
+Tanzveranstaltungen	regelwidrig: über 16 Buchstaben	2026-12-11
+Tao	Eigenname	2026-12-11
+Taos	Eigenname	2026-12-11
+Tapa	Eigenname	2026-12-11
+Tapfe	Wortbruchstück/fremdsprachig/Dialekt/Tippfehler	2026-12-11
+Tapferkeitsmedaille	regelwidrig: über 16 Buchstaben	2026-12-11
+tappern	Wortbruchstück/fremdsprachig/Dialekt/Tippfehler	2026-12-11
+Tappert	Eigenname	2026-12-11
+taprig	Wortbruchstück/fremdsprachig/Dialekt/Tippfehler	2026-12-11
+Taprigkeit	Wortbruchstück/fremdsprachig/Dialekt/Tippfehler	2026-12-11
+Tar	Eigenname	2026-12-11
+Tarabas	Eigenname	2026-12-11
+Tarantino	Eigenname	2026-12-11
+Tarek	Eigenname	2026-12-11
+Tarent	Eigenname	2026-12-11
+Target	Englisch/nicht eingedeutscht	2026-12-11
+Tarifabschluß	veraltete ß-Schreibung	2026-12-11
+Tarifauseinandersetzung	regelwidrig: über 16 Buchstaben	2026-12-11
+Tarifbeschäftigte	regelwidrig: über 16 Buchstaben	2026-12-11
+Tarifgemeinschaft	regelwidrig: über 16 Buchstaben	2026-12-11
+Tarifvereinbarung	regelwidrig: über 16 Buchstaben	2026-12-11
+Tarifverhandlungen	regelwidrig: über 16 Buchstaben	2026-12-11
+Tarifvertragsgesetz	regelwidrig: über 16 Buchstaben	2026-12-11
+Tarifvertragspartei	regelwidrig: über 16 Buchstaben	2026-12-11
+Tarifvertragsparteien	regelwidrig: über 16 Buchstaben	2026-12-11
+Tarik	Eigenname	2026-12-11
+Tarnat	Eigenname	2026-12-11
+Tartu	Eigenname	2026-12-11
+Tarzan	Eigenname	2026-12-11
+Taschenbuchausgabe	regelwidrig: über 16 Buchstaben	2026-12-11
+Taschenbuchformat	regelwidrig: über 16 Buchstaben	2026-12-11
+Taschenbuchverlag	regelwidrig: über 16 Buchstaben	2026-12-11
+Taschenchronometer	regelwidrig: über 16 Buchstaben	2026-12-11
+Tascheneinschnitt	regelwidrig: über 16 Buchstaben	2026-12-11
+Taschenlampenbatterie	regelwidrig: über 16 Buchstaben	2026-12-11
+taschenspielerisch	regelwidrig: über 16 Buchstaben	2026-12-11
+Taschenspielerkunst	regelwidrig: über 16 Buchstaben	2026-12-11
+Taschenspielerkunststück	regelwidrig: über 16 Buchstaben	2026-12-11
+Taschenspielerstück	regelwidrig: über 16 Buchstaben	2026-12-11
+Taschenspielertrick	regelwidrig: über 16 Buchstaben	2026-12-11
+Taschentuchbatist	regelwidrig: über 16 Buchstaben	2026-12-11
+Taschentuchbehälter	regelwidrig: über 16 Buchstaben	2026-12-11
+Taschenwörterbuch	regelwidrig: über 16 Buchstaben	2026-12-11
+Taschner	Wortbruchstück/fremdsprachig/Dialekt/Tippfehler	2026-12-11
+Tasks	Englisch/nicht eingedeutscht	2026-12-11
+Tasmanien	Eigenname	2026-12-11
+Tassilo	Eigenname	2026-12-11
+Tasso	Eigenname	2026-12-11
+Tasten	Duplikat durch Kleinschreibung	2026-12-11
+Tasteninstrumente	regelwidrig: über 16 Buchstaben	2026-12-11
+Tastenkombination	regelwidrig: über 16 Buchstaben	2026-12-11
+Tastenkombinationen	regelwidrig: über 16 Buchstaben	2026-12-11
+Tat	Duplikat durch Kleinschreibung	2026-12-11
+Tata	Eigenname	2026-12-11
+Tatabend	Wortbruchstück/fremdsprachig/Dialekt/Tippfehler	2026-12-11
+Tatbestandsmerkmal	regelwidrig: über 16 Buchstaben	2026-12-11
+Tate	Eigenname	2026-12-11
+Taten	Duplikat durch Kleinschreibung	2026-12-11
+Täterbeschreibung	regelwidrig: über 16 Buchstaben	2026-12-11
+Täterpersönlichkeit	regelwidrig: über 16 Buchstaben	2026-12-11
+Tätige	Duplikat durch Kleinschreibung	2026-12-11
+Tätigkeitsbereich	regelwidrig: über 16 Buchstaben	2026-12-11
+Tätigkeitsbericht	regelwidrig: über 16 Buchstaben	2026-12-11
+Tätigkeitsmerkmal	regelwidrig: über 16 Buchstaben	2026-12-11
+Tätigkeitsnachweis	regelwidrig: über 16 Buchstaben	2026-12-11
+Tätigkeitsschwerpunkt	regelwidrig: über 16 Buchstaben	2026-12-11
+Tatjana	Eigenname	2026-12-11
+Tätowieren	Duplikat durch Kleinschreibung	2026-12-11
+Tatra	Eigenname	2026-12-11
+Tatsachenbehauptung	regelwidrig: über 16 Buchstaben	2026-12-11
+Tatsachenentscheidung	regelwidrig: über 16 Buchstaben	2026-12-11
+Tatsachenermittlung	regelwidrig: über 16 Buchstaben	2026-12-11
+Tatsachenmaterial	regelwidrig: über 16 Buchstaben	2026-12-11
+Tatsächlich	Duplikat durch Kleinschreibung	2026-12-11
+Tattag	Wortbruchstück/fremdsprachig/Dialekt/Tippfehler	2026-12-11
+Taube	Duplikat durch Kleinschreibung	2026-12-11
+Tauberbischofsheim	Eigenname	2026-12-11
+Taubmann	Eigenname	2026-12-11
+Tauchen	Duplikat durch Kleinschreibung	2026-12-11
+Taucherausrüstung	regelwidrig: über 16 Buchstaben	2026-12-11
+Tauer	Eigenname	2026-12-11
+Tauern	Eigenname	2026-12-11
+Tauernautobahn	Eigenname	2026-12-11
+Tauernkraftwerk	Eigenname	2026-12-11
+Tauerntunnel	Eigenname	2026-12-11
+Taufen	Duplikat durch Kleinschreibung	2026-12-11
+Tauglichkeitsprüfung	regelwidrig: über 16 Buchstaben	2026-12-11
+Taurus	Eigenname	2026-12-11
+Täuschungsmanöver	regelwidrig: über 16 Buchstaben	2026-12-11
+Täuschungsversuch	regelwidrig: über 16 Buchstaben	2026-12-11
+Tausend	Duplikat durch Kleinschreibung	2026-12-11
+Tausende	Duplikat durch Kleinschreibung	2026-12-11
+Tausenden	Duplikat durch Kleinschreibung	2026-12-11
+Tausender	Duplikat durch Kleinschreibung	2026-12-11
+Tausendmarkschein	regelwidrig: über 16 Buchstaben	2026-12-11
+Tausendstel	Duplikat durch Kleinschreibung	2026-12-11
+Tausendstelsekunde	regelwidrig: über 16 Buchstaben	2026-12-11
+Taut	Eigenname	2026-12-11
+Tax	Englisch/nicht eingedeutscht	2026-12-11
+Taxa	Wortbruchstück/fremdsprachig/Dialekt/Tippfehler	2026-12-11
+Taxen	Duplikat durch Kleinschreibung	2026-12-11
