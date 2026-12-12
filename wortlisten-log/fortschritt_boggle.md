@@ -272,3 +272,12 @@ Hinweis: Ein Paket ist größer als 2.000 Wörter. Jeder Lauf prüft maximal 2.0
   - davon über 16 Buchstaben: 353, Eigennamen (Personen, Orte, Firmen, Valentin-/Vaux-Gruppe u. a.): 102, Duplikate durch Kleinschreibung: 53, Englisch/nicht eingedeutscht: 22, Sonderzeichen/Akzente (Varieté-Gruppe, Václav …): 11, Französisch/Latein: 3, unter 3 Buchstaben: 3, Abkürzung/Wortbruchstück: 3, veraltete ß-Schreibung: 3, Tippfehler: 1 (verfassungschutz), Zweifel: 0
 - Reihenfolge des Bereichs unverändert, Paketgrenzen bleiben stabil. `woerter_nsfw.txt` unberührt.
 - Bewusst behalten: Komposita aller Art (Verband-, Verbraucher-, Verein-, Verfahren-, Verfassung-Gruppen), venedig, venezuela, vancouver, valencia, uruguay, usbekisch/usbeke (nur usbekistan ist ausgeschlossen, falls vorhanden), vattenfall, user/usern, valet, vampir, vegan, vagabund.
+
+### 2026-12-12 – ERGAENZEN – Tag 13 / Paket 6 (N–Z: Ursuppe – Wasserpegel)
+- Bearbeiteter Bereich: `ursuppe` – `verfassungsbruch` (der heute früh bereinigte, kleingeschriebene Teil von Paket 6 N–Z; der Rest ist noch unbereinigt, dort nichts ergänzt)
+- **Ergänzt bis:** `ventilierten` (Limit von 150 Wörtern erreicht; nächster ERGAENZEN-Lauf für Paket 6 N–Z setzt danach fort, d. h. ab `verabreden`)
+- **Geprüft bis** (BEREINIGEN) bleibt unverändert: `Verfassungsdebatte`
+- Entfernt: 0 · Hinzugefügt: 150 (davon englischstämmig: 0; Zweifel: 0)
+- Ergänzt: Adjektivendungen/Steigerungen, Verbformen, Plurale/Kasusformen, einzelne Komposita (vegetarierinnen, vektorgrafik u. a.).
+- Abgleich mit der Entfernt-Datei: keines der Wörter stand dort (Kandidaten dort wurden übersprungen). Alle 3–16 Buchstaben, nur a–z/ä/ö/ü/ß.
+- Sortierung: in den bereinigten Bereich einsortiert (ä/ö/ü wie a/o/u, ß wie ss), Rest unverändert, keine Duplikate. `woerter_nsfw.txt` unberührt.
