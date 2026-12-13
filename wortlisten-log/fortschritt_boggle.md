@@ -289,3 +289,11 @@ Hinweis: Ein Paket ist größer als 2.000 Wörter. Jeder Lauf prüft maximal 2.0
   - davon über 16 Buchstaben: 194, Eigennamen (Personen, Orte, Firmen, Weißenburg-/Wehrheim-Gruppe u. a.): 98, Duplikate durch Kleinschreibung: 54, Englisch/nicht eingedeutscht: 21, veraltete Schreibweise: 9, sexistisch abwertend (Weibsstück, Weiberklatsch … Gruppe): 13, Dialekt (nicht badisch): 3, Tippfehler: 4, Zweifel: 0
 - Reihenfolge des Bereichs unverändert, Paketgrenzen bleiben stabil. `woerter_nsfw.txt` unberührt.
 - Bewusst behalten: Komposita aller Art (Wasser-, Wechsel-, Weg-, Wehr-, Wein-, Weihnachts-, Weiter-Gruppen), weimar, waterkant, web/webcam/website, weblog, watt, wauwau, weißrussland, weiber/weibchen/weiberfastnacht.
+
+### 2026-12-13 – ERGAENZEN – Tag 14 / Paket 7 (N–Z: Wasserperle – Zé)
+- Bearbeiteter Bereich: `wasserperle` – `weitmaschig` (der heute früh bereinigte, kleingeschriebene Teil von Paket 7 N–Z; der Rest ist noch unbereinigt, dort nichts ergänzt)
+- **Ergänzt bis:** `wegschaut` (Limit von 150 Wörtern erreicht; Kandidatenliste alphabetisch abgearbeitet, Wörter mit ä/ö/ü, z. B. `wässern`, `wässert`, sowie alles ab `wegschaute` sind noch offen)
+- **Geprüft bis** (BEREINIGEN) bleibt unverändert: `weitmaschig`
+- Entfernt: 0 · Hinzugefügt: 150 (davon englischstämmig: 0; Zweifel: 0)
+- Ergänzt: Verbformen (Präteritum, Partizipien, Präsens), Adjektivendungen/Steigerungen, Plurale/Kasusformen, einzelne Komposita (wasserpfeifen, weihnachtsgeschichte …).
+- Abgleich mit der Entfernt-Datei: keines der Wörter stand dort. Alle 3–16 Buchstaben, nur a–z/ä/ö/ü/ß, keine Duplikate. Reihenfolge im Bereich sortiert (ä/ö/ü wie a/o/u, ß wie ss). `woerter_nsfw.txt` unberührt.
